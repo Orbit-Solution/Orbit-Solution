@@ -143,7 +143,7 @@ const Home = () => {
             <div className="relative animate-fade-in">
               <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20">
                 <img 
-                  src="/Logos/5.png" 
+                  src="/Images/Hero.png" 
                   alt="Digital Solutions" 
                   className="rounded-lg shadow-2xl w-full"
                 />

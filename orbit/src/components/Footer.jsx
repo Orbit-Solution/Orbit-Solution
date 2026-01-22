@@ -34,9 +34,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 bg-gradient-to-br from-primary-600 to-cyan-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">OS</span>
-              </div>
+             <img src="/Logos/5.png" alt="logo" className="w-10 h-10"/>
               <div>
                 <h3 className="text-xl font-bold text-white">Orbit Solution</h3>
                 <p className="text-xs text-gray-400">Digital Excellence</p>
