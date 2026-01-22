@@ -105,8 +105,8 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-primary-400 flex-shrink-0" />
-                <a href="tel:+94771234567" className="text-sm hover:text-primary-400">
-                  +94 77 123 4567
+                <a href="tel:+94767726096" className="text-sm hover:text-primary-400">
+                  +94 76 772 6096
                 </a>
               </li>
               <li className="flex items-center space-x-3">
@@ -117,7 +117,7 @@ const Footer = () => {
               </li>
             </ul>
             <a
-              href="https://wa.me/94771234567"
+              href="https://wa.me/94767726096"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors text-sm font-medium"
