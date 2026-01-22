@@ -18,38 +18,38 @@ const Home = () => {
   const services = [
     {
       icon: Globe,
-      title: 'Website Development',
+      title: 'Web Development',
       description: 'Professional, responsive websites that convert visitors into customers.',
       features: ['Business Websites', 'E-commerce', 'Landing Pages', 'Redesign']
     },
     {
       icon: Code,
-      title: 'Custom Software',
-      description: 'Tailored software solutions to streamline your business operations.',
-      features: ['Inventory Systems', 'CRM Solutions', 'Booking Systems', 'Dashboards']
+      title: 'AI Automation',
+      description: 'AI powered solutions to streamline your business processes and boost efficiency.',
+      features: ['ChatBot', 'WhatsApp Integration', 'Sales Automation', 'AI powered Dashboards']
     },
     {
       icon: Smartphone,
-      title: 'Mobile App Development',
-      description: 'Native and cross-platform mobile applications for iOS and Android.',
-      features: ['Android Apps', 'iOS Apps', 'Cross-platform', 'App Maintenance']
+      title: 'Social Media Handling',
+      description: 'Enhance your online presence with engaging social media management services.',
+      features: ['Facebook', 'Instagram', 'Tiktok', 'Linkedin']
     },
     {
       icon: TrendingUp,
       title: 'Digital Marketing',
-      description: 'Grow your business with data-driven digital marketing strategies.',
+      description: 'Show your bussiness presence in Sri Lanka with targeted digital marketing strategies and campaigns.',
       features: ['Social Media', 'Google Ads', 'Content Marketing', 'Branding']
     },
     {
       icon: Target,
       title: 'SEO & Optimization',
-      description: 'Improve visibility and performance with comprehensive SEO services.',
+      description: 'Guranteed top rankings on every search engines to increase your online visibility.',
       features: ['Local SEO', 'Speed Optimization', 'Ranking Improvement', 'Analytics']
     },
     {
       icon: Shield,
       title: 'Support & Maintenance',
-      description: 'Keep your digital assets secure, updated, and running smoothly.',
+      description: 'Keep your systems secure, updated, and running smoothly.',
       features: ['24/7 Support', 'Security Updates', 'Hosting Support', 'Bug Fixes']
     }
   ];
@@ -61,11 +61,6 @@ const Home = () => {
       description: 'Quick turnaround times without compromising quality'
     },
     {
-      icon: Award,
-      title: 'Expert Team',
-      description: 'Skilled professionals with years of experience'
-    },
-    {
       icon: Shield,
       title: 'Reliable Support',
       description: '24/7 customer support and maintenance services'
@@ -74,6 +69,11 @@ const Home = () => {
       icon: Users,
       title: 'Client-Focused',
       description: 'Your success is our priority, always'
+    },
+    {
+      icon: Award,
+      title: 'Affordable Pricing',
+      description: 'Competitive rates without compromising quality'
     }
   ];
 
@@ -118,7 +118,7 @@ const Home = () => {
             <div className="space-y-6 animate-slide-up">
               <div className="inline-block">
                 <span className="px-4 py-2 bg-accent-500 rounded-full text-sm font-medium">
-                  🚀 Transform Your Business Digitally
+                 Transform Your Business Digitally
                 </span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
@@ -126,7 +126,7 @@ const Home = () => {
                 <span className="text-accent-400"> Growing Businesses</span>
               </h1>
               <p className="text-lg md:text-xl text-gray-200">
-                We help small and medium businesses in Sri Lanka thrive online with 
+                We help businesses in Sri Lanka thrive online with 
                 professional websites, custom software, and digital marketing services.
               </p>
               <div className="flex flex-wrap gap-4">
@@ -138,26 +138,12 @@ const Home = () => {
                   View Services
                 </Link>
               </div>
-              <div className="flex items-center space-x-6 pt-4">
-                <div className="flex -space-x-3">
-                  {[1, 2, 3, 4].map((i) => (
-                    <div key={i} className="w-10 h-10 rounded-full bg-gradient-to-br from-cyan-400 to-primary-600 border-2 border-white"></div>
-                  ))}
-                </div>
-                <div>
-                  <div className="flex text-yellow-400">
-                    {[1, 2, 3, 4, 5].map((i) => (
-                      <Star key={i} className="w-4 h-4 fill-current" />
-                    ))}
-                  </div>
-                  <p className="text-sm text-gray-200">50+ Happy Clients</p>
-                </div>
-              </div>
+             
             </div>
             <div className="relative animate-fade-in">
               <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20">
                 <img 
-                  src="/api/placeholder/600/400" 
+                  src="/Logos/5.png" 
                   alt="Digital Solutions" 
                   className="rounded-lg shadow-2xl w-full"
                 />
@@ -167,22 +153,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className="bg-white py-12 shadow-sm">
-        <div className="section-container">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center animate-scale-in">
-                <div className="text-4xl md:text-5xl font-bold text-primary-600 mb-2">
-                  {stat.number}
-                </div>
-                <div className="text-gray-600 font-medium">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
+    
       {/* Services Section */}
       <section className="section-padding bg-gray-50">
         <div className="section-container">
@@ -276,51 +247,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="section-padding bg-gradient-to-br from-primary-900 to-primary-800 text-white">
-        <div className="section-container">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-accent-400 font-semibold text-sm uppercase tracking-wide">
-              Client Success Stories
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
-              Trusted by Businesses Across Sri Lanka
-            </h2>
-            <p className="text-lg text-gray-200">
-              Don't just take our word for it. Here's what our clients say about us.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <div 
-                key={index} 
-                className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/20 hover:bg-white/20 transition-all"
-              >
-                <div className="flex text-yellow-400 mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-current" />
-                  ))}
-                </div>
-                <p className="text-gray-100 mb-6 italic">
-                  "{testimonial.text}"
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-gradient-to-br from-cyan-400 to-primary-600 rounded-full flex items-center justify-center mr-3">
-                    <span className="text-white font-bold">
-                      {testimonial.name.charAt(0)}
-                    </span>
-                  </div>
-                  <div>
-                    <div className="font-semibold">{testimonial.name}</div>
-                    <div className="text-sm text-gray-300">{testimonial.company}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* CTA Section */}
       <section className="section-padding bg-white">
@@ -337,7 +263,7 @@ const Home = () => {
                 Get Free Quote
               </Link>
               <a 
-                href="https://wa.me/94771234567" 
+                href="https://wa.me/94767726096" 
                 className="px-6 py-3 border-2 border-white text-white rounded-lg font-medium hover:bg-white hover:text-primary-700 transition-all inline-flex items-center"
               >
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
