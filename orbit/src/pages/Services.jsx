@@ -1,26 +1,15 @@
 import { Link } from 'react-router-dom';
-import { 
-  Globe, 
-  Code, 
-  Smartphone, 
-  TrendingUp, 
-  Target, 
-  Shield,
-  CheckCircle,
+import {
   ArrowRight,
+  CheckCircle,
+  Code,
+  Globe,
   Layers,
-  ShoppingCart,
-  FileText,
-  Wrench,
-  Database,
-  Calendar,
-  Users,
-  BarChart,
-  Megaphone,
-  Search,
+  Shield,
+  Smartphone,
+  Target,
+  TrendingUp,
   Zap,
-  Lock,
-  Server
 } from 'lucide-react';
 
 const Services = () => {
@@ -37,7 +26,7 @@ const Services = () => {
         'Landing Pages - High-converting pages for campaigns',
         'Website Redesign - Modernize your existing website',
         'E-commerce Stores - Fully functional online shops',
-        'Portfolio Websites - Showcase your work beautifully'
+        'Portfolio Websites - Showcase your work beautifully',
       ],
       benefits: [
         'Responsive Design (Mobile, Tablet, Desktop)',
@@ -45,9 +34,8 @@ const Services = () => {
         'SEO-Friendly Structure',
         'Easy Content Management',
         'Secure & Reliable',
-        '30 Days Free Support'
+        '30 Days Free Support',
       ],
-      color: 'blue'
     },
     {
       id: 'software',
@@ -61,7 +49,7 @@ const Services = () => {
         'CRM Systems - Manage customer relationships effectively',
         'Admin Dashboards - Powerful business analytics',
         'Point of Sale (POS) Systems - Streamline transactions',
-        'Document Management Systems - Organize and access files easily'
+        'Document Management Systems - Organize and access files easily',
       ],
       benefits: [
         'Custom Built for Your Workflow',
@@ -69,9 +57,8 @@ const Services = () => {
         'User-Friendly Interface',
         'Data Security & Backup',
         'Scalable Architecture',
-        'Training & Documentation Included'
+        'Training & Documentation Included',
       ],
-      color: 'purple'
     },
     {
       id: 'mobile',
@@ -85,7 +72,7 @@ const Services = () => {
         'Cross-Platform Apps - One codebase for both platforms',
         'App Redesign & Updates - Modernize existing apps',
         'App Store Optimization - Increase visibility',
-        'App Maintenance - Ongoing support and updates'
+        'App Maintenance - Ongoing support and updates',
       ],
       benefits: [
         'Native & Hybrid Options',
@@ -93,9 +80,8 @@ const Services = () => {
         'Push Notifications',
         'Offline Functionality',
         'App Store Submission Support',
-        'Analytics Integration'
+        'Analytics Integration',
       ],
-      color: 'green'
     },
     {
       id: 'marketing',
@@ -109,7 +95,7 @@ const Services = () => {
         'Content Marketing - Engaging content that converts',
         'Email Marketing - Build and nurture customer relationships',
         'Online Branding - Create a memorable brand identity',
-        'Influencer Marketing - Leverage social influence'
+        'Influencer Marketing - Leverage social influence',
       ],
       benefits: [
         'Targeted Audience Reach',
@@ -117,9 +103,8 @@ const Services = () => {
         'Monthly Performance Reports',
         'Strategy Consultation',
         'Ad Creative Design',
-        'Campaign Optimization'
+        'Campaign Optimization',
       ],
-      color: 'orange'
     },
     {
       id: 'seo',
@@ -133,7 +118,7 @@ const Services = () => {
         'Search Engine Ranking - Climb to the top of Google',
         'Technical SEO Audit - Identify and fix issues',
         'Keyword Research - Target the right search terms',
-        'Content Optimization - SEO-friendly content'
+        'Content Optimization - SEO-friendly content',
       ],
       benefits: [
         'Higher Google Rankings',
@@ -141,9 +126,8 @@ const Services = () => {
         'Better User Experience',
         'Improved Conversion Rates',
         'Detailed Analytics Reports',
-        'Ongoing Monitoring & Updates'
+        'Ongoing Monitoring & Updates',
       ],
-      color: 'cyan'
     },
     {
       id: 'support',
@@ -157,7 +141,7 @@ const Services = () => {
         'Bug Fixes & Updates - Quick problem resolution',
         'Hosting Support - Reliable server management',
         'Domain Management - Renewal and DNS configuration',
-        'Performance Monitoring - Uptime and speed tracking'
+        'Performance Monitoring - Uptime and speed tracking',
       ],
       benefits: [
         '24/7 Emergency Support',
@@ -165,200 +149,137 @@ const Services = () => {
         'Security Updates',
         'Priority Response Time',
         'Monthly Reports',
-        'Flexible Plans'
+        'Flexible Plans',
       ],
-      color: 'red'
-    }
+    },
   ];
 
-  const colorClasses = {
-    blue: {
-      bg: 'bg-blue-100',
-      text: 'text-blue-600',
-      hover: 'hover:bg-blue-600',
-      gradient: 'from-blue-600 to-cyan-500'
-    },
-    purple: {
-      bg: 'bg-purple-100',
-      text: 'text-purple-600',
-      hover: 'hover:bg-purple-600',
-      gradient: 'from-purple-600 to-pink-500'
-    },
-    green: {
-      bg: 'bg-green-100',
-      text: 'text-green-600',
-      hover: 'hover:bg-green-600',
-      gradient: 'from-green-600 to-emerald-500'
-    },
-    orange: {
-      bg: 'bg-orange-100',
-      text: 'text-orange-600',
-      hover: 'hover:bg-orange-600',
-      gradient: 'from-orange-600 to-red-500'
-    },
-    cyan: {
-      bg: 'bg-cyan-100',
-      text: 'text-cyan-600',
-      hover: 'hover:bg-cyan-600',
-      gradient: 'from-cyan-600 to-blue-500'
-    },
-    red: {
-      bg: 'bg-red-100',
-      text: 'text-red-600',
-      hover: 'hover:bg-red-600',
-      gradient: 'from-red-600 to-orange-500'
-    }
-  };
+  const processSteps = [
+    { step: '01', title: 'Consultation', description: 'Discuss your needs and goals' },
+    { step: '02', title: 'Planning', description: 'Create a detailed project roadmap' },
+    { step: '03', title: 'Development', description: 'Build your solution with expertise' },
+    { step: '04', title: 'Launch & Support', description: 'Go live and provide ongoing support' },
+  ];
 
   return (
-    <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-primary-900 to-primary-700 text-white py-20">
-        <div className="section-container text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">
+    <div className="min-h-screen bg-black text-white">
+      <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
+        <div className="dot-grid absolute inset-0 opacity-40" />
+        <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
+        <div className="relative mx-auto max-w-[1200px] text-center">
+          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A1AA]">
+            Services
+          </span>
+          <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
             Complete Digital Solutions
           </h1>
-          <p className="text-xl text-gray-200 max-w-3xl mx-auto">
-            From websites to mobile apps, marketing to maintenance - we provide everything 
-            your business needs to succeed in the digital world.
+          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
+            From websites to mobile apps, marketing to maintenance - we provide everything your business needs to succeed in the digital world.
           </p>
         </div>
       </section>
 
-      {/* Services Grid */}
-      <section className="section-padding bg-gray-50">
-        <div className="section-container">
-          <div className="space-y-20">
-            {mainServices.map((service, index) => {
-              const colors = colorClasses[service.color];
-              const isEven = index % 2 === 0;
-              
-              return (
-                <div 
-                  key={service.id} 
-                  id={service.id}
-                  className="scroll-mt-20"
-                >
-                  <div className={`grid md:grid-cols-2 gap-12 items-center ${isEven ? '' : 'md:grid-flow-dense'}`}>
-                    {/* Content */}
-                    <div className={isEven ? 'md:order-1' : 'md:order-2'}>
-                      <div className={`inline-block px-4 py-2 ${colors.bg} ${colors.text} rounded-full text-sm font-medium mb-4`}>
-                        {service.tagline}
-                      </div>
-                      <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                        {service.title}
-                      </h2>
-                      <p className="text-lg text-gray-600 mb-6">
-                        {service.description}
-                      </p>
+      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1200px] space-y-16">
+          {mainServices.map((service, index) => {
+            const isEven = index % 2 === 0;
 
-                      <div className="space-y-6">
-                        <div>
-                          <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center">
-                            <Layers className="w-5 h-5 mr-2 text-primary-600" />
-                            What We Offer
-                          </h3>
-                          <ul className="space-y-2">
-                            {service.features.map((feature, idx) => (
-                              <li key={idx} className="flex items-start text-gray-700">
-                                <CheckCircle className="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" />
-                                <span>{feature}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
+            return (
+              <article key={service.id} id={service.id} className="scroll-mt-28">
+                <div className={`grid items-center gap-8 lg:grid-cols-2 ${isEven ? '' : 'lg:[&>*:first-child]:order-2'}`}>
+                  <div className="dark-card">
+                    <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">
+                      {service.tagline}
+                    </span>
+                    <h2 className="mt-5 text-3xl font-bold tracking-[-0.02em] text-white sm:text-4xl">{service.title}</h2>
+                    <p className="mt-4 text-lg leading-8 text-[#A1A1AA]">{service.description}</p>
 
-                        <div>
-                          <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center">
-                            <Zap className="w-5 h-5 mr-2 text-primary-600" />
-                            Benefits
-                          </h3>
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            {service.benefits.map((benefit, idx) => (
-                              <div key={idx} className="flex items-center text-sm text-gray-700">
-                                <div className={`w-2 h-2 rounded-full ${colors.bg} ${colors.text} mr-2`}></div>
-                                {benefit}
-                              </div>
-                            ))}
-                          </div>
-                        </div>
+                    <div className="mt-8 grid gap-8 md:grid-cols-2">
+                      <div>
+                        <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-white">
+                          <Layers className="h-5 w-5 text-[#9B5CF6]" />
+                          What We Offer
+                        </h3>
+                        <ul className="space-y-3">
+                          {service.features.map((feature) => (
+                            <li key={feature} className="flex items-start gap-3 text-sm leading-6 text-[#A1A1AA]">
+                              <CheckCircle className="mt-0.5 h-4 w-4 flex-none text-[#9B5CF6]" />
+                              {feature}
+                            </li>
+                          ))}
+                        </ul>
                       </div>
 
-                      <Link 
-                        to="/contact" 
-                        className={`mt-6 inline-flex items-center px-6 py-3 bg-gradient-to-r ${colors.gradient} text-white rounded-lg font-medium hover:shadow-xl transition-all`}
-                      >
-                        Get Started
-                        <ArrowRight className="ml-2 w-5 h-5" />
-                      </Link>
+                      <div>
+                        <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-white">
+                          <Zap className="h-5 w-5 text-[#9B5CF6]" />
+                          Benefits
+                        </h3>
+                        <div className="space-y-3">
+                          {service.benefits.map((benefit) => (
+                            <div key={benefit} className="flex items-center gap-3 text-sm text-[#A1A1AA]">
+                              <span className="h-2 w-2 rounded-full bg-[#9B5CF6]" />
+                              {benefit}
+                            </div>
+                          ))}
+                        </div>
+                      </div>
                     </div>
 
-                    {/* Visual */}
-                    <div className={isEven ? 'md:order-2' : 'md:order-1'}>
-                      <div className="relative">
-                        <div className={`bg-gradient-to-br ${colors.gradient} rounded-2xl p-12 shadow-2xl`}>
-                          <service.icon className="w-32 h-32 mx-auto text-white opacity-90" />
-                        </div>
-                        <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-accent-400 rounded-full blur-3xl opacity-30"></div>
-                        <div className="absolute -top-4 -left-4 w-24 h-24 bg-cyan-400 rounded-full blur-3xl opacity-30"></div>
+                    <Link to="/contact" className="btn-glow mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-black">
+                      Get Started
+                      <ArrowRight className="h-5 w-5" />
+                    </Link>
+                  </div>
+
+                  <div className="relative min-h-[320px] overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-10 shadow-[0_0_60px_rgba(124,58,237,0.18)]">
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(124,58,237,0.32),transparent_45%)]" />
+                    <div className="relative flex h-full min-h-[260px] items-center justify-center">
+                      <div className="flex h-36 w-36 items-center justify-center rounded-[2rem] border border-[#7C3AED]/50 bg-[#7C3AED]/10">
+                        <service.icon className="h-20 w-20 text-white" />
                       </div>
                     </div>
                   </div>
                 </div>
-              );
-            })}
-          </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 
-      {/* Process Section */}
-      <section className="section-padding bg-white">
-        <div className="section-container">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Our Simple Process
-            </h2>
-            <p className="text-lg text-gray-600">
-              We make it easy to get started and deliver results fast.
-            </p>
+      <section className="px-4 py-28 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1200px]">
+          <div className="mx-auto mb-14 max-w-3xl text-center">
+            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Our Simple Process</h2>
+            <p className="mt-4 text-lg text-[#A1A1AA]">We make it easy to get started and deliver results fast.</p>
           </div>
 
-          <div className="grid md:grid-cols-4 gap-8">
-            {[
-              { step: '01', title: 'Consultation', description: 'Discuss your needs and goals' },
-              { step: '02', title: 'Planning', description: 'Create a detailed project roadmap' },
-              { step: '03', title: 'Development', description: 'Build your solution with expertise' },
-              { step: '04', title: 'Launch & Support', description: 'Go live and provide ongoing support' }
-            ].map((process, index) => (
-              <div key={index} className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-primary-600 to-cyan-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-white">{process.step}</span>
+          <div className="grid gap-5 md:grid-cols-4">
+            {processSteps.map((process, index) => (
+              <div key={process.step} className="dark-card text-center">
+                <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 text-xl font-bold text-white">
+                  {process.step}
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">{process.title}</h3>
-                <p className="text-gray-600">{process.description}</p>
-                {index < 3 && (
-                  <ArrowRight className="w-6 h-6 text-gray-400 mx-auto mt-4 hidden md:block" />
-                )}
+                <h3 className="text-xl font-bold text-white">{process.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#A1A1AA]">{process.description}</p>
+                {index < 3 && <ArrowRight className="mx-auto mt-5 hidden h-5 w-5 text-[#52525B] md:block" />}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-gradient-to-r from-primary-600 to-cyan-500">
-        <div className="section-container text-center text-white">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Ready to Get Started?
-          </h2>
-          <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
+      <section className="px-4 pb-28 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1200px] rounded-2xl border border-[#7C3AED]/40 bg-[radial-gradient(circle_at_50%_0%,rgba(124,58,237,0.26),#0A0A0A_48%,#000_100%)] px-6 py-16 text-center shadow-[0_0_60px_rgba(124,58,237,0.25)]">
+          <h2 className="text-4xl font-bold tracking-[-0.02em]">Ready to Get Started?</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-[#A1A1AA]">
             Let's discuss your project and create something amazing together.
           </p>
-          <div className="flex flex-wrap gap-4 justify-center">
-            <Link to="/contact" className="btn-secondary bg-white text-primary-700 hover:bg-gray-100">
+          <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+            <Link to="/contact" className="btn-glow rounded-full bg-white px-7 py-3.5 font-semibold text-black">
               Get Free Quote
             </Link>
-            <Link to="/pricing" className="px-6 py-3 border-2 border-white text-white rounded-lg font-medium hover:bg-white hover:text-primary-700 transition-all">
+            <Link to="/pricing" className="btn-ghost-fill rounded-full border border-[#2A2A2A] px-7 py-3.5 font-semibold text-white">
               View Pricing
             </Link>
           </div>

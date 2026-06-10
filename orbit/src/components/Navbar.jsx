@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -28,47 +28,42 @@ const Navbar = () => {
   const isActive = (path) => location.pathname === path;
 
   return (
-    <nav className="bg-white shadow-lg sticky top-0 z-50 border-b border-gray-100">
+    <nav className="sticky top-0 z-50 border-b border-[#1F1F1F] bg-black/70 text-white shadow-[0_1px_0_rgba(255,255,255,0.03)] backdrop-blur-xl">
       <div className="section-container">
-        <div className="flex justify-between items-center h-20">
-          {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3 group">
-           <img src="/Logos/2.png" alt="Logo" className="h-20 w-59" />
+        <div className="flex h-20 items-center justify-between">
+          <Link to="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
+            <img src="/Logos/3.png" alt="Orbit Solution" className="h-14 w-auto object-contain" />
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-2">
+          <div className="hidden items-center gap-1 rounded-full border border-[#1F1F1F] bg-[#0A0A0A]/80 p-1 md:flex">
             {navigation.map((item) => (
-              <div 
-                key={item.name} 
+              <div
+                key={item.name}
                 className="relative"
                 onMouseEnter={() => item.hasDropdown && setServicesOpen(true)}
                 onMouseLeave={() => item.hasDropdown && setServicesOpen(false)}
               >
                 <Link
                   to={item.path}
-                  className={`px-4 py-2 rounded-lg font-medium transition-all duration-200 flex items-center ${
+                  className={`flex items-center rounded-full px-4 py-2 text-sm font-medium transition ${
                     isActive(item.path)
-                      ? 'text-primary-600 bg-primary-50'
-                      : 'text-gray-700 hover:text-primary-600 hover:bg-gray-50'
+                      ? 'bg-white text-black'
+                      : 'text-[#A1A1AA] hover:bg-[#111111] hover:text-white'
                   }`}
                 >
                   {item.name}
                   {item.hasDropdown && (
-                    <ChevronDown className={`ml-1 w-4 h-4 transition-transform duration-200 ${servicesOpen ? 'rotate-180' : ''}`} />
+                    <ChevronDown className={`ml-1 h-4 w-4 transition-transform ${servicesOpen ? 'rotate-180' : ''}`} />
                   )}
                 </Link>
-                
-                {/* Services Dropdown */}
+
                 {item.hasDropdown && servicesOpen && (
-                  <div 
-                    className="absolute left-0 mt-1 w-64 bg-white rounded-xl shadow-2xl py-2 border border-gray-100 animate-fade-in"
-                  >
+                  <div className="absolute left-0 top-full mt-2 w-64 rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-2 shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
                     {services.map((service) => (
                       <a
                         key={service.name}
                         href={service.path}
-                        className="block px-5 py-3 text-sm text-gray-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-150 first:rounded-t-xl last:rounded-b-xl"
+                        className="block rounded-xl px-4 py-3 text-sm text-[#A1A1AA] transition hover:bg-[#111111] hover:text-white"
                         onClick={() => setServicesOpen(false)}
                       >
                         {service.name}
@@ -78,47 +73,45 @@ const Navbar = () => {
                 )}
               </div>
             ))}
-            <Link to="/contact" className="ml-4 btn-primary text-sm">
+          </div>
+
+          <div className="hidden items-center gap-3 md:flex">
+            <Link to="/contact" className="btn-glow rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black">
               Get Started
             </Link>
           </div>
 
-          {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors duration-200"
+            className="rounded-full border border-[#2A2A2A] p-2 text-white transition hover:border-[#7C3AED] md:hidden"
             aria-label="Toggle menu"
+            type="button"
           >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
 
-        {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden pb-4 space-y-1 animate-slide-down border-t border-gray-100">
+          <div className="space-y-2 border-t border-[#1F1F1F] pb-5 pt-4 md:hidden">
             {navigation.map((item) => (
               <Link
                 key={item.name}
                 to={item.path}
-                className={`block px-4 py-3 rounded-lg font-medium transition-colors duration-200 ${
-                  isActive(item.path)
-                    ? 'text-primary-600 bg-primary-50'
-                    : 'text-gray-700 hover:bg-gray-50'
+                className={`block rounded-2xl px-4 py-3 font-medium transition ${
+                  isActive(item.path) ? 'bg-white text-black' : 'text-[#A1A1AA] hover:bg-[#111111] hover:text-white'
                 }`}
                 onClick={() => setIsOpen(false)}
               >
                 {item.name}
               </Link>
             ))}
-            <div className="pt-3 px-4">
-              <Link
-                to="/contact"
-                className="block text-center btn-primary"
-                onClick={() => setIsOpen(false)}
-              >
-                Get Started
-              </Link>
-            </div>
+            <Link
+              to="/contact"
+              className="mt-3 block rounded-full bg-white px-5 py-3 text-center font-semibold text-black"
+              onClick={() => setIsOpen(false)}
+            >
+              Get Started
+            </Link>
           </div>
         )}
       </div>
