@@ -15,105 +15,7 @@ const Portfolio = () => {
   ];
 
   const projects = [
-    {
-      id: 1,
-      title: 'ABC Trading - Corporate Website',
-      category: 'website',
-      client: 'ABC Trading Ltd',
-      industry: 'Import/Export',
-      problem: 'No online presence, missing out on international business opportunities.',
-      solution: 'Built a professional multilingual corporate website with product catalog, inquiry forms, and company profile.',
-      result: '40% increase in international inquiries within 3 months. Enhanced brand credibility.',
-      technologies: ['React', 'Node.js', 'MongoDB'],
-    },
-    {
-      id: 2,
-      title: 'Fashion Boutique - Inventory System',
-      category: 'software',
-      client: 'Fashion Boutique',
-      industry: 'Retail Fashion',
-      problem: 'Manual inventory tracking causing stock errors and time wastage.',
-      solution: 'Custom inventory management system with barcode scanning, stock alerts, and sales analytics.',
-      result: 'Saved 10+ hours weekly. Reduced stock errors by 95%. Real-time inventory visibility.',
-      technologies: ['React', 'Express', 'PostgreSQL'],
-    },
-    {
-      id: 3,
-      title: 'Healthy Bites - Food Delivery App',
-      category: 'mobile',
-      client: 'Healthy Bites',
-      industry: 'Food & Beverage',
-      problem: 'Relying on third-party apps with high commission fees.',
-      solution: 'Custom mobile app for iOS and Android with order management, payment integration, and delivery tracking.',
-      result: 'Reduced commission costs by 60%. Direct customer relationships. 500+ app downloads in first month.',
-      technologies: ['React Native', 'Firebase', 'Stripe'],
-    },
-    {
-      id: 4,
-      title: 'Tech Gadgets - E-commerce Store',
-      category: 'ecommerce',
-      client: 'Tech Gadgets LK',
-      industry: 'Electronics Retail',
-      problem: 'Social media sales were unorganized and difficult to scale.',
-      solution: 'Full-featured e-commerce website with payment gateway, inventory sync, and order management.',
-      result: '3x increase in monthly sales. Professional brand image. Automated order processing.',
-      technologies: ['Next.js', 'Stripe', 'PostgreSQL'],
-    },
-    {
-      id: 5,
-      title: 'Dental Care - Booking System',
-      category: 'software',
-      client: 'Smile Dental Care',
-      industry: 'Healthcare',
-      problem: 'Phone-based appointment booking causing double bookings and confusion.',
-      solution: 'Online appointment booking system with calendar management, SMS reminders, and patient records.',
-      result: 'Eliminated double bookings. 70% of appointments now booked online. Better patient experience.',
-      technologies: ['Vue.js', 'Node.js', 'MySQL'],
-    },
-    {
-      id: 6,
-      title: 'Local Restaurant - Digital Marketing',
-      category: 'marketing',
-      client: 'Spice Garden Restaurant',
-      industry: 'Restaurant',
-      problem: 'Low foot traffic and minimal online visibility.',
-      solution: 'Comprehensive digital marketing campaign including social media, Google Ads, and local SEO.',
-      result: '150% increase in walk-in customers. 5-star Google ratings. Featured in local food blogs.',
-      technologies: ['Meta Ads', 'Google Ads', 'SEO'],
-    },
-    {
-      id: 7,
-      title: 'Fitness Center - Membership Portal',
-      category: 'software',
-      client: 'FitLife Gym',
-      industry: 'Fitness & Wellness',
-      problem: 'Manual membership tracking and payment collection inefficiencies.',
-      solution: 'Member portal with subscription management, attendance tracking, and automated billing.',
-      result: '90% members using online portal. Automated renewals. Better member engagement.',
-      technologies: ['React', 'Express', 'Stripe'],
-    },
-    {
-      id: 8,
-      title: 'Education Academy - Learning Platform',
-      category: 'website',
-      client: 'Smart Learn Academy',
-      industry: 'Education',
-      problem: 'Unable to offer online classes during pandemic.',
-      solution: 'E-learning platform with video lessons, quizzes, progress tracking, and payment integration.',
-      result: 'Reached 200+ students nationwide. 95% student satisfaction. New revenue stream.',
-      technologies: ['React', 'Node.js', 'AWS'],
-    },
-    {
-      id: 9,
-      title: 'Salon Booking App',
-      category: 'mobile',
-      client: 'Glamour Salon',
-      industry: 'Beauty & Wellness',
-      problem: 'Customers calling for appointments; staff too busy to answer.',
-      solution: 'Mobile app allowing customers to book services, view stylist availability, and make payments.',
-      result: '80% bookings via app. Reduced missed calls. Higher customer retention.',
-      technologies: ['Flutter', 'Firebase'],
-    },
+   
   ];
 
   const filteredProjects = projects.filter((project) => {
@@ -224,8 +126,8 @@ const Portfolio = () => {
           {filteredProjects.length === 0 && (
             <div className="py-16 text-center">
               <Filter className="mx-auto mb-4 h-16 w-16 text-[#52525B]" />
-              <h3 className="text-xl font-semibold text-white">No projects found</h3>
-              <p className="mt-2 text-[#A1A1AA]">Try adjusting your filters or search term</p>
+              <h3 className="text-xl font-semibold text-white">Under Maintenance</h3>
+              <p className="mt-2 text-[#A1A1AA]">We are currently updating our portfolio with our latest work. Please check back soon! </p>
             </div>
           )}
         </div>

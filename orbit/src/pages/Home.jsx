@@ -82,30 +82,16 @@ const Home = () => {
   ];
 
   const testimonials = [
+   
     {
-      name: 'Ravi Perera',
-      title: 'Owner',
-      company: 'ABC Trading',
-      text: 'Orbit Solution transformed our online presence. Our website is beautiful and our sales have increased by 40%!',
-      initials: 'RP',
-      logo: 'ABC',
-    },
-    {
-      name: 'Sanduni Fernando',
-      title: 'Founder',
-      company: 'Fashion Boutique',
-      text: 'The inventory system they built has saved us hours every week. Highly recommended for any business!',
+      name: 'Car Expert',
+      title: 'Australia',
+      company: '',
+      text: 'The AI RAG system has revolutionized how we interact with our customers. It\'s intelligent, efficient, and always ready to help.',
       initials: 'SF',
       logo: 'FB',
     },
-    {
-      name: 'Kasun Silva',
-      title: 'CEO',
-      company: 'Tech Startup',
-      text: 'Professional team, affordable pricing, and excellent results. They delivered exactly what we needed.',
-      initials: 'KS',
-      logo: 'TS',
-    },
+   
   ];
 
   const tabs = {

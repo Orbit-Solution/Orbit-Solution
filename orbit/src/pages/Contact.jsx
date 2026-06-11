@@ -63,23 +63,23 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: '+94 77 123 4567',
-      link: 'tel:+94771234567',
+      details: '+94 76 772 6096',
+      link: 'tel:+94767726096',
       description: 'Mon-Fri 9am to 6pm',
     },
     {
       icon: Mail,
       title: 'Email',
-      details: 'info@orbitsolution.lk',
-      link: 'mailto:info@orbitsolution.lk',
+      details: 'info@orbitsolution.site',
+      link: 'mailto:info@orbitsolution.site',
       description: 'We reply within 24 hours',
     },
     {
       icon: MapPin,
       title: 'Office',
-      details: 'Colombo, Sri Lanka',
+      details: 'Orbit Solutions, Angulana Station Road, Laxapathiya, Sri Lanka',
       link: '#',
-      description: 'Visit by appointment',
+      description: 'Visit by appointment only',
     },
   ];
 
