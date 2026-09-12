@@ -20,7 +20,7 @@ const Navbar = () => {
     { name: 'Website Development', path: '/services#web' },
     { name: 'Custom Software', path: '/services#software' },
     { name: 'Mobile Apps', path: '/services#mobile' },
-    { name: 'Digital Marketing', path: '/services#marketing' },
+    { name: 'AI & Automation', path: '/services#ai-automation' },
     { name: 'SEO & Optimization', path: '/services#seo' },
     { name: 'Support & Maintenance', path: '/services#support' },
   ];
@@ -31,8 +31,14 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 border-b border-[#1F1F1F] bg-black/70 text-white shadow-[0_1px_0_rgba(255,255,255,0.03)] backdrop-blur-xl">
       <div className="section-container">
         <div className="flex h-20 items-center justify-between">
-          <Link to="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
-            <img src="/Logos/3.png" alt="Orbit Solution" className="h-14 w-auto object-contain" />
+          <Link to="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)} aria-label="Orbit Solution Homepage">
+            <img
+              src="/Logos/3.png"
+              alt="Orbit Solution Logo"
+              width="56"
+              height="56"
+              className="h-14 w-auto object-contain"
+            />
           </Link>
 
           <div className="hidden items-center gap-1 rounded-full border border-[#1F1F1F] bg-[#0A0A0A]/80 p-1 md:flex">
@@ -60,14 +66,14 @@ const Navbar = () => {
                 {item.hasDropdown && servicesOpen && (
                   <div className="absolute left-0 top-full mt-2 w-64 rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-2 shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
                     {services.map((service) => (
-                      <a
+                      <Link
                         key={service.name}
-                        href={service.path}
+                        to={service.path}
                         className="block rounded-xl px-4 py-3 text-sm text-[#A1A1AA] transition hover:bg-[#111111] hover:text-white"
                         onClick={() => setServicesOpen(false)}
                       >
                         {service.name}
-                      </a>
+                      </Link>
                     ))}
                   </div>
                 )}
@@ -84,7 +90,7 @@ const Navbar = () => {
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="rounded-full border border-[#2A2A2A] p-2 text-white transition hover:border-[#7C3AED] md:hidden"
-            aria-label="Toggle menu"
+            aria-label="Toggle navigation menu"
             type="button"
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}

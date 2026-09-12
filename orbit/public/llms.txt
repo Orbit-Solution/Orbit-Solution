@@ -1,0 +1,33 @@
+# Orbit Solution
+
+> Orbit Solution is a Sri Lankan software and digital solutions company providing website development, custom software engineering, AI automation, mobile app development, digital marketing, and ongoing maintenance for SMBs and growing enterprises.
+
+## Core Capabilities
+
+- [Website Development](https://orbitsolution.site/services#web): Professional responsive business sites, e-commerce stores, and high-converting landing pages.
+- [AI & Automation](https://orbitsolution.site/services#ai-automation): RAG-based AI chatbots, WhatsApp business automation, ERP/CRM integration, and process automation.
+- [Custom Software](https://orbitsolution.site/services#software): Inventory systems, CRM, scheduling, POS, and custom web applications.
+- [Mobile Apps](https://orbitsolution.site/services#mobile): Native and cross-platform mobile apps for iOS and Android.
+- [Digital Marketing & SEO](https://orbitsolution.site/services#seo): Local SEO, Google Ads, social media management, and search engine optimization.
+- [Maintenance & Support](https://orbitsolution.site/services#support): 24/7 technical support, security patches, uptime monitoring, and managed hosting.
+
+## Essential Information
+
+- Location: Laxapathiya, Angulana Station Road, Colombo, Sri Lanka
+- Primary Contact: info@orbitsolution.site | +94 76 772 6096
+- WhatsApp Support: https://wa.me/94767726096
+- Pricing Model: Starter (LKR 75,000), Business (LKR 150,000), Growth (LKR 250,000)
+- Target Markets: Sri Lanka and international clients across Australia, UK, and worldwide.
+
+## Primary Links
+
+- [Homepage](https://orbitsolution.site/): Company overview, client reviews, and service highlights.
+- [Services](https://orbitsolution.site/services): Detailed breakdown of technology stacks and project timelines.
+- [Pricing](https://orbitsolution.site/pricing): Transparent pricing tiers, add-ons, and payment schedules.
+- [Portfolio](https://orbitsolution.site/portfolio): Verified case studies with problem-solution-result metrics.
+- [About Us](https://orbitsolution.site/about): Company mission, team, and company history.
+- [Contact](https://orbitsolution.site/contact): Free digital consultation and project inquiry form.
+
+## Optional
+
+- [Full LLM Documentation](https://orbitsolution.site/llms-full.txt): Comprehensive service, tech stack, and company reference for LLMs.

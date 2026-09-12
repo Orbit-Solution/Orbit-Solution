@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import {
   ArrowRight,
   CheckCircle,
@@ -84,7 +85,7 @@ const Services = () => {
       ],
     },
     {
-      id: 'AI/Automation',
+      id: 'ai-automation',
       icon: TrendingUp,
       title: 'AI & Automation',
       description: 'Leverage the power of artificial intelligence and automation to streamline your business processes.',
@@ -161,8 +162,49 @@ const Services = () => {
     { step: '04', title: 'Launch & Support', description: 'Go live and provide ongoing support' },
   ];
 
+  const servicesSchema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://orbitsolution.site/services" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Website Development Sri Lanka",
+      "serviceType": "Web Development",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "description": "Professional responsive website design, business websites, and e-commerce stores."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Custom Software & Web Applications",
+      "serviceType": "Software Engineering",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "description": "Custom inventory systems, CRM, scheduling, and tailored cloud applications."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "AI & Business Automation",
+      "serviceType": "AI Automation",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "description": "RAG chatbots, WhatsApp automation, and business workflow optimization."
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-black text-white">
+      <SEO
+        title="Digital Services, Web & AI Development | Orbit Solution"
+        description="Explore Orbit Solution's digital services: Website Development, AI Automation, Custom Software, Mobile Apps, and SEO in Sri Lanka."
+        canonical="https://orbitsolution.site/services"
+        schema={servicesSchema}
+      />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
         <div className="dot-grid absolute inset-0 opacity-40" />
         <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />

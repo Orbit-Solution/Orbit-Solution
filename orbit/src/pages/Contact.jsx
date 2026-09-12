@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CheckCircle, Mail, MapPin, Phone, Send } from 'lucide-react';
+import SEO from '../components/SEO';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -63,8 +64,8 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: '+94 76 772 6096',
-      link: 'tel:+94767726096',
+      details: '+94 72 985 5168',
+      link: 'tel:+94729855168',
       description: 'Mon-Fri 9am to 6pm',
     },
     {
@@ -78,7 +79,7 @@ const Contact = () => {
       icon: MapPin,
       title: 'Office',
       details: 'Orbit Solutions, Angulana Station Road, Laxapathiya, Sri Lanka',
-      link: '#',
+      link: 'https://www.google.com/maps/search/?api=1&query=Angulana+Station+Road+Laxapathiya+Sri+Lanka',
       description: 'Visit by appointment only',
     },
   ];
@@ -106,8 +107,46 @@ const Contact = () => {
     'w-full rounded-2xl border border-[#2A2A2A] bg-black px-4 py-3 text-white outline-none transition placeholder:text-[#52525B] focus:border-[#7C3AED] focus:ring-2 focus:ring-[#7C3AED]/20';
   const labelClass = 'mb-2 block text-sm font-medium text-[#A1A1AA]';
 
+  const contactSchema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://orbitsolution.site/contact" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Orbit Solution",
+      "url": "https://orbitsolution.site/contact",
+      "description": "Get in touch with Orbit Solution for a free consultation or digital project quote.",
+      "mainEntity": {
+        "@type": "LocalBusiness",
+        "name": "Orbit Solution",
+        "telephone": "+94 72 985 5168",
+        "email": "info@orbitsolution.site",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Angulana Station Road, Laxapathiya",
+          "addressLocality": "Moratuwa / Colombo",
+          "addressRegion": "Western Province",
+          "postalCode": "10400",
+          "addressCountry": "LK"
+        }
+      }
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-black text-white">
+      <SEO
+        title="Contact Us & Free Quote | Orbit Solution Sri Lanka"
+        description="Contact Orbit Solution for high-converting website design, AI automation, or custom software development. Fast response within 2 business hours."
+        canonical="https://orbitsolution.site/contact"
+        schema={contactSchema}
+      />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
         <div className="dot-grid absolute inset-0 opacity-40" />
         <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
@@ -218,7 +257,7 @@ const Contact = () => {
             <div className="rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 p-6 shadow-[0_0_40px_rgba(124,58,237,0.18)]">
               <h3 className="text-xl font-bold text-white">Need Quick Help?</h3>
               <p className="mt-2 text-[#A1A1AA]">Chat with us on WhatsApp for instant support.</p>
-              <a href="https://wa.me/94771234567" target="_blank" rel="noopener noreferrer" className="btn-glow mt-5 flex w-full items-center justify-center rounded-full bg-white px-5 py-3 font-semibold text-black">
+              <a href="https://wa.me/94729855168" target="_blank" rel="noopener noreferrer" className="btn-glow mt-5 flex w-full items-center justify-center rounded-full bg-white px-5 py-3 font-semibold text-black">
                 Chat on WhatsApp
               </a>
             </div>

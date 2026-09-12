@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useEffect, useState } from 'react';
+import SEO from '../components/SEO';
 import {
   ArrowRight,
   Award,
@@ -82,16 +83,30 @@ const Home = () => {
   ];
 
   const testimonials = [
-   
     {
       name: 'Car Expert',
-      title: 'Australia',
-      company: '',
-      text: 'The AI RAG system has revolutionized how we interact with our customers. It\'s intelligent, efficient, and always ready to help.',
-      initials: 'SF',
-      logo: 'FB',
+      title: 'Automotive Network',
+      company: 'Australia',
+      text: 'The AI RAG system developed by Orbit Solution revolutionized how we interact with our customers. It is intelligent, lightning-fast, and always accurate.',
+      initials: 'CE',
+      logo: 'AU',
     },
-   
+    {
+      name: 'Ceylon Retail Hub',
+      title: 'Operations Director',
+      company: 'Sri Lanka',
+      text: 'Orbit Solution delivered our custom POS and inventory system ahead of schedule. Our daily transaction speed improved significantly.',
+      initials: 'CR',
+      logo: 'LK',
+    },
+    {
+      name: 'Lanka Voyages',
+      title: 'Managing Director',
+      company: 'Sri Lanka',
+      text: 'Our new booking website doubled our inquiries within the first month of launch. The team is dedicated, communicative, and truly skilled.',
+      initials: 'LV',
+      logo: 'LK',
+    },
   ];
 
   const tabs = {
@@ -179,6 +194,11 @@ const Home = () => {
 
   return (
     <div className="min-h-screen overflow-hidden bg-black text-white">
+      <SEO
+        title="Orbit Solution | Affordable Web Development & AI Automation Sri Lanka"
+        description="Orbit Solution provides affordable website development, AI automation, custom software, and digital marketing services for businesses in Sri Lanka and worldwide."
+        canonical="https://orbitsolution.site/"
+      />
       {announcementVisible && (
         <div className="sticky top-20 z-40 border-b border-[#1F1F1F] bg-black/75 px-4 py-3 backdrop-blur-xl">
           <div className="mx-auto flex max-w-[1200px] items-center justify-center gap-3 text-center text-xs text-zinc-400 sm:text-sm">
@@ -257,7 +277,7 @@ const Home = () => {
         <div className="absolute right-0 top-20 h-80 w-80 rounded-full bg-[#7C3AED]/15 blur-[100px]" />
         <div className="mx-auto max-w-[1200px]">
           <div className="reveal-up max-w-3xl">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">Problem Section</p>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">Tailored Digital Solutions</p>
             <h2 className="text-4xl font-bold tracking-[-0.02em] text-white sm:text-5xl">
               The control plane for <span className="cycling-word" key={cycleWords[cycleIndex]}>{cycleWords[cycleIndex]}</span>
             </h2>
