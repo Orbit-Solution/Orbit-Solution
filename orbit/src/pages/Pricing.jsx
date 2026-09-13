@@ -150,8 +150,8 @@ const Pricing = () => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
-        { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://orbitsolution.site/pricing" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://www.orbitsolution.site/pricing" }
       ]
     },
     {
@@ -187,9 +187,9 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="Transparent Pricing Packages | Orbit Solution"
+        title="Web Development Pricing Sri Lanka | Orbit Solution"
         description="Affordable web development and custom software pricing in Sri Lanka. Packages from LKR 75,000 with 1 year free domain, hosting, and support included."
-        canonical="https://orbitsolution.site/pricing"
+        canonical="https://www.orbitsolution.site/pricing"
         schema={pricingSchema}
       />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
@@ -200,7 +200,7 @@ const Pricing = () => {
             Pricing
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Simple, Transparent Pricing
+            Web Development Pricing in Sri Lanka
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             No hidden fees. No surprises. Choose the package that fits your business needs.

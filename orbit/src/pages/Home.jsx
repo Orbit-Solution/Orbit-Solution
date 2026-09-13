@@ -195,9 +195,9 @@ const Home = () => {
   return (
     <div className="min-h-screen overflow-hidden bg-black text-white">
       <SEO
-        title="Orbit Solution | Affordable Web Development & AI Automation Sri Lanka"
-        description="Orbit Solution provides affordable website development, AI automation, custom software, and digital marketing services for businesses in Sri Lanka and worldwide."
-        canonical="https://orbitsolution.site/"
+        title="Orbit Solution | Web Development & AI Automation Sri Lanka"
+        description="Orbit Solution builds fast websites, AI automation, custom software, and digital marketing systems for businesses in Sri Lanka."
+        canonical="https://www.orbitsolution.site/"
       />
       {announcementVisible && (
         <div className="sticky top-20 z-40 border-b border-[#1F1F1F] bg-black/75 px-4 py-3 backdrop-blur-xl">
@@ -232,7 +232,7 @@ const Home = () => {
           </div>
 
           <h1 className="reveal-up mx-auto max-w-5xl text-5xl font-extrabold leading-[0.95] tracking-[-0.03em] text-white sm:text-7xl lg:text-[92px]">
-            Affordable Digital Solutions for Business Automation 
+            Web Development and AI Automation in Sri Lanka
           </h1>
           <p className="reveal-up mx-auto mt-7 max-w-3xl text-base leading-8 text-[#A1A1AA] sm:text-lg">
             We help businesses in Sri Lanka thrive online with professional websites, custom software, and digital marketing services.

@@ -1,4 +1,4 @@
-# robots.txt for https://orbitsolution.site
+# robots.txt for https://www.orbitsolution.site
 # Updated: 2026-09-12
 
 # Standard Search Engines
@@ -36,5 +36,5 @@ Allow: /
 Disallow: /api/
 
 # Sitemaps & LLM Context
-Sitemap: https://orbitsolution.site/sitemap.xml
-# LLM Context: https://orbitsolution.site/llms.txt
+Sitemap: https://www.orbitsolution.site/sitemap.xml
+# LLM Context: https://www.orbitsolution.site/llms.txt

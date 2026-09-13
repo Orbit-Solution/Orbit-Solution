@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone, ShieldCheck, Twitter } from 'lucide-react';
+import { Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -28,13 +28,6 @@ const Footer = () => {
     { name: 'Free Quote', path: '/contact' },
   ];
 
-  const socialLinks = [
-    { icon: Facebook, url: 'https://facebook.com', label: 'Follow Orbit Solution on Facebook' },
-    { icon: Instagram, url: 'https://instagram.com', label: 'Follow Orbit Solution on Instagram' },
-    { icon: Linkedin, url: 'https://linkedin.com', label: 'Connect with Orbit Solution on LinkedIn' },
-    { icon: Twitter, url: 'https://twitter.com', label: 'Follow Orbit Solution on Twitter / X' },
-  ];
-
   const certifications = ['SOC2 Compliant', 'GDPR Ready', 'SSL Encrypted', '24/7 Monitoring'];
 
   return (
@@ -59,20 +52,6 @@ const Footer = () => {
             <p className="text-sm leading-7">
               Empowering businesses in Sri Lanka and globally with modern websites, custom software, AI automation, and measurable digital growth.
             </p>
-            <div className="flex gap-3">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#2A2A2A] bg-[#0A0A0A] transition hover:border-[#7C3AED] hover:text-white hover:shadow-[0_0_20px_rgba(124,58,237,0.2)]"
-                  aria-label={social.label}
-                >
-                  <social.icon className="h-4 w-4" />
-                </a>
-              ))}
-            </div>
           </div>
 
           <div>

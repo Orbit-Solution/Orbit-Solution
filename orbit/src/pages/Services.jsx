@@ -167,8 +167,8 @@ const Services = () => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
-        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://orbitsolution.site/services" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.orbitsolution.site/services" }
       ]
     },
     {
@@ -176,7 +176,7 @@ const Services = () => {
       "@type": "Service",
       "name": "Website Development Sri Lanka",
       "serviceType": "Web Development",
-      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
       "description": "Professional responsive website design, business websites, and e-commerce stores."
     },
     {
@@ -184,7 +184,7 @@ const Services = () => {
       "@type": "Service",
       "name": "Custom Software & Web Applications",
       "serviceType": "Software Engineering",
-      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
       "description": "Custom inventory systems, CRM, scheduling, and tailored cloud applications."
     },
     {
@@ -192,17 +192,41 @@ const Services = () => {
       "@type": "Service",
       "name": "AI & Business Automation",
       "serviceType": "AI Automation",
-      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://orbitsolution.site" },
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
       "description": "RAG chatbots, WhatsApp automation, and business workflow optimization."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Mobile App Development Sri Lanka",
+      "serviceType": "Mobile App Development",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Cross-platform Android and iOS mobile app development for Sri Lankan businesses."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "SEO Services Sri Lanka",
+      "serviceType": "Search Engine Optimization",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Technical SEO, local SEO, speed optimization, and content strategy for Sri Lankan businesses."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Website Maintenance Sri Lanka",
+      "serviceType": "Website Maintenance",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Security updates, backups, hosting support, and performance monitoring for business websites."
     }
   ];
 
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="Digital Services, Web & AI Development | Orbit Solution"
-        description="Explore Orbit Solution's digital services: Website Development, AI Automation, Custom Software, Mobile Apps, and SEO in Sri Lanka."
-        canonical="https://orbitsolution.site/services"
+        title="Web Development, AI Automation & SEO Services Sri Lanka"
+        description="Explore web development, custom software, AI automation, mobile apps, SEO, and website support from Orbit Solution in Sri Lanka."
+        canonical="https://www.orbitsolution.site/services"
         schema={servicesSchema}
       />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
@@ -213,7 +237,7 @@ const Services = () => {
             Services
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Complete Digital Solutions
+            Digital Services for Sri Lankan Businesses
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             From websites to mobile apps, marketing to maintenance - we provide everything your business needs to succeed in the digital world.

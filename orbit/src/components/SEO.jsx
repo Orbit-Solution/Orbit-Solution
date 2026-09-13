@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { BUSINESS_NAME, SITE_URL, organizationSchema } from '../lib/seo';
 
 /**
  * Reusable SEO & Head Management Component for React Router SPA
@@ -10,13 +11,12 @@ const SEO = ({
   description,
   canonical,
   type = 'website',
-  image = 'https://orbitsolution.site/Logos/3.png',
+  image = `${SITE_URL}/Logos/3.png`,
   schema = null,
 }) => {
   const location = useLocation();
-  const siteName = 'Orbit Solution';
-  const defaultBaseUrl = 'https://orbitsolution.site';
-  const currentCanonical = canonical || `${defaultBaseUrl}${location.pathname}`;
+  const siteName = BUSINESS_NAME;
+  const currentCanonical = canonical || `${SITE_URL}${location.pathname}`;
 
   useEffect(() => {
     // 1. Update Document Title
@@ -55,6 +55,7 @@ const SEO = ({
     setMetaTag('property', 'og:url', currentCanonical);
     setMetaTag('property', 'og:type', type);
     setMetaTag('property', 'og:image', image);
+    setMetaTag('property', 'og:image:alt', `${siteName} logo`);
     setMetaTag('property', 'og:site_name', siteName);
 
     // 5. Update Twitter Card Tags
@@ -64,14 +65,15 @@ const SEO = ({
 
     // 6. Handle Route-Specific Structured Data (JSON-LD)
     let schemaScript = document.getElementById('route-schema');
-    if (schema) {
+    const schemaGraph = Array.isArray(schema) ? [organizationSchema, ...schema] : [organizationSchema, ...(schema ? [schema] : [])];
+    if (schemaGraph.length) {
       if (!schemaScript) {
         schemaScript = document.createElement('script');
         schemaScript.id = 'route-schema';
         schemaScript.type = 'application/ld+json';
         document.head.appendChild(schemaScript);
       }
-      schemaScript.textContent = JSON.stringify(schema);
+      schemaScript.textContent = JSON.stringify(schemaGraph);
     } else if (schemaScript) {
       schemaScript.remove();
     }

@@ -75,15 +75,15 @@ const Portfolio = () => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://orbitsolution.site/portfolio" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://www.orbitsolution.site/portfolio" }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Orbit Solution Case Studies & Portfolio",
-      "url": "https://orbitsolution.site/portfolio",
+      "url": "https://www.orbitsolution.site/portfolio",
       "description": "Featured client projects and software development case studies delivered by Orbit Solution.",
       "hasPart": projects.map((p) => ({
         "@type": "CreativeWork",
@@ -98,9 +98,9 @@ const Portfolio = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="Client Portfolio & Case Studies | Orbit Solution"
+        title="Web Development Case Studies Sri Lanka | Orbit Solution"
         description="Explore Orbit Solution's verified case studies in web development, AI automation, custom software, and mobile apps for businesses worldwide."
-        canonical="https://orbitsolution.site/portfolio"
+        canonical="https://www.orbitsolution.site/portfolio"
         schema={portfolioSchema}
       />
 
@@ -112,7 +112,7 @@ const Portfolio = () => {
             Portfolio
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Our Work Speaks for Itself
+            Sri Lankan Web and Software Case Studies
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             Real projects, real results. See how we've helped businesses transform digitally.

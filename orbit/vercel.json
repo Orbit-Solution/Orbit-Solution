@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "orbitsolution.site" }],
+      "destination": "https://www.orbitsolution.site/$1",
+      "permanent": true
+    }
+  ]
+}

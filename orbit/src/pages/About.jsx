@@ -91,28 +91,28 @@ const About = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="About Orbit Solution | Leading Tech Startup Sri Lanka"
+        title="About Orbit Solution | Sri Lankan Web & Software Team"
         description="Learn about Orbit Solution, our journey since 2019, our expert engineering team, and our mission to digitize small and medium businesses in Sri Lanka."
-        canonical="https://orbitsolution.site/about"
+        canonical="https://www.orbitsolution.site/about"
         schema={[
           {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
-              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://orbitsolution.site/about" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.orbitsolution.site/about" }
             ]
           },
           {
             "@context": "https://schema.org",
             "@type": "AboutPage",
             "name": "About Orbit Solution",
-            "url": "https://orbitsolution.site/about",
+            "url": "https://www.orbitsolution.site/about",
             "description": "Information about Orbit Solution, mission, history, and development team.",
             "mainEntity": {
               "@type": "Organization",
               "name": "Orbit Solution",
-              "url": "https://orbitsolution.site",
+              "url": "https://www.orbitsolution.site",
               "foundingDate": "2019"
             }
           }
@@ -126,7 +126,7 @@ const About = () => {
             About
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            About Orbit Solution
+            About Orbit Solution in Sri Lanka
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             Empowering small and medium businesses with affordable, innovative digital solutions since 2019.

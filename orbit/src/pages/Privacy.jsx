@@ -8,12 +8,12 @@ const Privacy = () => {
       <SEO
         title="Privacy Policy | Orbit Solution Sri Lanka"
         description="Read the Privacy Policy of Orbit Solution. Learn how we collect, protect, and handle data for our website and digital services."
-        canonical="https://orbitsolution.site/privacy"
+        canonical="https://www.orbitsolution.site/privacy"
         schema={{
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Privacy Policy",
-          "url": "https://orbitsolution.site/privacy",
+          "url": "https://www.orbitsolution.site/privacy",
           "description": "Privacy policy and data protection practices of Orbit Solution.",
           "publisher": {
             "@type": "Organization",

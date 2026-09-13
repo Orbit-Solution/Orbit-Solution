@@ -64,7 +64,7 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: '+94 72 985 5168',
+      details: '+94 76 772 6096',
       link: 'tel:+94729855168',
       description: 'Mon-Fri 9am to 6pm',
     },
@@ -112,20 +112,20 @@ const Contact = () => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitsolution.site/" },
-        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://orbitsolution.site/contact" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.orbitsolution.site/contact" }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "ContactPage",
       "name": "Contact Orbit Solution",
-      "url": "https://orbitsolution.site/contact",
+      "url": "https://www.orbitsolution.site/contact",
       "description": "Get in touch with Orbit Solution for a free consultation or digital project quote.",
       "mainEntity": {
         "@type": "LocalBusiness",
         "name": "Orbit Solution",
-        "telephone": "+94 72 985 5168",
+        "telephone": "+94 76 772 6096",
         "email": "info@orbitsolution.site",
         "address": {
           "@type": "PostalAddress",
@@ -142,9 +142,9 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="Contact Us & Free Quote | Orbit Solution Sri Lanka"
+        title="Contact Orbit Solution | Web Development Sri Lanka"
         description="Contact Orbit Solution for high-converting website design, AI automation, or custom software development. Fast response within 2 business hours."
-        canonical="https://orbitsolution.site/contact"
+        canonical="https://www.orbitsolution.site/contact"
         schema={contactSchema}
       />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
@@ -155,7 +155,7 @@ const Contact = () => {
             Contact
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Let's Start Your Digital Journey
+            Start Your Sri Lankan Digital Project
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             Get a free consultation and quote. We typically respond within 2 hours during business hours.

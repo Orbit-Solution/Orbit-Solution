@@ -8,12 +8,12 @@ const Terms = () => {
       <SEO
         title="Terms of Service | Orbit Solution Sri Lanka"
         description="Review the Terms of Service for Orbit Solution. Understand our project engagement, development terms, and delivery commitments."
-        canonical="https://orbitsolution.site/terms"
+        canonical="https://www.orbitsolution.site/terms"
         schema={{
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Terms of Service",
-          "url": "https://orbitsolution.site/terms",
+          "url": "https://www.orbitsolution.site/terms",
           "description": "Terms of service and client agreements for Orbit Solution digital services.",
           "publisher": {
             "@type": "Organization",
