@@ -176,4 +176,4 @@ const Portfolio = () => {
   );
 };
 
-export default Products;
+export default Portfolio;
