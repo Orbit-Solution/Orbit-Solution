@@ -11,7 +11,7 @@ const Navbar = () => {
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services', hasDropdown: true },
     { name: 'About', path: '/about' },
-    { name: 'Portfolio', path: '/portfolio' },
+    { name: 'Products', path: '/products' },
     { name: 'Pricing', path: '/pricing' },
     { name: 'Contact', path: '/contact' },
   ];

@@ -118,8 +118,8 @@ const Home = () => {
     },
   };
 
-  const partnerLogos = ['Meta', 'Google', 'Shopify', 'WhatsApp', 'Stripe', 'HubSpot', 'Notion', 'Slack'];
-  const integrationLogos = ['Analytics', 'Search', 'CRM', 'Email', 'Ads', 'Payments', 'Inventory', 'Support'];
+ 
+  const integrationLogos = ['Analytics', 'SEO', 'CRM', 'ERP', 'Ad Sense', 'Payments', 'Inventory', 'IT Support' , 'AI'];
   const cycleWords = ['Websites', 'Automation', 'Marketing', 'Growth'];
 
   const faqs = [
@@ -141,7 +141,6 @@ const Home = () => {
     },
   ];
 
-  const marqueeItems = [...partnerLogos, ...partnerLogos];
   const integrationItems = [...integrationLogos, ...integrationLogos];
 
   useEffect(() => {
@@ -232,13 +231,7 @@ const Home = () => {
           <div className="reveal-up mt-16 space-y-4">
             <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#52525B]">Works with growing business tools</p>
             <div className="marquee-mask overflow-hidden">
-              <div className="marquee-track">
-                {marqueeItems.map((logo, index) => (
-                  <div key={`${logo}-${index}`} className="logo-tile">
-                    <span>{logo.slice(0, 2)}</span>
-                  </div>
-                ))}
-              </div>
+              
             </div>
             <div className="marquee-mask overflow-hidden">
               <div className="marquee-track marquee-reverse">
@@ -333,30 +326,12 @@ const Home = () => {
                   <span />
                   <span />
                 </div>
-                <div className="grid gap-4 md:grid-cols-3">
-                  <div className="rounded-xl border border-[#2A2A2A] bg-[#111111] p-4 md:col-span-2">
-                    <div className="mb-6 h-3 w-32 rounded-full bg-[#7C3AED]" />
-                    <div className="space-y-3">
-                      <div className="h-3 rounded-full bg-zinc-800" />
-                      <div className="h-3 w-4/5 rounded-full bg-zinc-800" />
-                      <div className="h-3 w-2/3 rounded-full bg-zinc-800" />
-                    </div>
-                    <div className="mt-8 h-44 rounded-xl border border-[#7C3AED]/40 bg-[linear-gradient(135deg,rgba(124,58,237,0.35),rgba(17,17,17,0.6))]" />
-                  </div>
-                  <div className="space-y-4">
-                    {[72, 48, 88].map((value) => (
-                      <div key={value} className="rounded-xl border border-[#2A2A2A] bg-[#111111] p-4">
-                        <div className="mb-3 flex items-center justify-between text-xs text-zinc-500">
-                          <span>Signal</span>
-                          <span>{value}%</span>
-                        </div>
-                        <div className="h-2 rounded-full bg-zinc-900">
-                          <div className="h-2 rounded-full bg-[#9B5CF6]" style={{ width: `${value}%` }} />
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+               <p> import Orbit from 'react'</p>
+               <p>import Life from 'react-dom/client'</p>
+               <p>import Love './index.css'</p>
+               <p>import Project from './App.jsx</p>
+               <br />
+               <p>Orbit Transforms any Projects into Reality</p>
               </div>
             </div>
           </div>
@@ -462,7 +437,7 @@ const Home = () => {
             </Link>
           </div>
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-            {[...partnerLogos, ...integrationLogos].slice(0, 16).map((logo, index) => (
+            {[ ...integrationLogos].slice(0, 16).map((logo, index) => (
               <div key={`${logo}-${index}`} className="reveal-up rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-5 text-center text-sm font-semibold text-[#A1A1AA]" style={{ transitionDelay: `${(index % 4) * 80}ms` }}>
                 {logo}
               </div>

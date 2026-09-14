@@ -77,7 +77,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Office',
-      details: 'Orbit Solutions, Angulana Station Road, Laxapathiya, Sri Lanka',
+      details: 'Orbit Solutions, 69/10 St.Mary\'s Road, Mount Lavinia, Sri Lanka',
       link: '#',
       description: 'Visit by appointment only',
     },
@@ -247,6 +247,31 @@ const Contact = () => {
         </div>
       </section>
 
+      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1200px]">
+          <div className="mb-10 text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">Book a consultation</p>
+            <h2 className="mt-3 text-4xl font-bold tracking-[-0.02em] text-white sm:text-5xl">Choose a time to talk</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-[#A1A1AA]">Schedule a convenient time with our team and let us understand how Orbit Solution can help your business.</p>
+          </div>
+
+          <div className="mx-auto flex max-w-[520px] justify-center overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-4 shadow-[0_0_60px_rgba(124,58,237,0.14)] sm:p-8">
+            <iframe
+              src="https://calendar.zoho.com/eventreqForm/zz08011230f02ad221a0c487cdf7fbe73c78ca8880eef70d07a1eba83dc562cdfe7a6bfe5f849d21f1446638793cf936b488397621?theme=0&l=en&tz=Asia%2FColombo"
+              title="Book an appointment with Orbit Solution"
+              frameBorder="0"
+              scrolling="no"
+              marginWidth="0"
+              marginHeight="0"
+              height="350"
+              width="432"
+              allowTransparency="true"
+              className="max-w-full"
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="px-4 py-28 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-[1200px]">
           <div className="mb-12 text-center">
@@ -256,7 +281,7 @@ const Contact = () => {
 
           <div className="h-96 overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] shadow-[0_0_60px_rgba(124,58,237,0.14)]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.57800532936!2d79.77380079726562!3d6.927078599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593be9bb2989%3A0x90eb4de69c2eb469!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15846.095167732883!2d79.8449025871582!3d6.8276192000000036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25bfaa6d8f65f%3A0x42ead91547135558!2sOrbit%20Solution!5e0!3m2!1sen!2slk!4v1789375185723!5m2!1sen!2slk"
               width="100%"
               height="100%"
               style={{ border: 0 }}
