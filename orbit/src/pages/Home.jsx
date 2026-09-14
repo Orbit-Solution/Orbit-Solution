@@ -231,7 +231,7 @@ const Home = () => {
           </div>
 
           <h1 className="reveal-up mx-auto max-w-5xl text-5xl font-extrabold leading-[0.95] tracking-[-0.03em] text-white sm:text-7xl lg:text-[92px]">
-            Web Development and AI Automation in Sri Lanka
+            Affordable Digital Solutions for Business Automation
           </h1>
           <p className="reveal-up mx-auto mt-7 max-w-3xl text-base leading-8 text-[#A1A1AA] sm:text-lg">
             We help businesses in Sri Lanka thrive online with professional websites, custom software, and digital marketing services.
