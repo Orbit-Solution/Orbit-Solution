@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import {
   ArrowRight,
   CheckCircle,
@@ -64,7 +65,7 @@ const Services = () => {
       id: 'mobile',
       icon: Smartphone,
       title: 'Mobile App Development',
-      description: 'Reach your customers anywhere with native and cross-platform mobile applications.',
+      description: 'Reach your customers anywhere with native and cross-platform mobile applications IOS / Android.',
       tagline: 'Your Business in Every Pocket',
       features: [
         'Android App Development - Native Android applications',
@@ -84,26 +85,26 @@ const Services = () => {
       ],
     },
     {
-      id: 'marketing',
+      id: 'ai-automation',
       icon: TrendingUp,
-      title: 'Digital Marketing',
-      description: 'Grow your business with data-driven marketing strategies that deliver results.',
-      tagline: 'Reach More Customers Online',
+      title: 'AI & Automation',
+      description: 'Leverage the power of artificial intelligence and automation to streamline your business processes.',
+      tagline: 'Intelligent Solutions for Modern Businesses',
       features: [
-        'Social Media Marketing - Facebook, Instagram, LinkedIn',
-        'Google Ads Campaigns - Targeted paid advertising',
-        'Content Marketing - Engaging content that converts',
-        'Email Marketing - Build and nurture customer relationships',
-        'Online Branding - Create a memorable brand identity',
-        'Influencer Marketing - Leverage social influence',
+        'RAG Based Chatbots - Intelligent customer support',
+        'Business Process Automation - Streamline repetitive tasks',
+        'HR Automation - Automate recruitment and employee management',
+        'ERP + AI - Intelligent resource planning',
+        'AI-Powered Analytics - Data-driven insights for better decisions',
+        'Custom AI Solutions - Tailored AI applications for your unique needs',
       ],
       benefits: [
-        'Targeted Audience Reach',
+        'Targeted AI Solutions',
         'Measurable Results & ROI',
         'Monthly Performance Reports',
         'Strategy Consultation',
-        'Ad Creative Design',
-        'Campaign Optimization',
+        'Ongoing Optimization',
+        'Dedicated Support Team',
       ],
     },
     {
@@ -161,8 +162,73 @@ const Services = () => {
     { step: '04', title: 'Launch & Support', description: 'Go live and provide ongoing support' },
   ];
 
+  const servicesSchema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.orbitsolution.site/services" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Website Development Sri Lanka",
+      "serviceType": "Web Development",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Professional responsive website design, business websites, and e-commerce stores."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Custom Software & Web Applications",
+      "serviceType": "Software Engineering",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Custom inventory systems, CRM, scheduling, and tailored cloud applications."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "AI & Business Automation",
+      "serviceType": "AI Automation",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "RAG chatbots, WhatsApp automation, and business workflow optimization."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Mobile App Development Sri Lanka",
+      "serviceType": "Mobile App Development",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Cross-platform Android and iOS mobile app development for Sri Lankan businesses."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "SEO Services Sri Lanka",
+      "serviceType": "Search Engine Optimization",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Technical SEO, local SEO, speed optimization, and content strategy for Sri Lankan businesses."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Website Maintenance Sri Lanka",
+      "serviceType": "Website Maintenance",
+      "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
+      "description": "Security updates, backups, hosting support, and performance monitoring for business websites."
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-black text-white">
+      <SEO
+        title="Web Development, AI Automation & SEO Services Sri Lanka"
+        description="Explore web development, custom software, AI automation, mobile apps, SEO, and website support from Orbit Solution in Sri Lanka."
+        canonical="https://www.orbitsolution.site/services"
+        schema={servicesSchema}
+      />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
         <div className="dot-grid absolute inset-0 opacity-40" />
         <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
@@ -171,7 +237,7 @@ const Services = () => {
             Services
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Complete Digital Solutions
+            Digital Services for Sri Lankan Businesses
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             From websites to mobile apps, marketing to maintenance - we provide everything your business needs to succeed in the digital world.

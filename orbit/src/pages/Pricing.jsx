@@ -1,5 +1,6 @@
 import { Check, X, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 
 const Pricing = () => {
   const packages = [
@@ -144,8 +145,53 @@ const Pricing = () => {
     return value ? <Check className="mx-auto h-5 w-5 text-[#9B5CF6]" /> : <X className="mx-auto h-5 w-5 text-[#52525B]" />;
   };
 
+  const pricingSchema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://www.orbitsolution.site/pricing" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Orbit Solution Website Packages",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Starter Package",
+          "price": "75000",
+          "priceCurrency": "LKR",
+          "description": "5-page professional responsive website with 1 year free domain & hosting."
+        },
+        {
+          "@type": "Offer",
+          "name": "Business Package",
+          "price": "150000",
+          "priceCurrency": "LKR",
+          "description": "10-page custom website with live chat, speed optimization, and advanced SEO."
+        },
+        {
+          "@type": "Offer",
+          "name": "Growth Package",
+          "price": "250000",
+          "priceCurrency": "LKR",
+          "description": "Custom web application or e-commerce platform with 6 months priority support."
+        }
+      ]
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-black text-white">
+      <SEO
+        title="Web Development Pricing Sri Lanka | Orbit Solution"
+        description="Affordable web development and custom software pricing in Sri Lanka. Packages from LKR 75,000 with 1 year free domain, hosting, and support included."
+        canonical="https://www.orbitsolution.site/pricing"
+        schema={pricingSchema}
+      />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
         <div className="dot-grid absolute inset-0 opacity-40" />
         <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
@@ -154,7 +200,7 @@ const Pricing = () => {
             Pricing
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Simple, Transparent Pricing
+            Web Development Pricing in Sri Lanka
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             No hidden fees. No surprises. Choose the package that fits your business needs.

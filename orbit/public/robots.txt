@@ -1,0 +1,40 @@
+# robots.txt for https://www.orbitsolution.site
+# Updated: 2026-09-12
+
+# Standard Search Engines
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: Slurp
+User-agent: DuckDuckBot
+User-agent: Baiduspider
+User-agent: Yandex
+Allow: /
+Disallow: /api/
+
+# AI Search & Answer Engines (GEO & AEO Discovery Allowed)
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Google-Extended
+User-agent: FacebookBot
+User-agent: Amazonbot
+Allow: /
+
+# Aggressive / Low-Quality Scrapers (Controlled)
+User-agent: CCBot
+User-agent: Bytespider
+Crawl-delay: 5
+
+# Default Rule for All Other Crawlers
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Sitemaps & LLM Context
+Sitemap: https://www.orbitsolution.site/sitemap.xml
+# LLM Context: https://www.orbitsolution.site/llms.txt

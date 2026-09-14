@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CheckCircle, Mail, MapPin, Phone, Send } from 'lucide-react';
+import SEO from '../components/SEO';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -64,7 +65,7 @@ const Contact = () => {
       icon: Phone,
       title: 'Phone',
       details: '+94 76 772 6096',
-      link: 'tel:+94767726096',
+      link: 'tel:+94729855168',
       description: 'Mon-Fri 9am to 6pm',
     },
     {
@@ -77,7 +78,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Office',
-      details: 'Orbit Solutions, 69/10 St.Mary\'s Road, Mount Lavinia, Sri Lanka',
+      details: 'Orbit Solutions, Angulana Station Road, Laxapathiya, Sri Lanka',
       link: '#',
       description: 'Visit by appointment only',
     },
@@ -106,8 +107,46 @@ const Contact = () => {
     'w-full rounded-2xl border border-[#2A2A2A] bg-black px-4 py-3 text-white outline-none transition placeholder:text-[#52525B] focus:border-[#7C3AED] focus:ring-2 focus:ring-[#7C3AED]/20';
   const labelClass = 'mb-2 block text-sm font-medium text-[#A1A1AA]';
 
+  const contactSchema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.orbitsolution.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.orbitsolution.site/contact" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Orbit Solution",
+      "url": "https://www.orbitsolution.site/contact",
+      "description": "Get in touch with Orbit Solution for a free consultation or digital project quote.",
+      "mainEntity": {
+        "@type": "LocalBusiness",
+        "name": "Orbit Solution",
+        "telephone": "+94 76 772 6096",
+        "email": "info@orbitsolution.site",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Angulana Station Road, Laxapathiya",
+          "addressLocality": "Moratuwa / Colombo",
+          "addressRegion": "Western Province",
+          "postalCode": "10400",
+          "addressCountry": "LK"
+        }
+      }
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-black text-white">
+      <SEO
+        title="Contact Orbit Solution | Web Development Sri Lanka"
+        description="Contact Orbit Solution for high-converting website design, AI automation, or custom software development. Fast response within 2 business hours."
+        canonical="https://www.orbitsolution.site/contact"
+        schema={contactSchema}
+      />
       <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
         <div className="dot-grid absolute inset-0 opacity-40" />
         <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
@@ -116,7 +155,7 @@ const Contact = () => {
             Contact
           </span>
           <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Let's Start Your Digital Journey
+            Start Your Sri Lankan Digital Project
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
             Get a free consultation and quote. We typically respond within 2 hours during business hours.
@@ -218,7 +257,7 @@ const Contact = () => {
             <div className="rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 p-6 shadow-[0_0_40px_rgba(124,58,237,0.18)]">
               <h3 className="text-xl font-bold text-white">Need Quick Help?</h3>
               <p className="mt-2 text-[#A1A1AA]">Chat with us on WhatsApp for instant support.</p>
-              <a href="https://wa.me/94771234567" target="_blank" rel="noopener noreferrer" className="btn-glow mt-5 flex w-full items-center justify-center rounded-full bg-white px-5 py-3 font-semibold text-black">
+              <a href="https://wa.me/94729855168" target="_blank" rel="noopener noreferrer" className="btn-glow mt-5 flex w-full items-center justify-center rounded-full bg-white px-5 py-3 font-semibold text-black">
                 Chat on WhatsApp
               </a>
             </div>

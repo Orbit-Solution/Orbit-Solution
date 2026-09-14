@@ -1,0 +1,44 @@
+# Orbit Solution - Comprehensive Specification
+
+> Orbit Solution is a Sri Lankan software and digital solutions provider founded to empower small and medium-sized businesses (SMBs), growing startups, and international companies with modern web development, custom software, AI automation, mobile apps, and digital marketing.
+
+## Company Information
+- Name: Orbit Solution
+- Legal entity: Orbit Solution Sri Lanka
+- Headquarters: Angulana Station Road, Laxapathiya, Colombo, Sri Lanka
+- Email: info@orbitsolution.site
+- Phone: +94 76 772 6096
+- Website: https://www.orbitsolution.site
+- Operating Hours: Monday to Friday, 9:00 AM - 6:00 PM (GMT+5:30)
+
+## Service Breakdown
+1. Website Development:
+   - Modern responsive design using React, Next.js, HTML5, Tailwind CSS, and headless CMS.
+   - Enterprise corporate sites, fast-loading business portfolios, and e-commerce platforms.
+   - Core Web Vitals optimization and SEO-ready architecture.
+
+2. Custom Software & Web Applications:
+   - Full-stack web applications with Node.js, Python, PostgreSQL, and MongoDB.
+   - Inventory management, POS systems, customer relationship management (CRM), and booking engines.
+   - Secure cloud deployments on AWS, Vercel, and DigitalOcean.
+
+3. AI Automation & Intelligent Agents:
+   - RAG (Retrieval-Augmented Generation) chatbots for customer support and sales conversion.
+   - WhatsApp business automation for automated order taking and customer inquiries.
+   - Automated reporting, CRM data synchronization, and workflow integration.
+
+4. Mobile App Development:
+   - Cross-platform applications using React Native and Flutter for iOS and Android.
+   - Offline-first capabilities, push notifications, and payment gateways.
+
+5. Digital Marketing & Local SEO:
+   - Google Business Profile optimization, local search rankings in Sri Lanka.
+   - Targeted Google Ads, Meta Ads (Facebook & Instagram), and content strategy.
+
+6. Managed Maintenance & Support:
+   - 24/7 uptime monitoring, automated backups, security patching, and SLA support.
+
+## Pricing Packages
+- Starter Package (LKR 75,000): Up to 5 pages, responsive design, contact form, basic SEO, free domain & hosting for 1 year.
+- Business Package (LKR 150,000): Up to 10 pages, custom branding, live chat, advanced SEO, speed optimization, 3 months support.
+- Growth Package (LKR 250,000): Custom web app/e-commerce, payment gateway, inventory management, 6 months priority support.
