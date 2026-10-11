@@ -5,59 +5,90 @@ import { products } from '../data/products';
 
 const Products = () => {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Products | Orbit Solution"
-        description="Explore Orbit Solution products for business management, HR, learning, analytics, customer relationships, and support."
+        title="Products & Software Solutions | Orbit Solution"
+        description="Explore ready-to-deploy platforms and software modules built by Orbit Solution for business operations, customer relations, and automated workflow management."
         canonical="https://www.orbitsolution.site/products"
       />
 
-      <section className="relative overflow-hidden border-b border-[#1F1F1F] px-4 py-24 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="relative mx-auto max-w-[1200px]">
-          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">Orbit products</p>
-          <h1 className="mt-5 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Practical systems for the way your business works.
+      {/* Hero Section */}
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28">
+        <div className="section-container text-center">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
+            Software Suite
+          </span>
+          <h1 className="mx-auto mt-6 max-w-4xl text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+            Ready-to-Deploy Business Platforms
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-[#A1A1AA]">
-            Ready-to-use platforms that help your teams manage work, understand performance, and serve customers better.
+          <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Pre-architected operational systems and modular platforms designed to help your teams collaborate, track performance, and serve clients seamlessly.
           </p>
         </div>
       </section>
 
-      <section className="px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-[1200px] gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {products.map((product) => (
-            <article key={product.id} className="dark-card flex flex-col overflow-hidden">
-              <div className="aspect-[4/3] overflow-hidden rounded-2xl border border-[#1F1F1F] bg-[#111111]">
-                <img
-                  src={`/thumbnail/${product.id}.png`}
-                  alt={`${product.name} product preview`}
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="flex flex-1 flex-col pt-6">
-                <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">{product.category}</p>
-                <h2 className="mt-3 text-2xl font-bold">{product.name}</h2>
-                <p className="mt-3 text-lg font-semibold leading-snug text-[#D4D4D8]">{product.tagline}</p>
-                <p className="mt-4 text-sm leading-6 text-[#A1A1AA]">{product.description}</p>
-                <ul className="mt-5 space-y-2 text-sm text-[#A1A1AA]">
-                  {product.capabilities.slice(0, 3).map((capability) => (
-                    <li key={capability} className="flex items-center gap-2">
-                      <Check className="h-4 w-4 flex-none text-[#9B5CF6]" />
-                      {capability}
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  to={`/products/${product.id}`}
-                  className="mt-7 inline-flex items-center gap-2 font-semibold text-white transition hover:text-[#B78AF7]"
-                >
-                  Explore product <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </article>
-          ))}
+      {/* Products Grid */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {products.map((product) => (
+              <article key={product.id} className="dark-card flex flex-col justify-between overflow-hidden">
+                <div>
+                  <div className="aspect-[16/10] overflow-hidden rounded-xl border border-white/[0.08] bg-[#080b13]">
+                    <img
+                      src={`/thumbnail/${product.id}.png`}
+                      alt={`${product.name} product preview`}
+                      className="h-full w-full object-cover transition duration-300 hover:scale-105"
+                      onError={(e) => {
+                        e.target.style.display = 'none';
+                      }}
+                    />
+                  </div>
+                  <div className="pt-6">
+                    <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-zinc-400">
+                      {product.category}
+                    </span>
+                    <h2 className="mt-2 text-xl font-bold text-white">{product.name}</h2>
+                    <p className="mt-2 text-xs font-medium text-zinc-300 leading-snug">{product.tagline}</p>
+                    <p className="mt-3 text-xs leading-relaxed text-[#c4c4c4]">{product.description}</p>
+                    <ul className="mt-5 space-y-2 border-t border-white/[0.06] pt-4 text-xs text-zinc-300">
+                      {product.capabilities.slice(0, 3).map((capability) => (
+                        <li key={capability} className="flex items-center gap-2">
+                          <Check className="h-3.5 w-3.5 flex-none text-emerald-400" />
+                          <span>{capability}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="mt-6 border-t border-white/[0.06] pt-4">
+                  <Link
+                    to={`/products/${product.id}`}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-white hover:text-zinc-300"
+                  >
+                    Explore Product Details <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="section-padding bg-[#090d16]">
+        <div className="section-container text-center max-w-3xl">
+          <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Need Customization?</span>
+          <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Require a Tailored Version of Our Software?</h2>
+          <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Every product can be white-labeled, extended with custom business logic, or deployed on your private cloud infrastructure.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <Link to="/contact" className="btn-primary">
+              Discuss Custom Implementation
+            </Link>
+          </div>
         </div>
       </section>
     </div>

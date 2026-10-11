@@ -1,4 +1,4 @@
-import { Award, Eye, Heart, Shield, Target, TrendingUp, Users, Zap } from 'lucide-react';
+import { Award, CheckCircle2, Clock, Eye, Heart, Layers, Lock, Shield, Sparkles, Target, TrendingUp, Users, Zap } from 'lucide-react';
 import SEO from '../components/SEO';
 
 const About = () => {
@@ -46,13 +46,43 @@ const About = () => {
     },
   ];
 
-  const milestones = [
-    { year: '2019', event: 'Company Founded', description: 'Started with a vision to help SMBs succeed online' },
-    { year: '2020', event: '25+ Projects', description: 'Delivered successful solutions across industries' },
-    { year: '2021', event: 'Team Expansion', description: 'Grew our team of talented professionals' },
-    { year: '2022', event: '50+ Happy Clients', description: 'Serving businesses across Sri Lanka' },
-    { year: '2023', event: 'New Services', description: 'Expanded to mobile apps and AI solutions' },
-    { year: '2024', event: '100+ Projects', description: 'Milestone achievement in client satisfaction' },
+  const commitments = [
+    {
+      icon: Layers,
+      title: 'Modern-First Architecture',
+      description: 'Built exclusively on modern, high-velocity stacks—Next.js, React, FastAPI, Python, Supabase, and Cloudflare. Zero legacy PHP baggage, obsolete frameworks, or bloated WordPress installs.',
+      badge: 'Zero Tech Debt',
+    },
+    {
+      icon: Users,
+      title: 'Direct Senior Engineer Access',
+      description: 'You communicate directly with the engineers designing and writing your software. No account managers playing telephone, no lost requirements, and no outsourced junior developers.',
+      badge: 'Direct Access',
+    },
+    {
+      icon: Clock,
+      title: 'Agile 14-Day Delivery Sprints',
+      description: 'We do not spend months in endless meetings before writing code. We deliver working, testable software in focused 2-week iterations with weekly live staging demonstrations.',
+      badge: 'Rapid Shipping',
+    },
+    {
+      icon: Lock,
+      title: '100% Code & Asset Ownership',
+      description: 'Zero vendor lock-in. Full commercial IP rights, clean Git repositories, environment configurations, and database credentials are fully transferred to your company upon launch.',
+      badge: 'Full IP Rights',
+    },
+    {
+      icon: CheckCircle2,
+      title: 'Deterministic Milestone Pricing',
+      description: 'Every project quote is locked to transparent, clearly defined scope deliverables. No surprise agency retainers, hidden hourly overages, or unexpected billing surprises.',
+      badge: 'Fixed Scope',
+    },
+    {
+      icon: Sparkles,
+      title: 'AI-Native Systems by Default',
+      description: 'Every web system and operational workflow we architect is built from day one to leverage autonomous automation workflows, intelligent LLM agents, and real-time webhook pipelines.',
+      badge: 'Future-Proof',
+    },
   ];
 
   const segments = [
@@ -91,8 +121,8 @@ const About = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       <SEO
-        title="About Orbit Solution | Sri Lankan Web & Software Team"
-        description="Learn about Orbit Solution, our journey since 2019, our expert engineering team, and our mission to digitize small and medium businesses in Sri Lanka."
+        title="About Orbit Solution | Modern Web & AI Engineering Team"
+        description="Learn about Orbit Solution, our modern software engineering standards, agile delivery commitments, and our mission to build high-performance digital systems."
         canonical="https://www.orbitsolution.site/about"
         schema={[
           {
@@ -108,163 +138,157 @@ const About = () => {
             "@type": "AboutPage",
             "name": "About Orbit Solution",
             "url": "https://www.orbitsolution.site/about",
-            "description": "Information about Orbit Solution, mission, history, and development team.",
+            "description": "Information about Orbit Solution, engineering standards, team, and delivery philosophy.",
             "mainEntity": {
               "@type": "Organization",
               "name": "Orbit Solution",
-              "url": "https://www.orbitsolution.site",
-              "foundingDate": "2019"
+              "url": "https://www.orbitsolution.site"
             }
           }
         ]}
       />
-      <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
-        <div className="relative mx-auto max-w-[1200px] text-center">
-          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A1AA]">
-            About
+      {/* Hero Section */}
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28">
+        <div className="section-container text-center">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
+            About Orbit Solution
           </span>
-          <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            About Orbit Solution in Sri Lanka
+          <h1 className="mx-auto mt-6 max-w-4xl text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+            Modern Web Engineering, Custom Software &amp; AI Systems
           </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
-            Empowering small and medium businesses with affordable, innovative digital solutions since 2019.
+          <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Empowering growing businesses and forward-thinking enterprises with reliable websites, bespoke cloud software, and intelligent AI automation workflows.
           </p>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-[1200px] gap-5 md:grid-cols-2">
+      {/* Mission & Vision */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container grid gap-6 md:grid-cols-2">
           <div className="dark-card">
-            <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10">
-              <Target className="h-8 w-8 text-[#9B5CF6]" />
+            <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
+              <Target className="h-6 w-6" />
             </div>
-            <h2 className="text-3xl font-bold text-white">Our Mission</h2>
-            <p className="mt-4 text-lg leading-8 text-[#A1A1AA]">
-              To make professional digital solutions accessible and affordable for every small and medium business in Sri Lanka. We believe every business deserves a strong online presence and the tools to compete in the digital age.
+            <h2 className="text-2xl font-bold text-white">Our Mission</h2>
+            <p className="mt-4 text-base leading-relaxed text-[#c4c4c4]">
+              To engineer professional, durable digital solutions that are accessible, maintainable, and built for real business ROI. We believe every enterprise deserves a robust digital backbone and the tools to scale without friction.
             </p>
           </div>
 
           <div className="dark-card">
-            <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10">
-              <Eye className="h-8 w-8 text-[#9B5CF6]" />
+            <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
+              <Eye className="h-6 w-6" />
             </div>
-            <h2 className="text-3xl font-bold text-white">Our Vision</h2>
-            <p className="mt-4 text-lg leading-8 text-[#A1A1AA]">
-              To be Sri Lanka's most trusted digital solutions partner, recognized for delivering exceptional value, innovative solutions, and outstanding customer service. We aim to help 1000+ businesses transform digitally by 2030.
+            <h2 className="text-2xl font-bold text-white">Our Vision</h2>
+            <p className="mt-4 text-base leading-relaxed text-[#c4c4c4]">
+              To be Australia&apos;s leading high-trust digital engineering partner, recognized for exceptional architectural quality, transparent delivery, and cutting-edge automation expertise.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+      {/* Why We Exist */}
+      <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">
+        <div className="section-container max-w-4xl">
           <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Why Orbit Solution Exists</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">We saw a gap in the market and decided to bridge it.</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Our Motivation</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Why Orbit Solution Exists</h2>
+            <p className="mt-4 text-base sm:text-lg text-[#c4c4c4]">We bridge the gap between expensive enterprise agencies and brittle freelancer work.</p>
           </div>
 
-          <div className="rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-8 shadow-[0_0_60px_rgba(124,58,237,0.16)] md:p-12">
-            <div className="space-y-6 text-lg leading-8 text-[#A1A1AA]">
-              <p>
-                Many small and medium businesses in Sri Lanka struggle to establish a professional online presence. High costs, technical complexity, and lack of reliable support prevent them from leveraging digital opportunities.
+          <div className="dark-card p-8 md:p-12 space-y-6 text-base leading-relaxed text-[#c4c4c4]">
+            <p>
+              Too many businesses invest in generic websites or half-baked software that break down within months. Hidden fees, technical debt, and lack of ongoing support leave leadership frustrated.
+            </p>
+            <p>
+              <strong className="text-white">Orbit Solution was founded to change this dynamic.</strong> We combine modern software engineering rigor with deep commercial understanding to deliver systems that scale smoothly under load.
+            </p>
+            <p>
+              Our team includes experienced full-stack developers, UI engineers, and AI specialists who value durability and customer trust above hype.
+            </p>
+            <div className="mt-8 rounded-xl border border-white/[0.08] bg-[#090d16] p-6">
+              <p className="font-medium text-white italic">
+                &ldquo;Every business deserves software that runs reliably day in and day out, freeing human talent for strategic growth.&rdquo;
               </p>
-              <p>
-                <strong className="text-white">We founded Orbit Solution to change this.</strong> We combine technical expertise with business understanding to create solutions that are not just functional, but truly valuable for growing businesses.
-              </p>
-              <p>
-                Our team consists of experienced developers, designers, and marketers who are passionate about helping businesses succeed. We don't just build websites or apps - we create digital growth engines that help our clients achieve their goals.
-              </p>
-              <div className="mt-8 rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 p-6">
-                <p className="font-semibold text-white">
-                  "Every business deserves access to professional digital solutions that drive real results. That's why we're here."
-                </p>
-                <p className="mt-2 text-sm text-[#A1A1AA]">- Orbit Solution Team</p>
-              </div>
+              <p className="mt-2 text-xs text-zinc-400">— The Orbit Solution Engineering Team</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
-          <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Who We Help</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">We work with businesses of all sizes and industries across Sri Lanka.</p>
+      {/* Who We Help */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container">
+          <div className="mb-12 text-center max-w-3xl mx-auto">
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Target Audiences</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Who We Serve</h2>
+            <p className="mt-4 text-base text-[#c4c4c4]">We partner with organizations across varied operational stages.</p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {segments.map((segment) => (
               <div key={segment.title} className="dark-card">
-                <h3 className="text-xl font-bold text-white">{segment.title}</h3>
-                <p className="mt-3 leading-7 text-[#A1A1AA]">{segment.description}</p>
-                <div className="mt-4 text-sm font-medium text-[#9B5CF6]">{segment.examples}</div>
+                <h3 className="text-lg font-bold text-white">{segment.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#c4c4c4]">{segment.description}</p>
+                <div className="mt-4 text-xs font-medium text-zinc-400 border-t border-white/[0.06] pt-3">
+                  {segment.examples}
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
-          <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Our Core Values</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">The principles that guide everything we do.</p>
+      {/* Core Values */}
+      <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">
+        <div className="section-container">
+          <div className="mb-12 text-center max-w-3xl mx-auto">
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Guiding Standards</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Our Core Engineering Values</h2>
+            <p className="mt-4 text-base text-[#c4c4c4]">The principles that direct every line of code and customer commitment.</p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {values.map((value) => (
               <div key={value.title} className="dark-card text-center">
-                <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10">
-                  <value.icon className="h-8 w-8 text-[#9B5CF6]" />
+                <div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
+                  <value.icon className="h-6 w-6" />
                 </div>
-                <h3 className="text-xl font-bold text-white">{value.title}</h3>
-                <p className="mt-3 leading-7 text-[#A1A1AA]">{value.description}</p>
+                <h3 className="text-lg font-bold text-white">{value.title}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#c4c4c4]">{value.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
-          <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Meet Our Team</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">Talented professionals dedicated to your success.</p>
+      {/* Engineering Standards & Commitments */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container">
+          <div className="mb-12 text-center max-w-3xl mx-auto">
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Our Modern Standard</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">How We Build: The Orbit Advantage</h2>
+            <p className="mt-4 text-base text-[#c4c4c4]">
+              We founded Orbit Solution with a clean slate—free from legacy technical debt, slow agency bureaucracy, and bloated retainers. Here is what we guarantee on every build.
+            </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-3">
-            {team.map((member) => (
-              <div key={member.name} className="dark-card text-center">
-                <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10">
-                  <member.icon className="h-10 w-10 text-white" />
-                </div>
-                <h3 className="text-xl font-bold text-white">{member.name}</h3>
-                <p className="mt-1 font-medium text-[#9B5CF6]">{member.role}</p>
-                <p className="mt-3 leading-7 text-[#A1A1AA]">{member.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
-          <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Our Journey</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">Growing together with our clients, year after year.</p>
-          </div>
-
-          <div className="space-y-6">
-            {milestones.map((milestone, index) => (
-              <div key={milestone.year} className="grid grid-cols-[88px_1fr] gap-5">
-                <div className="text-right text-2xl font-bold text-[#9B5CF6]">{milestone.year}</div>
-                <div className="relative rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-5">
-                  <span className="absolute -left-[30px] top-6 h-3 w-3 rounded-full bg-[#9B5CF6]" />
-                  {index < milestones.length - 1 && <span className="absolute -left-[25px] top-10 h-[calc(100%+24px)] w-px bg-[#2A2A2A]" />}
-                  <h3 className="text-xl font-bold text-white">{milestone.event}</h3>
-                  <p className="mt-2 text-[#A1A1AA]">{milestone.description}</p>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {commitments.map((item) => (
+              <div key={item.title} className="dark-card flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between mb-5">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
+                      <item.icon className="h-5 w-5 text-white" />
+                    </div>
+                    <span className="rounded-full border border-white/[0.1] bg-white/[0.02] px-3 py-1 text-[11px] font-medium text-zinc-400">
+                      {item.badge}
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-white">{item.title}</h3>
+                  <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-[#c4c4c4]">
+                    {item.description}
+                  </p>
                 </div>
               </div>
             ))}
@@ -272,15 +296,19 @@ const About = () => {
         </div>
       </section>
 
-      <section className="px-4 pb-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px] rounded-2xl border border-[#7C3AED]/40 bg-[radial-gradient(circle_at_50%_0%,rgba(124,58,237,0.26),#0A0A0A_48%,#000_100%)] px-6 py-16 text-center shadow-[0_0_60px_rgba(124,58,237,0.25)]">
-          <h2 className="text-4xl font-bold tracking-[-0.02em]">Let's Build Something Great Together</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-[#A1A1AA]">
-            Join 50+ businesses that trust us with their digital transformation.
+      {/* Final CTA */}
+      <section className="section-padding bg-[#090d16]">
+        <div className="section-container text-center max-w-3xl">
+          <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Next Steps</span>
+          <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Let&apos;s Build Something Durable Together</h2>
+          <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Partner with an agile engineering team committed to technical precision, speed, and long-term business ROI.
           </p>
-          <a href="/contact" className="btn-glow mt-8 inline-flex rounded-full bg-white px-7 py-3.5 font-semibold text-black">
-            Start Your Project
-          </a>
+          <div className="mt-8 flex justify-center">
+            <a href="/contact" className="btn-primary">
+              Start Your Project Consultation
+            </a>
+          </div>
         </div>
       </section>
     </div>

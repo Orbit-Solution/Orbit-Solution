@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { AnimatedBeamDemo } from '../components/ui/animated-beam-demo';
 import {
   ArrowRight,
   CheckCircle,
@@ -174,10 +175,10 @@ const Services = () => {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Website Development Sri Lanka",
+      "name": "Website Development Australia",
       "serviceType": "Web Development",
       "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
-      "description": "Professional responsive website design, business websites, and e-commerce stores."
+      "description": "Professional responsive website design, business websites, and e-commerce stores for Australian businesses."
     },
     {
       "@context": "https://schema.org",
@@ -198,55 +199,56 @@ const Services = () => {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Mobile App Development Sri Lanka",
+      "name": "Mobile App Development Australia",
       "serviceType": "Mobile App Development",
       "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
-      "description": "Cross-platform Android and iOS mobile app development for Sri Lankan businesses."
+      "description": "Cross-platform Android and iOS mobile app development for Australian businesses."
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "SEO Services Sri Lanka",
+      "name": "SEO & Growth Services Australia",
       "serviceType": "Search Engine Optimization",
       "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
-      "description": "Technical SEO, local SEO, speed optimization, and content strategy for Sri Lankan businesses."
+      "description": "Technical SEO, local SEO, speed optimization, and content strategy for Australian companies."
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Website Maintenance Sri Lanka",
+      "name": "Website Maintenance & Support Australia",
       "serviceType": "Website Maintenance",
       "provider": { "@type": "Organization", "name": "Orbit Solution", "url": "https://www.orbitsolution.site" },
-      "description": "Security updates, backups, hosting support, and performance monitoring for business websites."
+      "description": "Security updates, backups, Australian edge hosting support, and performance monitoring."
     }
   ];
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Web Development, AI Automation & SEO Services Sri Lanka"
-        description="Explore web development, custom software, AI automation, mobile apps, SEO, and website support from Orbit Solution in Sri Lanka."
+        title="Web Engineering, AI Automation & Software Services Australia | Orbit Solution"
+        description="Explore high-speed web development, custom software, AI automation, and cloud support from Orbit Solution for businesses across Australia."
         canonical="https://www.orbitsolution.site/services"
         schema={servicesSchema}
       />
-      <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
-        <div className="relative mx-auto max-w-[1200px] text-center">
-          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A1AA]">
-            Services
+
+      {/* Hero Section */}
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28">
+        <div className="section-container text-center">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
+            Professional Engineering
           </span>
-          <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Digital Services for Sri Lankan Businesses
+          <h1 className="mx-auto mt-6 max-w-4xl text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+            Digital Services Designed for Scalable Growth
           </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
-            From websites to mobile apps, marketing to maintenance - we provide everything your business needs to succeed in the digital world.
+          <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            From high-conversion websites to custom operational platforms, AI workflows, and managed cloud infrastructure — we deliver the technology foundation your business needs to excel.
           </p>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px] space-y-16">
+      {/* Services List */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container space-y-16">
           {mainServices.map((service, index) => {
             const isEven = index % 2 === 0;
 
@@ -254,58 +256,70 @@ const Services = () => {
               <article key={service.id} id={service.id} className="scroll-mt-28">
                 <div className={`grid items-center gap-8 lg:grid-cols-2 ${isEven ? '' : 'lg:[&>*:first-child]:order-2'}`}>
                   <div className="dark-card">
-                    <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">
+                    <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-3.5 py-1 text-xs font-semibold text-zinc-300">
                       {service.tagline}
                     </span>
-                    <h2 className="mt-5 text-3xl font-bold tracking-[-0.02em] text-white sm:text-4xl">{service.title}</h2>
-                    <p className="mt-4 text-lg leading-8 text-[#A1A1AA]">{service.description}</p>
+                    <h2 className="mt-5 text-2xl sm:text-3xl font-bold tracking-tight text-white">{service.title}</h2>
+                    <p className="mt-4 text-base leading-relaxed text-[#c4c4c4]">{service.description}</p>
 
-                    <div className="mt-8 grid gap-8 md:grid-cols-2">
+                    <div className="mt-8 grid gap-8 md:grid-cols-2 border-t border-white/[0.08] pt-6">
                       <div>
-                        <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-white">
-                          <Layers className="h-5 w-5 text-[#9B5CF6]" />
-                          What We Offer
+                        <h3 className="mb-4 flex items-center gap-2 text-sm font-bold text-white uppercase tracking-wider">
+                          <Layers className="h-4 w-4 text-zinc-400" />
+                          What We Deliver
                         </h3>
-                        <ul className="space-y-3">
+                        <ul className="space-y-2.5">
                           {service.features.map((feature) => (
-                            <li key={feature} className="flex items-start gap-3 text-sm leading-6 text-[#A1A1AA]">
-                              <CheckCircle className="mt-0.5 h-4 w-4 flex-none text-[#9B5CF6]" />
-                              {feature}
+                            <li key={feature} className="flex items-start gap-2.5 text-xs leading-relaxed text-zinc-300">
+                              <CheckCircle className="mt-0.5 h-3.5 w-3.5 flex-none text-emerald-400" />
+                              <span>{feature}</span>
                             </li>
                           ))}
                         </ul>
                       </div>
 
                       <div>
-                        <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-white">
-                          <Zap className="h-5 w-5 text-[#9B5CF6]" />
-                          Benefits
+                        <h3 className="mb-4 flex items-center gap-2 text-sm font-bold text-white uppercase tracking-wider">
+                          <Zap className="h-4 w-4 text-zinc-400" />
+                          Core Benefits
                         </h3>
-                        <div className="space-y-3">
+                        <div className="space-y-2.5">
                           {service.benefits.map((benefit) => (
-                            <div key={benefit} className="flex items-center gap-3 text-sm text-[#A1A1AA]">
-                              <span className="h-2 w-2 rounded-full bg-[#9B5CF6]" />
-                              {benefit}
+                            <div key={benefit} className="flex items-center gap-2.5 text-xs text-zinc-300">
+                              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 flex-none" />
+                              <span>{benefit}</span>
                             </div>
                           ))}
                         </div>
                       </div>
                     </div>
 
-                    <Link to="/contact" className="btn-glow mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-black">
-                      Get Started
-                      <ArrowRight className="h-5 w-5" />
-                    </Link>
-                  </div>
-
-                  <div className="relative min-h-[320px] overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-10 shadow-[0_0_60px_rgba(124,58,237,0.18)]">
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(124,58,237,0.32),transparent_45%)]" />
-                    <div className="relative flex h-full min-h-[260px] items-center justify-center">
-                      <div className="flex h-36 w-36 items-center justify-center rounded-[2rem] border border-[#7C3AED]/50 bg-[#7C3AED]/10">
-                        <service.icon className="h-20 w-20 text-white" />
-                      </div>
+                    <div className="mt-8 pt-4">
+                      <Link to="/contact" className="btn-primary">
+                        Get Started With This Service
+                        <ArrowRight className="h-4 w-4" />
+                      </Link>
                     </div>
                   </div>
+
+                  {service.id === 'ai-automation' ? (
+                    <div className="flex flex-col gap-3">
+                      <AnimatedBeamDemo className="h-[360px] md:h-[390px]" />
+                      <div className="text-center text-xs text-zinc-400">
+                        Live visualizer: Automated multi-tool pipeline synced with OpenAI &amp; Orbit API
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="rounded-2xl border border-white/[0.08] bg-[#0c101a] p-10 flex flex-col items-center justify-center min-h-[300px]">
+                      <div className="flex h-24 w-24 items-center justify-center rounded-2xl border border-white/[0.1] bg-white/[0.03]">
+                        <service.icon className="h-12 w-12 text-white" />
+                      </div>
+                      <div className="mt-5 text-center">
+                        <div className="text-base font-bold text-white">{service.title}</div>
+                        <div className="text-xs text-zinc-400 mt-1">Enterprise-grade architecture &amp; SLA support</div>
+                      </div>
+                    </div>
+                  )}
                 </div>
               </article>
             );
@@ -313,40 +327,133 @@ const Services = () => {
         </div>
       </section>
 
-      <section className="px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
+      {/* ── Interactive Workflow Integration Showcase ────────── */}
+      <section className="section-padding border-b border-white/[0.08] bg-[#060a14] relative overflow-hidden">
+        {/* Glow */}
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-25">
+          <div className="h-[400px] w-[650px] rounded-full bg-blue-600/20 blur-[130px]" />
+        </div>
+
+        <div className="section-container relative z-10">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <span className="inline-flex items-center gap-2 rounded-full border border-blue-500/25 bg-blue-500/10 px-3.5 py-1 text-xs font-semibold text-blue-400 backdrop-blur-md">
+                <span className="flex h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
+                Intelligent Workflow Orchestration
+              </span>
+              <h2 className="mt-4 text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
+                How We Synchronize Your Business In Real Time
+              </h2>
+              <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+                Australian enterprises waste hundreds of hours manually transcribing inquiries, documents, and records across isolated software. Orbit Solution builds low-latency pipelines that connect your daily tools directly into autonomous AI logic.
+              </p>
+
+              <div className="mt-8 space-y-4">
+                <div className="flex items-start gap-3.5 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-blue-400 border border-blue-500/20 font-bold text-xs">
+                    01
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-semibold text-white">Event Ingestion &amp; Webhooks</h4>
+                    <p className="text-xs text-zinc-400 mt-0.5">Captures inbound documents from Drive, inquiries from WhatsApp, and tasks from Notion in milliseconds.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3.5 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-bold text-xs">
+                    02
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-semibold text-white">Autonomous LLM Reasoning</h4>
+                    <p className="text-xs text-zinc-400 mt-0.5">Cleans, validates, extracts structured JSON fields, and checks business policies with zero human intervention.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3.5 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-bold text-xs">
+                    03
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-semibold text-white">Multi-Destination Broadcast</h4>
+                    <p className="text-xs text-zinc-400 mt-0.5">Updates accounting systems, alerts account managers, and replies to prospects instantly with audit trails.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8">
+                <Link to="/contact" className="btn-primary">
+                  Request Custom Pipeline Audit
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="flex flex-col items-center">
+              <AnimatedBeamDemo className="h-[460px] md:h-[480px]" />
+              <div className="mt-4 flex items-center justify-center gap-6 text-xs text-zinc-400">
+                <span className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                  99.9% Pipeline Uptime
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-blue-400" />
+                  &lt;350ms Sync Latency
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-purple-400" />
+                  AES-256 Encryption
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Process Section */}
+      <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">
+        <div className="section-container">
           <div className="mx-auto mb-14 max-w-3xl text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Our Simple Process</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">We make it easy to get started and deliver results fast.</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+              Clear Roadmap
+            </span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Our 4-Stage Delivery Framework</h2>
+            <p className="mt-4 text-base sm:text-lg text-[#c4c4c4]">
+              We adhere to an agile, transparent execution model with clear milestones and weekly progress updates.
+            </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-4">
+          <div className="grid gap-6 md:grid-cols-4">
             {processSteps.map((process, index) => (
               <div key={process.step} className="dark-card text-center">
-                <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 text-xl font-bold text-white">
+                <div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-sm font-bold font-mono text-white">
                   {process.step}
                 </div>
-                <h3 className="text-xl font-bold text-white">{process.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#A1A1AA]">{process.description}</p>
-                {index < 3 && <ArrowRight className="mx-auto mt-5 hidden h-5 w-5 text-[#52525B] md:block" />}
+                <h3 className="text-lg font-bold text-white">{process.title}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#c4c4c4]">{process.description}</p>
+                {index < 3 && <ArrowRight className="mx-auto mt-6 hidden h-4 w-4 text-zinc-600 md:block" />}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="px-4 pb-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px] rounded-2xl border border-[#7C3AED]/40 bg-[radial-gradient(circle_at_50%_0%,rgba(124,58,237,0.26),#0A0A0A_48%,#000_100%)] px-6 py-16 text-center shadow-[0_0_60px_rgba(124,58,237,0.25)]">
-          <h2 className="text-4xl font-bold tracking-[-0.02em]">Ready to Get Started?</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-8 text-[#A1A1AA]">
-            Let's discuss your project and create something amazing together.
+      {/* CTA Section */}
+      <section className="section-padding bg-[#090d16]">
+        <div className="section-container text-center max-w-3xl">
+          <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+            Let&apos;s Build Together
+          </span>
+          <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">Ready to Modernize Your Operations?</h2>
+          <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Reach out for a free technical consultation. We&apos;ll evaluate your current systems and map out a tailored solution blueprint.
           </p>
-          <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link to="/contact" className="btn-glow rounded-full bg-white px-7 py-3.5 font-semibold text-black">
+          <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+            <Link to="/contact" className="btn-primary w-full sm:w-auto">
               Get Free Quote
+              <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link to="/pricing" className="btn-ghost-fill rounded-full border border-[#2A2A2A] px-7 py-3.5 font-semibold text-white">
-              View Pricing
+            <Link to="/pricing" className="btn-secondary w-full sm:w-auto">
+              View Pricing Packages
             </Link>
           </div>
         </div>

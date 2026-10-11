@@ -1,101 +1,118 @@
-/* Google Fonts are preconnected and loaded asynchronously in index.html for CWV optimization */
+/* ============================================================
+   Orbit Solution — Professional Design System
+   Natural, clean, grounded aesthetics.
+   Inspired by aiautomationagency360.com.
+   Zero glowing orbs. Zero neon shadows. Zero AI gimmicks.
+   ============================================================ */
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* ── Base ─────────────────────────────────────────────────── */
+
 @layer base {
   body {
-    @apply font-sans text-white bg-black;
+    @apply font-sans text-[#c4c4c4] bg-[#05070f] antialiased;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
-    @apply font-sans;
+    @apply font-heading tracking-tight text-white;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  ::selection {
+    background: rgba(25, 85, 253, 0.25);
+    color: #fff;
   }
 }
 
+/* ── Components ───────────────────────────────────────────── */
+
 @layer components {
+
+  /* Primary: solid white pill — like reference site */
   .btn-primary {
-    @apply px-6 py-3 bg-primary-600 text-white rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200 shadow-lg hover:shadow-xl;
-  }
-  
-  .btn-secondary {
-    @apply px-6 py-3 bg-accent-500 text-white rounded-lg font-medium hover:bg-accent-600 transition-colors duration-200 shadow-lg hover:shadow-xl;
-  }
-  
-  .btn-outline {
-    @apply px-6 py-3 border-2 border-primary-600 text-primary-600 rounded-lg font-medium hover:bg-primary-600 hover:text-white transition-all duration-200;
-  }
-  
-  .section-container {
-    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
-  }
-  
-  .section-padding {
-    @apply py-16 md:py-24;
-  }
-  
-  .card {
-    @apply bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 p-6;
+    @apply inline-flex items-center justify-center gap-2
+           px-7 py-3.5 bg-white text-[#05070f] rounded-lg
+           text-sm font-bold tracking-tight
+           transition-colors duration-150
+           hover:bg-zinc-200 active:scale-[0.99];
   }
 
+  /* Secondary: transparent with subtle border */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2
+           px-7 py-3.5 border border-white/[0.12] text-white rounded-lg
+           text-sm font-bold tracking-tight
+           transition-colors duration-150
+           hover:bg-white/[0.05] hover:border-white/[0.22]
+           active:scale-[0.99];
+  }
+
+  /* Outline variant */
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2
+           px-6 py-3 border border-white/[0.12] text-zinc-300 rounded-lg
+           text-sm font-medium
+           transition-colors duration-150
+           hover:bg-white/[0.04] hover:border-white/[0.2] hover:text-white;
+  }
+
+  /* Layout containers */
+  .section-container {
+    @apply max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28;
+  }
+
+  /* Clean dark card — purely subtle border change on hover, NO GLOW, NO SHADOW */
   .dark-card {
-    @apply rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-6 transition duration-200 ease-out;
+    @apply rounded-2xl border border-white/[0.08] bg-[#0d1017] p-7
+           transition-colors duration-200;
   }
 
   .dark-card:hover {
-    @apply scale-[1.02] border-[#7C3AED];
-    box-shadow: 0 0 20px rgba(124, 58, 237, 0.2);
+    @apply border-white/[0.18] bg-[#10141e];
   }
 
-  .btn-glow {
-    @apply transition duration-200 ease-out;
+  .glass-card {
+    @apply rounded-2xl border border-white/[0.08] bg-[#0d1017] p-7
+           transition-colors duration-200;
   }
 
-  .btn-glow:hover {
-    @apply scale-[1.03];
-    box-shadow: 0 0 26px rgba(255, 255, 255, 0.18), 0 0 30px rgba(124, 58, 237, 0.24);
-  }
-
-  .btn-ghost-fill {
-    @apply relative isolate overflow-hidden transition duration-200 ease-out;
-  }
-
-  .btn-ghost-fill::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    transform: translateX(-105%);
-    background: #ffffff;
-    transition: transform 220ms ease;
-  }
-
-  .btn-ghost-fill:hover {
-    @apply scale-[1.02] text-black;
-  }
-
-  .btn-ghost-fill:hover::before {
-    transform: translateX(0);
+  .glass-card:hover {
+    @apply border-white/[0.16];
   }
 }
 
-.dot-grid {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
-  background-size: 22px 22px;
-  mask-image: radial-gradient(circle at center, black, transparent 72%);
+/* ── Gradient text for headline accent words ──────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, #fc9c4b 0%, #32d7fe 50%, #1955fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
+
+/* ── Subtle scroll-reveal ─────────────────────────────────── */
 
 .reveal-up {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 700ms ease, transform 700ms ease;
+  transform: translateY(20px);
+  transition:
+    opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-up.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* ── Tech stack marquee ───────────────────────────────────── */
 
 .marquee-mask {
   mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
@@ -104,127 +121,37 @@
 .marquee-track {
   display: flex;
   width: max-content;
-  gap: 14px;
-  animation: marquee-left 34s linear infinite;
+  gap: 16px;
+  animation: marquee-left 40s linear infinite;
 }
 
-.marquee-reverse {
-  animation-name: marquee-right;
-  animation-duration: 38s;
+.marquee-track:hover {
+  animation-play-state: paused;
 }
 
-.logo-tile {
-  display: flex;
-  width: 56px;
-  height: 56px;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #2A2A2A;
-  border-radius: 16px;
-  background: #0A0A0A;
-  color: #ffffff;
-  font-size: 13px;
-  font-weight: 700;
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(calc(-50% - 8px)); }
 }
 
 .logo-pill {
   display: flex;
-  height: 44px;
-  min-width: 132px;
+  height: 42px;
+  min-width: 140px;
   flex: 0 0 auto;
   align-items: center;
-  justify-content: center;
-  border: 1px solid #2A2A2A;
-  border-radius: 999px;
-  background: #111111;
-  color: #A1A1AA;
+  gap: 8px;
+  padding: 0 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: #0d1017;
+  color: #a1a1aa;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.cycling-word {
-  display: inline-block;
-  color: #9B5CF6;
-  animation: word-cycle 520ms ease both;
-}
-
-.mockup-panel {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid #2A2A2A;
-  border-radius: 18px;
-  background:
-    radial-gradient(circle at 72% 16%, rgba(124, 58, 237, 0.24), transparent 32%),
-    #0A0A0A;
-  padding: 18px;
-}
-
-.mockup-topbar {
-  display: flex;
-  gap: 7px;
-  margin-bottom: 18px;
-}
-
-.mockup-topbar span {
-  width: 10px;
-  height: 10px;
-  border-radius: 999px;
-  background: #2A2A2A;
-}
-
-.security-ring {
-  position: absolute;
-  border: 1px solid rgba(124, 58, 237, 0.34);
-  border-radius: 999px;
-  animation: ring-pulse 3.8s ease-in-out infinite;
-}
-
-.security-ring:nth-child(2) {
-  animation-delay: 500ms;
-}
-
-.security-ring:nth-child(3) {
-  animation-delay: 1000ms;
-}
-
-@keyframes marquee-left {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(calc(-50% - 7px));
-  }
-}
-
-@keyframes marquee-right {
-  from {
-    transform: translateX(calc(-50% - 7px));
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-@keyframes word-cycle {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes ring-pulse {
-  0%,
-  100% {
-    opacity: 0.35;
-    transform: scale(0.96);
-  }
-  50% {
-    opacity: 0.9;
-    transform: scale(1.03);
-  }
+.logo-pill:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
 }

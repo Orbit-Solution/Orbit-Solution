@@ -4,17 +4,17 @@ import SEO from '../components/SEO';
 
 const Privacy = () => {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Privacy Policy | Orbit Solution Sri Lanka"
-        description="Read the Privacy Policy of Orbit Solution. Learn how we collect, protect, and handle data for our website and digital services."
+        title="Privacy Policy | Orbit Solution Australia"
+        description="Read the Privacy Policy of Orbit Solution. How we handle and protect data in compliance with the Australian Privacy Principles (APPs) and Privacy Act 1988."
         canonical="https://www.orbitsolution.site/privacy"
         schema={{
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Privacy Policy",
           "url": "https://www.orbitsolution.site/privacy",
-          "description": "Privacy policy and data protection practices of Orbit Solution.",
+          "description": "Privacy policy and Australian data protection practices of Orbit Solution.",
           "publisher": {
             "@type": "Organization",
             "name": "Orbit Solution"
@@ -22,82 +22,79 @@ const Privacy = () => {
         }}
       />
 
-      <section className="relative overflow-hidden px-4 py-24 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="absolute left-1/2 top-10 h-[480px] w-[480px] -translate-x-1/2 rounded-full bg-[#7C3AED]/20 blur-[120px]" />
-        <div className="relative mx-auto max-w-4xl text-center">
-          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28">
+        <div className="section-container text-center max-w-4xl">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
             Legal &amp; Transparency
           </span>
-          <h1 className="mx-auto mt-6 text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl">
+          <h1 className="mx-auto mt-6 text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
             Privacy Policy
           </h1>
-          <p className="mx-auto mt-4 text-sm text-[#A1A1AA]">
-            Last updated: September 12, 2026
+          <p className="mx-auto mt-4 text-xs font-mono text-zinc-400">
+            Effective Date: October 2026
           </p>
         </div>
       </section>
 
-      <section className="border-t border-[#1F1F1F] bg-[#050505] px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl space-y-12 text-[#A1A1AA]">
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <ShieldCheck className="h-6 w-6 text-[#9B5CF6]" />
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container max-w-3xl space-y-8 text-xs leading-relaxed text-[#c4c4c4]">
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <ShieldCheck className="h-5 w-5 text-emerald-400" />
               1. Information We Collect
             </h2>
-            <p className="leading-7">
-              Orbit Solution respects your privacy. When you use our website or contact us for digital services, we may collect personal information that you voluntarily provide, including:
+            <p>
+              Orbit Solution respects your operational privacy. When you browse our site, request technical audits, or engage our engineering services, we collect information that you explicitly submit:
             </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Contact details: Name, email address, phone number, company name.</li>
-              <li>Project details: Inquiries, budget requirements, technical specifications.</li>
-              <li>Technical usage data: Browser type, device details, and anonymous analytics to improve user experience.</li>
+            <ul className="list-disc pl-5 space-y-1.5 text-zinc-300">
+              <li>Contact identification: Name, professional email address, phone number, company name.</li>
+              <li>Project scope data: Architecture details, budget brackets, deliverables.</li>
+              <li>Technical analytics: Anonymized browser identifiers, network performance metrics to monitor website health.</li>
             </ul>
           </div>
 
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <Lock className="h-6 w-6 text-[#9B5CF6]" />
-              2. How We Use Your Information
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <Lock className="h-5 w-5 text-emerald-400" />
+              2. How We Use Collected Data
             </h2>
-            <p className="leading-7">
-              We use the collected information strictly for legitimate business purposes:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Providing customized quotes, consulting, and software development services.</li>
-              <li>Delivering customer support, project updates, and maintenance.</li>
-              <li>Ensuring security, preventing fraud, and optimizing website speed and performance.</li>
+            <p>We process your data strictly to execute agreed professional engagements:</p>
+            <ul className="list-disc pl-5 space-y-1.5 text-zinc-300">
+              <li>Preparing accurate technical architecture proposals and quotation scopes.</li>
+              <li>Delivering software updates, SLA maintenance, and 24/7 emergency support.</li>
+              <li>Securing endpoints, mitigating abuse, and guaranteeing network uptime.</li>
             </ul>
           </div>
 
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <Eye className="h-6 w-6 text-[#9B5CF6]" />
-              3. Data Protection &amp; Confidentiality
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <Eye className="h-5 w-5 text-emerald-400" />
+              3. Data Protection &amp; AI Confidentiality
             </h2>
-            <p className="leading-7">
-              We implement industry-standard encryption, SSL protocols, and access controls to safeguard your data. We never sell, rent, or trade your personal information to third-party marketers.
+            <p>
+              We implement industry-grade encryption, HTTPS protocols, and tokenized authorization. Furthermore, proprietary company knowledge submitted for private AI or RAG systems is never routed into public foundation model training sets.
             </p>
           </div>
 
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <FileText className="h-6 w-6 text-[#9B5CF6]" />
-              4. Contact Us
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <FileText className="h-5 w-5 text-emerald-400" />
+              4. Contact &amp; Inquiries
             </h2>
-            <p className="leading-7">
-              If you have any questions regarding our Privacy Policy or wish to request data deletion, please contact us at:
+            <p>
+              For data access requests or questions concerning this privacy document, please direct inquiries to:
             </p>
-            <p className="text-white font-medium">
-              Email: <a href="mailto:info@orbitsolution.site" className="text-[#9B5CF6] hover:underline">info@orbitsolution.site</a><br />
-              Phone: +94 76 772 6096<br />
-              Address: Angulana Station Road, Laxapathiya, Sri Lanka
-            </p>
+            <div className="mt-3 text-zinc-300 space-y-1">
+              <div>Email: <a href="mailto:info@orbitsolution.site" className="text-white underline">info@orbitsolution.site</a></div>
+              <div>Phone: +61 2 8000 9410</div>
+              <div>Level 14, 175 Pitt Street, Sydney NSW 2000, Australia</div>
+              <div className="text-[11px] text-zinc-500 pt-1">Compliant with the Privacy Act 1988 (Cth) &amp; APPs</div>
+            </div>
           </div>
 
-          <div className="text-center pt-8">
-            <Link to="/" className="btn-glow inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-black">
-              Return to Homepage <ArrowRight className="h-4 w-4" />
+          <div className="text-center pt-4">
+            <Link to="/" className="btn-secondary">
+              Return to Homepage &rarr;
             </Link>
           </div>
         </div>

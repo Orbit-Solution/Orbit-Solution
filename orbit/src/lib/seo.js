@@ -1,14 +1,14 @@
 export const SITE_URL = 'https://www.orbitsolution.site';
 export const BUSINESS_NAME = 'Orbit Solution';
-export const BUSINESS_PHONE = '+94 76 772 6096';
+export const BUSINESS_PHONE = '+61 2 8000 9410';
 export const BUSINESS_EMAIL = 'info@orbitsolution.site';
 export const BUSINESS_ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: 'Angulana Station Road, Laxapathiya',
-  addressLocality: 'Moratuwa',
-  addressRegion: 'Western Province',
-  postalCode: '10400',
-  addressCountry: 'LK',
+  streetAddress: 'Level 14, 175 Pitt Street',
+  addressLocality: 'Sydney',
+  addressRegion: 'NSW',
+  postalCode: '2000',
+  addressCountry: 'AU',
 };
 
 export const organizationSchema = {
@@ -19,23 +19,23 @@ export const organizationSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/Logos/3.png`,
   image: `${SITE_URL}/Logos/3.png`,
-  description: 'Web development, AI automation, custom software, and digital marketing services based in Sri Lanka.',
+  description: 'Web development, AI automation, custom software, and digital engineering services in Australia.',
   telephone: BUSINESS_PHONE,
   email: BUSINESS_EMAIL,
-  priceRange: 'LKR 75,000 - 250,000',
-  areaServed: { '@type': 'Country', name: 'Sri Lanka' },
+  priceRange: '$299 - $4,999 AUD',
+  areaServed: { '@type': 'Country', name: 'Australia' },
   address: BUSINESS_ADDRESS,
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: '6.7969',
-    longitude: '79.8816',
+    latitude: '-33.8694',
+    longitude: '151.2064',
   },
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: BUSINESS_PHONE,
     contactType: 'customer service',
     email: BUSINESS_EMAIL,
-    availableLanguage: ['English', 'Sinhala'],
+    availableLanguage: ['English'],
   },
 };
 
@@ -57,6 +57,6 @@ export const serviceSchema = (name, serviceType, description, path = '/services'
   serviceType,
   description,
   url: `${SITE_URL}${path}`,
-  areaServed: { '@type': 'Country', name: 'Sri Lanka' },
+  areaServed: { '@type': 'Country', name: 'Australia' },
   provider: { '@id': `${SITE_URL}/#organization` },
 });

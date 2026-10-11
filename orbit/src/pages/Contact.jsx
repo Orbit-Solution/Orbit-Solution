@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { CheckCircle, Mail, MapPin, Phone, Send } from 'lucide-react';
 import SEO from '../components/SEO';
+import AnimatedGradientBackground from '../components/ui/animated-gradient-background';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -52,11 +53,11 @@ const Contact = () => {
   ];
 
   const budgets = [
-    'Under LKR 50,000',
-    'LKR 50,000 - 100,000',
-    'LKR 100,000 - 200,000',
-    'LKR 200,000 - 500,000',
-    'Above LKR 500,000',
+    'Under $2,500 AUD',
+    '$2,500 – $5,000 AUD',
+    '$5,000 – $10,000 AUD',
+    '$10,000 – $25,000 AUD',
+    '$25,000+ AUD',
     'Not decided yet',
   ];
 
@@ -64,48 +65,48 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: '+94 76 772 6096',
-      link: 'tel:+94729855168',
-      description: 'Mon-Fri 9am to 6pm',
+      details: '+61 2 8000 9410',
+      link: 'tel:+61280009410',
+      description: 'Mon-Fri 9am to 6pm AEST / AEDT',
     },
     {
       icon: Mail,
       title: 'Email',
       details: 'info@orbitsolution.site',
       link: 'mailto:info@orbitsolution.site',
-      description: 'We reply within 24 hours',
+      description: 'We reply within 2 hours',
     },
     {
       icon: MapPin,
       title: 'Office',
-      details: 'Orbit Solutions, Angulana Station Road, Laxapathiya, Sri Lanka',
-      link: '#',
-      description: 'Visit by appointment only',
+      details: 'Level 14, 175 Pitt Street, Sydney NSW 2000, Australia',
+      link: 'https://maps.google.com/?q=175+Pitt+Street+Sydney+NSW+2000',
+      description: 'Visit by appointment',
     },
   ];
 
   const quickAnswers = [
     {
       q: 'How quickly can you start?',
-      a: 'We can typically start within 1-2 weeks after contract signing and initial payment.',
+      a: 'We can typically kick off within 1 to 2 weeks after initial proposal alignment and scoping.',
     },
     {
-      q: 'Do you offer payment plans?',
-      a: 'Yes! We accept 50% upfront and 50% before launch for most projects.',
+      q: 'Do you offer milestone payment plans?',
+      a: 'Yes! We work on transparent 50% upfront and 50% on final launch terms, with tax invoices compliant with Australian GST.',
     },
     {
       q: 'Can we meet in person?',
-      a: 'Absolutely! We welcome office visits by appointment in Colombo.',
+      a: 'Absolutely! We welcome in-person meetings by appointment in Sydney, or virtual meetings via Google Meet / Zoom across Australia.',
     },
     {
       q: 'What if I need rush delivery?',
-      a: 'Rush delivery is available for an additional 25% fee with 50% faster timeline.',
+      a: 'Express sprints are available for time-sensitive launches with prioritized engineering resource allocation.',
     },
   ];
 
   const inputClass =
-    'w-full rounded-2xl border border-[#2A2A2A] bg-black px-4 py-3 text-white outline-none transition placeholder:text-[#52525B] focus:border-[#7C3AED] focus:ring-2 focus:ring-[#7C3AED]/20';
-  const labelClass = 'mb-2 block text-sm font-medium text-[#A1A1AA]';
+    'w-full rounded-lg border border-white/[0.1] bg-[#080b13] px-4 py-3 text-white text-sm outline-none transition placeholder:text-zinc-500 focus:border-white/[0.3] focus:ring-1 focus:ring-white/[0.1]';
+  const labelClass = 'mb-2 block text-xs font-semibold uppercase tracking-wider text-zinc-300';
 
   const contactSchema = [
     {
@@ -125,85 +126,104 @@ const Contact = () => {
       "mainEntity": {
         "@type": "LocalBusiness",
         "name": "Orbit Solution",
-        "telephone": "+94 76 772 6096",
+        "telephone": "+61 2 8000 9410",
         "email": "info@orbitsolution.site",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Angulana Station Road, Laxapathiya",
-          "addressLocality": "Moratuwa / Colombo",
-          "addressRegion": "Western Province",
-          "postalCode": "10400",
-          "addressCountry": "LK"
+          "streetAddress": "Level 14, 175 Pitt Street",
+          "addressLocality": "Sydney",
+          "addressRegion": "NSW",
+          "postalCode": "2000",
+          "addressCountry": "AU"
         }
       }
     }
   ];
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Contact Orbit Solution | Web Development Sri Lanka"
-        description="Contact Orbit Solution for high-converting website design, AI automation, or custom software development. Fast response within 2 business hours."
+        title="Contact Orbit Solution | Web Development & AI Automation Australia"
+        description="Contact Orbit Solution for high-converting website engineering, AI automation, or custom software development in Australia. Fast response within 2 hours."
         canonical="https://www.orbitsolution.site/contact"
         schema={contactSchema}
       />
-      <section className="relative overflow-hidden px-4 py-28 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="absolute left-1/2 top-10 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-[#7C3AED]/25 blur-[120px]" />
-        <div className="relative mx-auto max-w-[1200px] text-center">
-          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A1AA]">
-            Contact
+
+      {/* Hero Section */}
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28 overflow-hidden">
+        <AnimatedGradientBackground
+          startingGap={115}
+          Breathing={true}
+          animationSpeed={0.015}
+          breathingRange={7}
+          gradientColors={[
+            "#05070f",
+            "#1e1b4b",
+            "#1d4ed8",
+            "#4f46e5",
+            "#0284c7",
+            "#05070f",
+            "#05070f",
+          ]}
+          gradientStops={[30, 48, 62, 74, 86, 94, 100]}
+          containerClassName="opacity-65"
+        />
+
+        <div className="section-container relative z-10 text-center">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
+            Direct Consultation
           </span>
-          <h1 className="mx-auto mt-6 max-w-4xl text-5xl font-extrabold leading-tight tracking-[-0.03em] sm:text-7xl">
-            Start Your Sri Lankan Digital Project
+          <h1 className="mx-auto mt-6 max-w-4xl text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+            Let&apos;s Build Your Next Digital System
           </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#A1A1AA]">
-            Get a free consultation and quote. We typically respond within 2 hours during business hours.
+          <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+            Schedule a free 30-minute consultation or submit your specifications. We typically respond within 2 to 4 hours during business days.
           </p>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-[1200px] gap-10 lg:grid-cols-3">
+      {/* Contact Main Grid */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container grid gap-10 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <div className="rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-6 shadow-[0_0_60px_rgba(124,58,237,0.14)] md:p-10">
-              <h2 className="text-3xl font-bold text-white">Get a Free Quote</h2>
-              <p className="mt-2 text-[#A1A1AA]">Fill out the form below and we'll get back to you with a customized proposal.</p>
+            <div className="dark-card p-6 md:p-10">
+              <h2 className="text-2xl sm:text-3xl font-bold text-white">Project Inquiry &amp; Estimate</h2>
+              <p className="mt-2 text-xs sm:text-sm text-zinc-400">Provide details on your project and we&apos;ll prepare an actionable proposal.</p>
 
               {submitted ? (
-                <div className="mt-8 rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 p-8 text-center animate-scale-in">
-                  <CheckCircle className="mx-auto mb-4 h-16 w-16 text-[#9B5CF6]" />
-                  <h3 className="text-2xl font-bold text-white">Thank You!</h3>
-                  <p className="mt-2 text-[#A1A1AA]">We've received your message and will get back to you within 24 hours.</p>
+                <div className="mt-8 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-8 text-center">
+                  <CheckCircle className="mx-auto mb-4 h-12 w-12 text-emerald-400" />
+                  <h3 className="text-xl font-bold text-white">Inquiry Received!</h3>
+                  <p className="mt-2 text-xs text-zinc-300">Our engineering lead will review your requirements and reach out within 24 hours.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="mt-8 space-y-6">
                   <div className="grid gap-6 md:grid-cols-2">
                     <div>
                       <label htmlFor="name" className={labelClass}>Full Name *</label>
-                      <input type="text" id="name" name="name" required value={formData.name} onChange={handleChange} className={inputClass} placeholder="John Doe" />
+                      <input type="text" id="name" name="name" required value={formData.name} onChange={handleChange} className={inputClass} placeholder="Alex Morgan" />
                     </div>
 
                     <div>
-                      <label htmlFor="email" className={labelClass}>Email Address *</label>
-                      <input type="email" id="email" name="email" required value={formData.email} onChange={handleChange} className={inputClass} placeholder="john@example.com" />
+                      <label htmlFor="email" className={labelClass}>Work Email *</label>
+                      <input type="email" id="email" name="email" required value={formData.email} onChange={handleChange} className={inputClass} placeholder="alex@company.com.au" />
                     </div>
 
                     <div>
-                      <label htmlFor="phone" className={labelClass}>Phone Number *</label>
-                      <input type="tel" id="phone" name="phone" required value={formData.phone} onChange={handleChange} className={inputClass} placeholder="+94 77 123 4567" />
+                      <label htmlFor="phone" className={labelClass}>Phone / WhatsApp *</label>
+                      <input type="tel" id="phone" name="phone" required value={formData.phone} onChange={handleChange} className={inputClass} placeholder="+61 400 123 456" />
                     </div>
 
                     <div>
-                      <label htmlFor="company" className={labelClass}>Company Name</label>
-                      <input type="text" id="company" name="company" value={formData.company} onChange={handleChange} className={inputClass} placeholder="Your Company" />
+                      <label htmlFor="company" className={labelClass}>Company / Brand Name</label>
+                      <input type="text" id="company" name="company" value={formData.company} onChange={handleChange} className={inputClass} placeholder="Your Organization" />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="service" className={labelClass}>Service Interested In *</label>
+                    <label htmlFor="service" className={labelClass}>Core Requirement *</label>
                     <select id="service" name="service" required value={formData.service} onChange={handleChange} className={inputClass}>
-                      <option value="">Select a service...</option>
+                      <option value="">Select a service category...</option>
                       {services.map((service) => (
                         <option key={service} value={service}>{service}</option>
                       ))}
@@ -211,7 +231,7 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <label htmlFor="budget" className={labelClass}>Estimated Budget</label>
+                    <label htmlFor="budget" className={labelClass}>Estimated Project Budget</label>
                     <select id="budget" name="budget" value={formData.budget} onChange={handleChange} className={inputClass}>
                       <option value="">Select budget range...</option>
                       {budgets.map((budget) => (
@@ -221,80 +241,84 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <label htmlFor="message" className={labelClass}>Project Details *</label>
-                    <textarea id="message" name="message" required rows="5" value={formData.message} onChange={handleChange} className={`${inputClass} resize-none`} placeholder="Tell us about your project, goals, timeline, and any specific requirements..." />
+                    <label htmlFor="message" className={labelClass}>Project Scope &amp; Deliverables *</label>
+                    <textarea id="message" name="message" required rows="5" value={formData.message} onChange={handleChange} className={`${inputClass} resize-none`} placeholder="Describe your current bottleneck, target launch date, or specific platform needs..." />
                   </div>
 
-                  <button type="submit" className="btn-glow flex w-full items-center justify-center rounded-full bg-white px-7 py-3.5 font-semibold text-black">
-                    <Send className="mr-2 h-5 w-5" />
-                    Send Message
+                  <button type="submit" className="btn-primary w-full">
+                    <Send className="mr-2 h-4 w-4" />
+                    Submit Project Inquiry
                   </button>
 
-                  <p className="text-center text-sm text-[#52525B]">
-                    By submitting this form, you agree to our Privacy Policy and Terms of Service.
+                  <p className="text-center text-xs text-zinc-500">
+                    We maintain strict confidentiality. Your information will never be shared.
                   </p>
                 </form>
               )}
             </div>
           </div>
 
-          <div className="space-y-5">
+          <div className="space-y-6">
             {contactInfo.map((info) => (
-              <a key={info.title} href={info.link} className="dark-card block">
+              <a key={info.title} href={info.link} className="dark-card block p-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex h-12 w-12 flex-none items-center justify-center rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10">
-                    <info.icon className="h-6 w-6 text-[#9B5CF6]" />
+                  <div className="flex h-11 w-11 flex-none items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
+                    <info.icon className="h-5 w-5" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-white">{info.title}</h3>
-                    <p className="mt-1 font-medium text-[#9B5CF6]">{info.details}</p>
-                    <p className="mt-1 text-sm text-[#A1A1AA]">{info.description}</p>
+                    <h3 className="font-semibold text-white text-sm">{info.title}</h3>
+                    <p className="mt-1 font-medium text-white text-sm">{info.details}</p>
+                    <p className="mt-1 text-xs text-zinc-400">{info.description}</p>
                   </div>
                 </div>
               </a>
             ))}
 
-            <div className="rounded-2xl border border-[#7C3AED]/40 bg-[#7C3AED]/10 p-6 shadow-[0_0_40px_rgba(124,58,237,0.18)]">
-              <h3 className="text-xl font-bold text-white">Need Quick Help?</h3>
-              <p className="mt-2 text-[#A1A1AA]">Chat with us on WhatsApp for instant support.</p>
-              <a href="https://wa.me/94729855168" target="_blank" rel="noopener noreferrer" className="btn-glow mt-5 flex w-full items-center justify-center rounded-full bg-white px-5 py-3 font-semibold text-black">
-                Chat on WhatsApp
+            <div className="dark-card p-6 border-white/[0.14] bg-[#0c101a]">
+              <h3 className="text-base font-bold text-white">Need an Immediate Response?</h3>
+              <p className="mt-2 text-xs text-zinc-400">Speak directly with our Sydney solutions engineering team.</p>
+              <a
+                href="tel:+61280009410"
+                className="btn-secondary mt-5 w-full text-center"
+              >
+                Call +61 2 8000 9410
               </a>
             </div>
 
-            <div className="dark-card">
-              <h3 className="font-bold text-white">Business Hours</h3>
-              <div className="mt-4 space-y-3 text-sm">
+            <div className="dark-card p-6">
+              <h3 className="font-bold text-white text-sm">Operating Hours</h3>
+              <div className="mt-4 space-y-2.5 text-xs">
                 <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">Monday - Friday</span>
-                  <span className="font-medium text-white">9:00 AM - 6:00 PM</span>
+                  <span className="text-zinc-400">Monday — Friday</span>
+                  <span className="font-medium text-white">9:00 AM — 6:00 PM (AEST / AEDT)</span>
                 </div>
                 <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">Saturday</span>
-                  <span className="font-medium text-white">10:00 AM - 4:00 PM</span>
+                  <span className="text-zinc-400">Saturday</span>
+                  <span className="font-medium text-white">10:00 AM — 2:00 PM (AEST / AEDT)</span>
                 </div>
                 <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">Sunday</span>
-                  <span className="font-medium text-white">Closed</span>
+                  <span className="text-zinc-400">Sunday</span>
+                  <span className="font-medium text-zinc-500">Closed</span>
                 </div>
               </div>
-              <div className="mt-4 border-t border-[#1F1F1F] pt-4">
-                <p className="text-xs text-[#A1A1AA]">Emergency support available 24/7 for existing clients</p>
+              <div className="mt-4 border-t border-white/[0.06] pt-3">
+                <p className="text-[11px] text-zinc-400">24/7 emergency incident coverage active for all SLA retainer clients.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-y border-[#1F1F1F] bg-[#050505] px-4 py-24 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
+      {/* Booking Calendar Widget */}
+      <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">
+        <div className="section-container">
           <div className="mb-10 text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">Book a consultation</p>
-            <h2 className="mt-3 text-4xl font-bold tracking-[-0.02em] text-white sm:text-5xl">Choose a time to talk</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-[#A1A1AA]">Schedule a convenient time with our team and let us understand how Orbit Solution can help your business.</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Book A Video Consultation</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-bold tracking-tight text-white">Schedule a Direct Strategy Call</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base text-[#c4c4c4]">Select a time slot on our calendar to discuss your architecture and requirements live.</p>
           </div>
 
-          <div className="mx-auto flex max-w-[520px] justify-center overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-4 shadow-[0_0_60px_rgba(124,58,237,0.14)] sm:p-8">
+          <div className="mx-auto flex max-w-[560px] justify-center overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16] p-4 sm:p-6">
             <iframe
               src="https://calendar.zoho.com/eventreqForm/zz08011230f02ad221a0c487cdf7fbe73c78ca8880eef70d07a1eba83dc562cdfe7a6bfe5f849d21f1446638793cf936b488397621?theme=0&l=en&tz=Asia%2FColombo"
               title="Book an appointment with Orbit Solution"
@@ -311,39 +335,43 @@ const Contact = () => {
         </div>
       </section>
 
-      <section className="px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
+      {/* Office Map */}
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container">
           <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Visit Our Office</h2>
-            <p className="mt-4 text-lg text-[#A1A1AA]">Located in the heart of Colombo, Sri Lanka</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Physical Presence</span>
+            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Our Sydney Operations Hub</h2>
+            <p className="mt-3 text-sm text-zinc-400">Level 14, 175 Pitt Street, Sydney NSW 2000, Australia</p>
           </div>
 
-          <div className="h-96 overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] shadow-[0_0_60px_rgba(124,58,237,0.14)]">
+          <div className="h-96 overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15846.095167732883!2d79.8449025871582!3d6.8276192000000036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25bfaa6d8f65f%3A0x42ead91547135558!2sOrbit%20Solution!5e0!3m2!1sen!2slk!4v1789375185723!5m2!1sen!2slk"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.637207604627!2d151.20641047648585!3d-33.86938997322678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae403487c8a3%3A0x6b40212ff95f36e4!2s175%20Pitt%20St%2C%20Sydney%20NSW%202000%2C%20Australia!5e0!3m2!1sen!2sau!4v1710000000000!5m2!1sen!2sau"
               width="100%"
               height="100%"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Orbit Solution Office Location"
+              title="Orbit Solution Sydney Office Location"
             />
           </div>
         </div>
       </section>
 
-      <section className="border-t border-[#1F1F1F] bg-[#050505] px-4 py-28 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-[1200px]">
+      {/* Quick Answers */}
+      <section className="section-padding bg-[#070a12]">
+        <div className="section-container">
           <div className="mb-12 text-center">
-            <h2 className="text-4xl font-bold tracking-[-0.02em] sm:text-5xl">Quick Answers</h2>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Rapid FAQ</span>
+            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Common Engagement Questions</h2>
           </div>
 
-          <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
+          <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
             {quickAnswers.map((faq) => (
-              <div key={faq.q} className="dark-card">
-                <h3 className="font-bold text-white">{faq.q}</h3>
-                <p className="mt-2 leading-7 text-[#A1A1AA]">{faq.a}</p>
+              <div key={faq.q} className="dark-card p-6">
+                <h3 className="font-bold text-white text-base">{faq.q}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#c4c4c4]">{faq.a}</p>
               </div>
             ))}
           </div>

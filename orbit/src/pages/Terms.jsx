@@ -4,17 +4,17 @@ import SEO from '../components/SEO';
 
 const Terms = () => {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Terms of Service | Orbit Solution Sri Lanka"
-        description="Review the Terms of Service for Orbit Solution. Understand our project engagement, development terms, and delivery commitments."
+        title="Terms of Service | Orbit Solution Australia"
+        description="Review the Terms of Service for Orbit Solution Australia. Governed under Australian Consumer Law, project engagement, and delivery commitments."
         canonical="https://www.orbitsolution.site/terms"
         schema={{
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Terms of Service",
           "url": "https://www.orbitsolution.site/terms",
-          "description": "Terms of service and client agreements for Orbit Solution digital services.",
+          "description": "Terms of service and client agreements for Orbit Solution digital services in Australia.",
           "publisher": {
             "@type": "Organization",
             "name": "Orbit Solution"
@@ -22,57 +22,65 @@ const Terms = () => {
         }}
       />
 
-      <section className="relative overflow-hidden px-4 py-24 sm:px-6 lg:px-8">
-        <div className="dot-grid absolute inset-0 opacity-40" />
-        <div className="absolute left-1/2 top-10 h-[480px] w-[480px] -translate-x-1/2 rounded-full bg-[#7C3AED]/20 blur-[120px]" />
-        <div className="relative mx-auto max-w-4xl text-center">
-          <span className="inline-flex rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9B5CF6]">
+      <section className="relative border-b border-white/[0.08] px-4 py-20 md:py-28">
+        <div className="section-container text-center max-w-4xl">
+          <span className="inline-flex rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
             Legal Agreements
           </span>
-          <h1 className="mx-auto mt-6 text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl">
+          <h1 className="mx-auto mt-6 text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
             Terms of Service
           </h1>
-          <p className="mx-auto mt-4 text-sm text-[#A1A1AA]">
-            Last updated: September 12, 2026
+          <p className="mx-auto mt-4 text-xs font-mono text-zinc-400">
+            Effective Date: October 2026
           </p>
         </div>
       </section>
 
-      <section className="border-t border-[#1F1F1F] bg-[#050505] px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl space-y-12 text-[#A1A1AA]">
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <Scale className="h-6 w-6 text-[#9B5CF6]" />
-              1. Services &amp; Scope of Work
+      <section className="section-padding border-b border-white/[0.08]">
+        <div className="section-container max-w-3xl space-y-8 text-xs leading-relaxed text-[#c4c4c4]">
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <Scale className="h-5 w-5 text-emerald-400" />
+              1. Engagement &amp; Scope of Work
             </h2>
-            <p className="leading-7">
-              Orbit Solution delivers professional web development, custom software engineering, mobile applications, and digital marketing services. Specific deliverables, project milestones, timelines, and costs are detailed in individual client agreements or project proposals.
+            <p>
+              Orbit Solution provides custom software engineering, website development, workflow automation, and technical consultancy services. Specific project deliverables, milestone schedules, and investment tiers are formalized via individual project proposals and service level agreements.
             </p>
           </div>
 
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <CheckCircle2 className="h-6 w-6 text-[#9B5CF6]" />
-              2. Intellectual Property &amp; Ownership
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <CheckCircle2 className="h-5 w-5 text-emerald-400" />
+              2. Intellectual Property &amp; Code Ownership
             </h2>
-            <p className="leading-7">
-              Upon final settlement of all agreed project payments, the client receives full commercial ownership and licensing of the final website, codebase, and custom assets developed for the project, excluding any underlying open-source libraries or third-party software licenses.
+            <p>
+              Upon complete financial settlement of all milestone invoices, full commercial intellectual property and ownership rights of custom software modules, frontend codebases, and brand assets transfer directly to the client.
             </p>
           </div>
 
-          <div className="dark-card space-y-4">
-            <h2 className="flex items-center gap-3 text-2xl font-bold text-white">
-              <FileText className="h-6 w-6 text-[#9B5CF6]" />
-              3. Support, Warranty &amp; Revisions
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <FileText className="h-5 w-5 text-emerald-400" />
+              3. SLA Warranty &amp; Launch Support
             </h2>
-            <p className="leading-7">
-              All website and software development packages include our standard warranty support period (30 days to 6 months depending on the tier) for bug fixes and launch stability. Additional custom features or scope expansions beyond the signed agreement are quoted separately.
+            <p>
+              All production deployments include an active warranty stabilization period (30 days to 6 months depending on selected tier). During this window, critical defect resolutions and performance checks are addressed without additional billing.
             </p>
           </div>
 
-          <div className="text-center pt-8">
-            <Link to="/" className="btn-glow inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-black">
-              Return to Homepage <ArrowRight className="h-4 w-4" />
+          <div className="dark-card space-y-3 p-6 md:p-8">
+            <h2 className="flex items-center gap-2.5 text-lg font-bold text-white">
+              <Scale className="h-5 w-5 text-emerald-400" />
+              5. Governing Law &amp; Jurisdiction
+            </h2>
+            <p>
+              These Terms of Service are governed by and construed in accordance with the laws of New South Wales, Australia. Clients are entitled to all statutory guarantees provided under the Australian Consumer Law (ACL).
+            </p>
+          </div>
+
+          <div className="text-center pt-4">
+            <Link to="/" className="btn-secondary">
+              Return to Homepage &rarr;
             </Link>
           </div>
         </div>
