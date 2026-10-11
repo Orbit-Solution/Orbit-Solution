@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import SEO from '../components/SEO';
 import Timeline from '../components/Timeline';
 import SquishyPricing from '../components/SquishyPricing';
+import { Marquee } from '../components/ui/marquee';
 import {
   ArrowRight,
   Bot,
@@ -470,21 +471,29 @@ const Home = () => {
       </section>
 
       {/* ── 2. Integration & Tech Ecosystem Marquee ────────────── */}
-      <section className="border-b border-white/[0.08] bg-[#070a12] py-12">
+      <section className="border-b border-white/[0.08] bg-[#070a12] py-10">
         <div className="section-container mb-6 text-center">
           <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-            Connect Intelligence With The Tools You Already Use
+            CONNECT INTELLIGENCE WITH THE TOOLS YOU ALREADY USE
           </p>
         </div>
-        <div className="marquee-mask overflow-hidden">
-          <div className="marquee-track">
-            {integrations.concat(integrations).map((tool, index) => (
-              <div key={`${tool}-${index}`} className="logo-pill">
-                <span>{tool}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <Marquee
+          duration={32}
+          pauseOnHover={true}
+          fade={true}
+          fadeAmount={12}
+          className="py-1"
+        >
+          {integrations.map((tool) => (
+            <div
+              key={tool}
+              className="mx-3 flex items-center gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-5 py-2.5 text-xs sm:text-sm font-semibold tracking-tight text-zinc-300 transition-all duration-200 hover:border-blue-500/40 hover:bg-blue-500/10 hover:text-white hover:scale-105 cursor-pointer shadow-sm group"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-blue-400 group-hover:scale-125 transition-transform" />
+              <span>{tool}</span>
+            </div>
+          ))}
+        </Marquee>
       </section>
 
       {/* ── 3. Core Services Grid ─────────────────────────────── */}

@@ -59,25 +59,20 @@ const Footer = () => {
 
             <p className="text-sm leading-relaxed text-zinc-500 max-w-sm">
               Australia's modern digital engineering studio building ultra-fast web platforms, bespoke operational
-              systems, and automated AI workflows for ambitious companies across Sydney, Melbourne, Brisbane and nationwide.
+              systems, and automated AI workflows for ambitious companies in Perth and nationwide.
             </p>
 
             <div className="space-y-2.5 text-sm text-zinc-500">
+              <div className="flex items-center gap-2.5 text-zinc-500">
+                <MapPin className="h-4 w-4 flex-none text-zinc-600" />
+                <span>Perth, Western Australia</span>
+              </div>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=175+Pitt+Street+Sydney+NSW+2000+Australia"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-start gap-2.5 transition-colors hover:text-zinc-300"
-              >
-                <MapPin className="mt-0.5 h-4 w-4 flex-none text-zinc-600" />
-                <span>Level 14, 175 Pitt Street, Sydney NSW 2000, Australia</span>
-              </a>
-              <a
-                href="tel:+61280009410"
+                href="tel:+61402588926"
                 className="flex items-center gap-2.5 transition-colors hover:text-zinc-300"
               >
                 <Phone className="h-4 w-4 flex-none text-zinc-600" />
-                <span>+61 2 8000 9410</span>
+                <span>+61 402 588 926</span>
               </a>
               <a
                 href="mailto:info@orbitsolution.site"

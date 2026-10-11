@@ -1,13 +1,11 @@
 export const SITE_URL = 'https://www.orbitsolution.site';
 export const BUSINESS_NAME = 'Orbit Solution';
-export const BUSINESS_PHONE = '+61 2 8000 9410';
+export const BUSINESS_PHONE = '+61 402 588 926';
 export const BUSINESS_EMAIL = 'info@orbitsolution.site';
 export const BUSINESS_ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: 'Level 14, 175 Pitt Street',
-  addressLocality: 'Sydney',
-  addressRegion: 'NSW',
-  postalCode: '2000',
+  addressLocality: 'Perth',
+  addressRegion: 'WA',
   addressCountry: 'AU',
 };
 
@@ -27,8 +25,8 @@ export const organizationSchema = {
   address: BUSINESS_ADDRESS,
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: '-33.8694',
-    longitude: '151.2064',
+    latitude: '-31.9505',
+    longitude: '115.8605',
   },
   contactPoint: {
     '@type': 'ContactPoint',

@@ -1,7 +1,11 @@
 import React from "react"
+import { Marquee } from "@/components/ui/marquee"
 
-export default function BrandSlider({ brandList }) {
-  // Built-in tech stack & client ecosystem partners
+export default function BrandSlider({
+  brandList,
+  duration = 24,
+  pauseOnHover = true,
+}) {
   const defaultBrands = [
     {
       name: "Next.js",
@@ -38,22 +42,26 @@ export default function BrandSlider({ brandList }) {
   ]
 
   const items = brandList && brandList.length > 0 ? brandList : defaultBrands
-  // Duplicate for seamless infinite loop
-  const displayItems = [...items, ...items]
 
   return (
     <div className="relative w-full overflow-hidden border-y border-white/[0.08] bg-[#05070f]/90 py-8">
       <div className="mx-auto max-w-7xl px-4 text-center mb-6">
         <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">
-          ENTERPRISE TECH STACK & PRODUCTION PLATFORMS WE BUILD WITH
+          ENTERPRISE TECH STACK &amp; PRODUCTION PLATFORMS WE BUILD WITH
         </p>
       </div>
 
-      <div className="flex w-max animate-marquee space-x-12 px-6">
-        {displayItems.map((brand, idx) => (
+      <Marquee
+        duration={duration}
+        pauseOnHover={pauseOnHover}
+        fade={true}
+        fadeAmount={12}
+        className="py-1"
+      >
+        {items.map((brand) => (
           <div
-            key={`${brand.name}-${idx}`}
-            className="flex items-center gap-3 rounded-lg border border-white/[0.05] bg-white/[0.02] px-5 py-2.5 transition-all hover:border-white/20 hover:bg-white/[0.06] group"
+            key={brand.name}
+            className="mx-4 flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] px-5 py-2.5 transition-all duration-200 hover:border-white/25 hover:bg-white/[0.06] hover:scale-105 cursor-pointer group"
           >
             {brand.image ? (
               <img
@@ -70,7 +78,7 @@ export default function BrandSlider({ brandList }) {
             </span>
           </div>
         ))}
-      </div>
+      </Marquee>
     </div>
   )
 }

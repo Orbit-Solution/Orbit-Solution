@@ -1,90 +1,8 @@
-import { useState } from 'react';
-import { CheckCircle, Mail, MapPin, Phone, Send } from 'lucide-react';
 import SEO from '../components/SEO';
 import AnimatedGradientBackground from '../components/ui/animated-gradient-background';
+import ContactWithGlobe from '../components/ui/contact-with-globe';
 
 const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    company: '',
-    service: '',
-    budget: '',
-    message: '',
-  });
-
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleChange = (event) => {
-    setFormData({
-      ...formData,
-      [event.target.name]: event.target.value,
-    });
-  };
-
-  const handleSubmit = (event) => {
-    event.preventDefault();
-    console.log('Form submitted:', formData);
-    setSubmitted(true);
-
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({
-        name: '',
-        email: '',
-        phone: '',
-        company: '',
-        service: '',
-        budget: '',
-        message: '',
-      });
-    }, 3000);
-  };
-
-  const services = [
-    'Website Development',
-    'Custom Software',
-    'Mobile App Development',
-    'Digital Marketing',
-    'SEO & Optimization',
-    'Support & Maintenance',
-    'Other / Not Sure',
-  ];
-
-  const budgets = [
-    'Under $2,500 AUD',
-    '$2,500 – $5,000 AUD',
-    '$5,000 – $10,000 AUD',
-    '$10,000 – $25,000 AUD',
-    '$25,000+ AUD',
-    'Not decided yet',
-  ];
-
-  const contactInfo = [
-    {
-      icon: Phone,
-      title: 'Phone',
-      details: '+61 2 8000 9410',
-      link: 'tel:+61280009410',
-      description: 'Mon-Fri 9am to 6pm AEST / AEDT',
-    },
-    {
-      icon: Mail,
-      title: 'Email',
-      details: 'info@orbitsolution.site',
-      link: 'mailto:info@orbitsolution.site',
-      description: 'We reply within 2 hours',
-    },
-    {
-      icon: MapPin,
-      title: 'Office',
-      details: 'Level 14, 175 Pitt Street, Sydney NSW 2000, Australia',
-      link: 'https://maps.google.com/?q=175+Pitt+Street+Sydney+NSW+2000',
-      description: 'Visit by appointment',
-    },
-  ];
-
   const quickAnswers = [
     {
       q: 'How quickly can you start?',
@@ -103,10 +21,6 @@ const Contact = () => {
       a: 'Express sprints are available for time-sensitive launches with prioritized engineering resource allocation.',
     },
   ];
-
-  const inputClass =
-    'w-full rounded-lg border border-white/[0.1] bg-[#080b13] px-4 py-3 text-white text-sm outline-none transition placeholder:text-zinc-500 focus:border-white/[0.3] focus:ring-1 focus:ring-white/[0.1]';
-  const labelClass = 'mb-2 block text-xs font-semibold uppercase tracking-wider text-zinc-300';
 
   const contactSchema = [
     {
@@ -182,132 +96,8 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Contact Main Grid */}
-      <section className="section-padding border-b border-white/[0.08]">
-        <div className="section-container grid gap-10 lg:grid-cols-3">
-          <div className="lg:col-span-2">
-            <div className="dark-card p-6 md:p-10">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">Project Inquiry &amp; Estimate</h2>
-              <p className="mt-2 text-xs sm:text-sm text-zinc-400">Provide details on your project and we&apos;ll prepare an actionable proposal.</p>
-
-              {submitted ? (
-                <div className="mt-8 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-8 text-center">
-                  <CheckCircle className="mx-auto mb-4 h-12 w-12 text-emerald-400" />
-                  <h3 className="text-xl font-bold text-white">Inquiry Received!</h3>
-                  <p className="mt-2 text-xs text-zinc-300">Our engineering lead will review your requirements and reach out within 24 hours.</p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="mt-8 space-y-6">
-                  <div className="grid gap-6 md:grid-cols-2">
-                    <div>
-                      <label htmlFor="name" className={labelClass}>Full Name *</label>
-                      <input type="text" id="name" name="name" required value={formData.name} onChange={handleChange} className={inputClass} placeholder="Alex Morgan" />
-                    </div>
-
-                    <div>
-                      <label htmlFor="email" className={labelClass}>Work Email *</label>
-                      <input type="email" id="email" name="email" required value={formData.email} onChange={handleChange} className={inputClass} placeholder="alex@company.com.au" />
-                    </div>
-
-                    <div>
-                      <label htmlFor="phone" className={labelClass}>Phone / WhatsApp *</label>
-                      <input type="tel" id="phone" name="phone" required value={formData.phone} onChange={handleChange} className={inputClass} placeholder="+61 400 123 456" />
-                    </div>
-
-                    <div>
-                      <label htmlFor="company" className={labelClass}>Company / Brand Name</label>
-                      <input type="text" id="company" name="company" value={formData.company} onChange={handleChange} className={inputClass} placeholder="Your Organization" />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label htmlFor="service" className={labelClass}>Core Requirement *</label>
-                    <select id="service" name="service" required value={formData.service} onChange={handleChange} className={inputClass}>
-                      <option value="">Select a service category...</option>
-                      {services.map((service) => (
-                        <option key={service} value={service}>{service}</option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div>
-                    <label htmlFor="budget" className={labelClass}>Estimated Project Budget</label>
-                    <select id="budget" name="budget" value={formData.budget} onChange={handleChange} className={inputClass}>
-                      <option value="">Select budget range...</option>
-                      {budgets.map((budget) => (
-                        <option key={budget} value={budget}>{budget}</option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div>
-                    <label htmlFor="message" className={labelClass}>Project Scope &amp; Deliverables *</label>
-                    <textarea id="message" name="message" required rows="5" value={formData.message} onChange={handleChange} className={`${inputClass} resize-none`} placeholder="Describe your current bottleneck, target launch date, or specific platform needs..." />
-                  </div>
-
-                  <button type="submit" className="btn-primary w-full">
-                    <Send className="mr-2 h-4 w-4" />
-                    Submit Project Inquiry
-                  </button>
-
-                  <p className="text-center text-xs text-zinc-500">
-                    We maintain strict confidentiality. Your information will never be shared.
-                  </p>
-                </form>
-              )}
-            </div>
-          </div>
-
-          <div className="space-y-6">
-            {contactInfo.map((info) => (
-              <a key={info.title} href={info.link} className="dark-card block p-6">
-                <div className="flex items-start gap-4">
-                  <div className="flex h-11 w-11 flex-none items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.03] text-white">
-                    <info.icon className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-white text-sm">{info.title}</h3>
-                    <p className="mt-1 font-medium text-white text-sm">{info.details}</p>
-                    <p className="mt-1 text-xs text-zinc-400">{info.description}</p>
-                  </div>
-                </div>
-              </a>
-            ))}
-
-            <div className="dark-card p-6 border-white/[0.14] bg-[#0c101a]">
-              <h3 className="text-base font-bold text-white">Need an Immediate Response?</h3>
-              <p className="mt-2 text-xs text-zinc-400">Speak directly with our Sydney solutions engineering team.</p>
-              <a
-                href="tel:+61280009410"
-                className="btn-secondary mt-5 w-full text-center"
-              >
-                Call +61 2 8000 9410
-              </a>
-            </div>
-
-            <div className="dark-card p-6">
-              <h3 className="font-bold text-white text-sm">Operating Hours</h3>
-              <div className="mt-4 space-y-2.5 text-xs">
-                <div className="flex justify-between gap-4">
-                  <span className="text-zinc-400">Monday — Friday</span>
-                  <span className="font-medium text-white">9:00 AM — 6:00 PM (AEST / AEDT)</span>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <span className="text-zinc-400">Saturday</span>
-                  <span className="font-medium text-white">10:00 AM — 2:00 PM (AEST / AEDT)</span>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <span className="text-zinc-400">Sunday</span>
-                  <span className="font-medium text-zinc-500">Closed</span>
-                </div>
-              </div>
-              <div className="mt-4 border-t border-white/[0.06] pt-3">
-                <p className="text-[11px] text-zinc-400">24/7 emergency incident coverage active for all SLA retainer clients.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ── Interactive Contact With Globe Section ──────────── */}
+      <ContactWithGlobe />
 
       {/* Booking Calendar Widget */}
       <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">

@@ -176,10 +176,10 @@ const Navbar = () => {
             {/* ── Right side CTA ─────────────────────────────── */}
             <div className="hidden items-center gap-4 sm:flex">
               <a
-                href="tel:+61280009410"
+                href="tel:+61402588926"
                 className="hidden lg:block text-xs text-zinc-600 hover:text-zinc-300 transition-colors"
               >
-                +61 2 8000 9410
+                +61 402 588 926
               </a>
               <Link to="/contact" className="btn-primary px-5 py-2 text-sm">
                 Contact Us
@@ -226,10 +226,10 @@ const Navbar = () => {
                   Contact Us
                 </Link>
                 <a
-                  href="tel:+61280009410"
+                  href="tel:+61402588926"
                   className="btn-secondary w-full justify-center text-xs"
                 >
-                  Call +61 2 8000 9410
+                  Call +61 402 588 926
                 </a>
               </div>
             </div>
