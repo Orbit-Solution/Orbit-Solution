@@ -348,35 +348,29 @@ const Home = () => {
       />
 
       {/* ── 1. Hero Section ───────────────────────────────────── */}
-      <section className="relative overflow-hidden border-b border-white/[0.08] px-4 pt-20 pb-24 md:pt-28 md:pb-32">
+      <section className="relative overflow-hidden border-b border-white/[0.08] px-4 pt-16 pb-16 md:pt-24 md:pb-24">
         {/* Subtle radial ambient glow */}
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-30">
           <div className="h-[450px] w-[720px] rounded-full bg-gradient-to-tr from-blue-600/30 via-indigo-600/25 to-cyan-500/20 blur-[130px]" />
         </div>
 
         <div className="section-container relative z-10 text-center">
-          {/* Eyebrow badge */}
-          <div className="reveal-up mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/25 bg-blue-500/10 px-4 py-1.5 text-xs font-semibold text-blue-400 backdrop-blur-md">
-            <span className="flex h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
-            <span>AUSTRALIA&apos;S PREMIER AI &amp; DIGITAL ENGINEERING STUDIO</span>
-          </div>
-
           {/* Main Headline */}
-          <h1 className="reveal-up mx-auto max-w-4xl text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.10]">
-            Bespoke Software &amp; AI Systems Built to{' '}
+          <h1 className="mx-auto max-w-4xl text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.10]">
+            Next-Gen Software &amp; AI Systems Built to{' '}
             <span className="bg-gradient-to-r from-blue-400 via-indigo-300 to-cyan-400 bg-clip-text text-transparent">
-              Scale Your Revenue
+              Accelerate Your Growth
             </span>
           </h1>
 
           {/* Subtitle */}
-          <p className="reveal-up mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
+          <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#c4c4c4]">
             We replace fragmented tools and manual overhead with high-performance web platforms,
             autonomous AI automation pipelines, and custom enterprise software designed for ambitious Australian businesses.
           </p>
 
           {/* CTAs */}
-          <div className="reveal-up mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/contact" className="btn-primary w-full sm:w-auto shadow-lg shadow-blue-500/20">
               Book a Strategy Call
               <ArrowRight className="h-4 w-4" />
@@ -387,7 +381,7 @@ const Home = () => {
           </div>
 
           {/* Social Proof Avatar Stack */}
-          <div className="reveal-up mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
             <div className="flex -space-x-3 overflow-hidden p-1">
               {[
                 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
@@ -400,6 +394,9 @@ const Home = () => {
                   src={src}
                   alt={`Client avatar ${idx + 1}`}
                   className="inline-block h-10 w-10 rounded-full border-2 border-[#05070f] object-cover shadow"
+                  onError={(e) => {
+                    e.currentTarget.src = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80';
+                  }}
                 />
               ))}
             </div>
@@ -417,8 +414,8 @@ const Home = () => {
           </div>
 
           {/* Key Trust Pillars */}
-          <div className="reveal-up mt-14 grid grid-cols-1 sm:grid-cols-3 gap-5 border-t border-white/[0.08] pt-8 text-left max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-5 border-t border-white/[0.08] pt-8 text-left max-w-4xl mx-auto">
+            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4 transition-colors hover:border-white/[0.12] hover:bg-white/[0.04]">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-blue-400 border border-blue-500/20">
                 <ShieldCheck className="h-5 w-5" />
               </div>
@@ -428,7 +425,7 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4 transition-colors hover:border-white/[0.12] hover:bg-white/[0.04]">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
                 <Zap className="h-5 w-5" />
               </div>
@@ -438,7 +435,7 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+            <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4 transition-colors hover:border-white/[0.12] hover:bg-white/[0.04]">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
                 <Clock className="h-5 w-5" />
               </div>
@@ -450,7 +447,7 @@ const Home = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="reveal-up mt-10 grid grid-cols-2 gap-4 border-t border-white/[0.08] pt-10 sm:grid-cols-4">
+          <div className="mt-10 grid grid-cols-2 gap-4 border-t border-white/[0.08] pt-10 sm:grid-cols-4">
             <div className="text-center">
               <div className="text-3xl sm:text-4xl font-bold text-white font-mono">14d</div>
               <div className="mt-1 text-xs text-zinc-400">Average MVP Sprint</div>
@@ -761,18 +758,18 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ── 7.5 Transparent Australian Pricing ────────────────── */}
+      {/* ── 7.5 Structured Project-Based Pricing ─────────────── */}
       <section className="section-padding border-b border-white/[0.08]">
         <div className="section-container">
           <div className="reveal-up text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              Australian Business Pricing
+              Project-Based Automation Pricing
             </span>
             <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">
-              Transparent, High-Impact Pricing
+              Fixed-Scope, Project-Based Pricing
             </h2>
             <p className="mt-4 text-base sm:text-lg text-[#c4c4c4]">
-              Clear monthly tiers billed in Australian Dollars (AUD) with zero lock-in contracts. Designed to deliver measurable ROI for Australian companies.
+              No unpredictable monthly retainers or recurring subscription lock-ins. Every automation pipeline is delivered as a deterministic, fixed-scope project with milestone sign-offs and 100% IP ownership.
             </p>
           </div>
 

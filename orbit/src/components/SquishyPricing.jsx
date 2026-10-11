@@ -4,8 +4,8 @@ import { Link } from 'react-router-dom';
 const BGComponent1 = () => (
   <motion.svg
     width="320"
-    height="384"
-    viewBox="0 0 320 384"
+    height="480"
+    viewBox="0 0 320 480"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     variants={{ hover: { scale: 1.5 } }}
@@ -16,7 +16,7 @@ const BGComponent1 = () => (
       variants={{ hover: { scaleY: 0.5, y: -25 } }}
       transition={{ duration: 1, ease: 'backInOut', delay: 0.2 }}
       cx="160.5"
-      cy="114.5"
+      cy="130"
       r="101.5"
       fill="rgba(0, 0, 0, 0.2)"
       className="fill-black/20"
@@ -25,7 +25,7 @@ const BGComponent1 = () => (
       variants={{ hover: { scaleY: 2.25, y: -25 } }}
       transition={{ duration: 1, ease: 'backInOut', delay: 0.2 }}
       cx="160.5"
-      cy="265.5"
+      cy="320"
       rx="101.5"
       ry="43.5"
       fill="rgba(0, 0, 0, 0.2)"
@@ -37,8 +37,8 @@ const BGComponent1 = () => (
 const BGComponent2 = () => (
   <motion.svg
     width="320"
-    height="384"
-    viewBox="0 0 320 384"
+    height="480"
+    viewBox="0 0 320 480"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     variants={{ hover: { scale: 1.05 } }}
@@ -52,8 +52,8 @@ const BGComponent2 = () => (
       rx="15"
       fill="rgba(0, 0, 0, 0.2)"
       className="fill-black/20"
-      variants={{ hover: { y: 219, rotate: '90deg', scaleX: 2 } }}
-      style={{ y: 12 }}
+      variants={{ hover: { y: 260, rotate: '90deg', scaleX: 2 } }}
+      style={{ y: 20 }}
       transition={{ delay: 0.2, duration: 1, ease: 'backInOut' }}
     />
     <motion.rect
@@ -63,8 +63,8 @@ const BGComponent2 = () => (
       rx="15"
       fill="rgba(0, 0, 0, 0.2)"
       className="fill-black/20"
-      variants={{ hover: { y: 12, rotate: '90deg', scaleX: 2 } }}
-      style={{ y: 219 }}
+      variants={{ hover: { y: 20, rotate: '90deg', scaleX: 2 } }}
+      style={{ y: 260 }}
       transition={{ delay: 0.2, duration: 1, ease: 'backInOut' }}
     />
   </motion.svg>
@@ -73,8 +73,8 @@ const BGComponent2 = () => (
 const BGComponent3 = () => (
   <motion.svg
     width="320"
-    height="384"
-    viewBox="0 0 320 384"
+    height="480"
+    viewBox="0 0 320 480"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     variants={{ hover: { scale: 1.25 } }}
@@ -107,8 +107,10 @@ const BGComponent3 = () => (
 
 const PricingCard = ({
   label,
-  monthlyPrice,
+  price,
+  timeline,
   description,
+  features = [],
   cta,
   background,
   BGComponent,
@@ -118,8 +120,8 @@ const PricingCard = ({
     <motion.div
       whileHover="hover"
       transition={{ duration: 1, ease: 'backInOut' }}
-      variants={{ hover: { scale: 1.05 } }}
-      className={`relative h-96 w-80 shrink-0 overflow-hidden rounded-2xl p-8 ${background} shadow-xl hover:shadow-2xl transition-shadow flex flex-col justify-between`}
+      variants={{ hover: { scale: 1.03 } }}
+      className={`relative min-h-[480px] w-80 shrink-0 overflow-hidden rounded-2xl p-7 ${background} shadow-xl hover:shadow-2xl transition-all flex flex-col justify-between`}
     >
       <div className="relative z-10 text-white">
         <div className="flex items-center justify-between">
@@ -131,27 +133,54 @@ const PricingCard = ({
           </span>
         </div>
 
-        <motion.span
-          initial={{ scale: 0.85 }}
-          variants={{ hover: { scale: 1 } }}
-          transition={{ duration: 1, ease: 'backInOut' }}
-          className="my-3 block origin-top-left font-mono text-5xl sm:text-6xl font-black leading-[1.1] tracking-tight"
+        <motion.div
+          initial={{ scale: 0.95 }}
+          variants={{ hover: { scale: 1.02 } }}
+          transition={{ duration: 0.8, ease: 'backInOut' }}
+          className="my-4 block origin-top-left"
         >
-          ${monthlyPrice}/<br />
-          <span className="text-3xl sm:text-4xl font-extrabold text-white/90">Month</span>
-        </motion.span>
+          <div className="font-mono text-4xl sm:text-5xl font-black leading-none tracking-tight">
+            ${price}
+          </div>
+          <div className="mt-2 flex items-center gap-2">
+            <span className="text-[11px] uppercase tracking-wider font-bold text-white/95 bg-white/20 px-2 py-0.5 rounded border border-white/20">
+              Per Project
+            </span>
+            {timeline && (
+              <span className="text-[11px] font-mono text-white/85">
+                • {timeline}
+              </span>
+            )}
+          </div>
+        </motion.div>
 
-        <p className="text-sm leading-relaxed text-white/90 font-medium">
+        <p className="text-xs sm:text-sm leading-relaxed text-white/90 font-medium">
           {description}
         </p>
+
+        {features && features.length > 0 && (
+          <div className="mt-5 space-y-2 border-t border-white/20 pt-4">
+            <div className="text-[10px] uppercase font-bold tracking-wider text-white/80">
+              Included Deliverables:
+            </div>
+            {features.map((feat, i) => (
+              <div key={i} className="flex items-center gap-2 text-xs text-white/95">
+                <span className="h-1.5 w-1.5 rounded-full bg-white shrink-0" />
+                <span className="truncate">{feat}</span>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
 
-      <Link
-        to={href}
-        className="relative z-20 block w-full rounded-xl border-2 border-white bg-white py-2.5 text-center font-mono font-black uppercase text-neutral-900 backdrop-blur-sm transition-all duration-200 hover:bg-white/10 hover:text-white hover:border-white/80 focus:outline-none focus:ring-2 focus:ring-white/50"
-      >
-        {cta}
-      </Link>
+      <div className="relative z-20 mt-6">
+        <Link
+          to={href}
+          className="block w-full rounded-xl border-2 border-white bg-white py-3 text-center font-mono font-black uppercase text-neutral-900 backdrop-blur-sm transition-all duration-200 hover:bg-white/10 hover:text-white hover:border-white/80 focus:outline-none focus:ring-2 focus:ring-white/50 text-xs sm:text-sm shadow-md"
+        >
+          {cta}
+        </Link>
+      </div>
 
       <BGComponent />
     </motion.div>
@@ -163,37 +192,58 @@ export const SquishyPricing = () => {
     <div className="w-full">
       <div className="mx-auto flex w-fit flex-wrap justify-center gap-6">
         <PricingCard
-          label="Individual"
-          monthlyPrice="299"
-          description="For Australian sole traders and boutique operators looking to understand why their funnels aren't converting and capture qualified local leads."
-          cta="Sign Up"
+          label="Starter Automation"
+          price="1,490"
+          timeline="3–5 Days Sprint"
+          description="Designed for Australian SMBs seeking to automate a single high-friction manual bottleneck and eliminate repetitive admin."
+          features={[
+            '1 Core End-to-End Workflow',
+            'Up to 3 Tool Integrations (CRM / Email / Sheets)',
+            'Automated Error Alerts & Webhooks',
+            '14 Days Post-Launch Support SLA',
+          ]}
+          cta="Start Project Sprint"
           background="bg-indigo-600"
           BGComponent={BGComponent1}
-          href="/contact?plan=individual"
+          href="/contact?plan=starter-automation"
         />
         <PricingCard
-          label="Company"
-          monthlyPrice="999"
-          description="For mid-sized Australian companies serious about automating manual bottlenecks, CRM routing, and boosting revenue by 30%."
-          cta="Sign Up"
+          label="Business AI System"
+          price="3,850"
+          timeline="10–14 Days Delivery"
+          description="For ambitious businesses deploying multi-agent workflows, custom internal knowledge retrieval, and autonomous database syncing."
+          features={[
+            'Up to 4 Multi-Step AI Pipelines',
+            'Custom Knowledge-Base AI Agent',
+            'CRM, ERP & WhatsApp Bi-Directional Sync',
+            '30 Days Priority Technical Support',
+          ]}
+          cta="Deploy AI System"
           background="bg-purple-600"
           BGComponent={BGComponent2}
-          href="/contact?plan=company"
+          href="/contact?plan=business-ai"
         />
         <PricingCard
-          label="Enterprise"
-          monthlyPrice="4,999"
-          description="For large Australian enterprises looking to outsource full-stack software, custom ERPs, conversion optimization, and AI agents."
-          cta="Book a Call"
+          label="Enterprise Overhaul"
+          price="8,500+"
+          timeline="3–4 Weeks Custom"
+          description="For established operators replacing legacy workflows with bespoke architecture, custom APIs, and autonomous internal tooling."
+          features={[
+            'Full Operational Automation Audit',
+            'Custom LLM / RAG Pipeline & Internal UI',
+            'Unlimited API Connectors & Sydney VPC',
+            '60 Days Dedicated Engineering SLA',
+          ]}
+          cta="Scope Architecture"
           background="bg-pink-600"
           BGComponent={BGComponent3}
-          href="/contact?plan=enterprise"
+          href="/contact?plan=enterprise-architecture"
         />
       </div>
 
-      <div className="mt-8 text-center">
+      <div className="mt-10 text-center">
         <p className="text-xs text-zinc-400 font-mono">
-          All plans billed in Australian Dollars (AUD). Tax invoices issued with Australian GST compliance. Zero lock-in contracts.
+          All projects billed in Australian Dollars (AUD) ex. GST. Structured milestone terms (50% deposit / 50% on verified launch). 100% IP ownership transferred.
         </p>
       </div>
     </div>

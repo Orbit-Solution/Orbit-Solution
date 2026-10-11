@@ -32,17 +32,11 @@ export default function HeroSection({ avatarList }: HeroSectionProps) {
       </div>
 
       <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-        {/* Top Eyebrow Badge */}
-        <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-1.5 text-xs font-semibold text-blue-400 mb-8 backdrop-blur-md">
-          <span className="flex h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
-          <span>AUSTRALIA'S PREMIER AI & SOFTWARE AGENCY</span>
-        </div>
-
         {/* Main Headline */}
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.08]">
-          Bespoke Software & AI Systems Built to{" "}
+          Next-Gen Software & AI Systems Built to{" "}
           <span className="bg-gradient-to-r from-blue-400 via-indigo-300 to-cyan-400 bg-clip-text text-transparent">
-            Scale Your Revenue
+            Accelerate Your Growth
           </span>
         </h1>
 
@@ -133,8 +127,28 @@ export default function HeroSection({ avatarList }: HeroSectionProps) {
             </div>
             <div>
               <h4 className="text-sm font-semibold text-white">Fast Time-to-Market</h4>
-              <p className="text-xs text-slate-400">Production sprints in 4–8 weeks</p>
+              <p className="text-xs text-slate-400">Production sprints in 2–4 weeks</p>
             </div>
+          </div>
+        </div>
+
+        {/* Stats Bar */}
+        <div className="mt-10 grid grid-cols-2 gap-4 border-t border-white/[0.08] pt-10 sm:grid-cols-4">
+          <div className="text-center">
+            <div className="text-3xl sm:text-4xl font-bold text-white font-mono">14d</div>
+            <div className="mt-1 text-xs text-slate-400">Average MVP Sprint</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl sm:text-4xl font-bold text-white font-mono">99.8%</div>
+            <div className="mt-1 text-xs text-slate-400">Uptime &amp; Reliability</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl sm:text-4xl font-bold text-white font-mono">100%</div>
+            <div className="mt-1 text-xs text-slate-400">Code &amp; IP Ownership</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl sm:text-4xl font-bold text-white font-mono">24/7</div>
+            <div className="mt-1 text-xs text-slate-400">Technical Support</div>
           </div>
         </div>
       </div>
