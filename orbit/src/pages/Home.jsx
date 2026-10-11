@@ -4,6 +4,7 @@ import SEO from '../components/SEO';
 import Timeline from '../components/Timeline';
 import SquishyPricing from '../components/SquishyPricing';
 import { Marquee } from '../components/ui/marquee';
+import ClientFeedback from '../components/ui/testimonial';
 import {
   ArrowRight,
   Bot,
@@ -640,16 +641,16 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ── 5.5 Interactive System Evolution Timeline ─────────── */}
+      {/* ── 5.5 Interactive System Evaluation Timeline ─────────── */}
       <Timeline
-        title="Evolution Roadmap"
+        title="Evaluation Roadmap"
         periodLabel="2025 – 2026 Rollout"
         activeColor="#3b82f6"
         backgroundColor="#05070f"
         textColor="#ffffff"
         mutedTextColor="#a1a1aa"
-        imageUrl="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
-        imageAlt="Modern system architecture and cloud telemetry"
+        imageUrl="/imgevaluation.avif"
+        imageAlt="Orbit Solution Evaluation Roadmap"
       />
 
       {/* ── 6. Why Businesses Choose Us ───────────────────────── */}
@@ -779,49 +780,14 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ── 8. Client Testimonials ────────────────────────────── */}
-      <section className="section-padding border-b border-white/[0.08] bg-[#070a12]">
-        <div className="section-container">
-          <div className="reveal-up text-center max-w-3xl mx-auto">
-            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              Verified Client Momentum
-            </span>
-            <h2 className="mt-3 text-3xl sm:text-5xl font-bold text-white">
-              Trusted by Ambitious Business Leaders
-            </h2>
-            <p className="mt-4 text-base sm:text-lg text-[#c4c4c4]">
-              Real outcomes delivered for Australian SMBs, mid-market operators, and scaling enterprises.
-            </p>
-          </div>
-
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {testimonials.map((test, idx) => (
-              <div
-                key={test.name}
-                className="dark-card reveal-up flex flex-col justify-between"
-                style={{ transitionDelay: `${idx * 80}ms` }}
-              >
-                <div>
-                  <div className="flex items-center gap-1 text-amber-400">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 fill-current" />
-                    ))}
-                  </div>
-                  <p className="mt-5 text-sm leading-relaxed text-zinc-200 italic">&ldquo;{test.quote}&rdquo;</p>
-                </div>
-
-                <div className="mt-8 border-t border-white/[0.08] pt-5">
-                  <div className="font-semibold text-white text-sm">{test.name}</div>
-                  <div className="text-xs text-zinc-400">{test.role}</div>
-                  <div className="text-xs font-medium text-zinc-500 mt-1">{test.company}</div>
-                  <div className="mt-3 inline-block rounded-md border border-white/[0.08] bg-white/[0.02] px-2.5 py-1 text-[11px] text-zinc-300">
-                    {test.tag}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+      {/* ── 8. Client Testimonials (Staggered Bento Timeline) ───── */}
+      <section className="border-b border-white/[0.08] bg-[#05070f]">
+        <ClientFeedback
+          isDark={true}
+          companyName="Orbit Solution"
+          title="Trusted by Startups and Australia's Leading Companies"
+          subtitle="Discover how Orbit Solution helps Australian businesses modernize platforms, launch AI agents, and accelerate growth."
+        />
       </section>
 
       {/* ── 9. Frequently Asked Questions ─────────────────────── */}

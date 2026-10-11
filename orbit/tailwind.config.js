@@ -7,6 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
+        primaryColor: '#f4f4f6',
         primary: {
           50: '#e6f0ff',
           100: '#cce0ff',
