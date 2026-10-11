@@ -86,8 +86,8 @@ const Privacy = () => {
             </p>
             <div className="mt-3 text-zinc-300 space-y-1">
               <div>Email: <a href="mailto:info@orbitsolution.site" className="text-white underline">info@orbitsolution.site</a></div>
-              <div>Phone: +61 2 8000 9410</div>
-              <div>Level 14, 175 Pitt Street, Sydney NSW 2000, Australia</div>
+              <div>Phone: +61 402 588 926</div>
+              <div>Perth, Western Australia</div>
               <div className="text-[11px] text-zinc-500 pt-1">Compliant with the Privacy Act 1988 (Cth) &amp; APPs</div>
             </div>
           </div>

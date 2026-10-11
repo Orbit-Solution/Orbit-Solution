@@ -20,7 +20,7 @@ export default function Header({ navigationData }) {
           </div>
           <div className="flex flex-col">
             <span className="text-sm font-bold tracking-tight text-white">Orbit Solution</span>
-            <span className="text-[10px] uppercase tracking-widest text-blue-400 font-mono">Sydney • Australia</span>
+            <span className="text-[10px] uppercase tracking-widest text-blue-400 font-mono">Perth • Australia</span>
           </div>
         </a>
 

@@ -161,9 +161,9 @@ export function GlobeWireframe({
   autoRotate = true,
   autoRotateSpeed = 0.5,
   rotateToLocation,
-  rotateCities = ["sydney", "melbourne", "singapore", "london", "san francisco"],
+  rotateCities = ["perth", "sydney", "melbourne", "singapore", "london", "san francisco"],
   rotationSpeed = 3500,
-  initialRotation = [-151.2, 33.8],
+  initialRotation = [-115.86, 31.95],
   enableInteraction = true,
   showGraticule = true,
   startAsGlobe = true,
@@ -674,7 +674,7 @@ export interface ContactWithGlobeProps {
 export default function ContactWithGlobe({
   title = "Start Your Project Consultation",
   subtitle = "Direct Technical Inquiry",
-  description = "Speak directly with our Sydney solutions engineering team. We evaluate your tech stack, outline deliverables, and respond within 2 to 4 hours.",
+  description = "Speak directly with our Perth solutions engineering team. We evaluate your tech stack, outline deliverables, and respond within 2 to 4 hours.",
   className,
   onFormSubmit,
 }: ContactWithGlobeProps) {
@@ -760,7 +760,7 @@ export default function ContactWithGlobe({
                 Australian Solutions Desk
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
-                Connect via phone, email, or schedule a video briefing. Direct access to senior architects in Sydney (AEST).
+                Connect via phone, email, or schedule a video briefing. Direct access to senior architects in Perth (AWST).
               </p>
             </div>
 
@@ -791,7 +791,7 @@ export default function ContactWithGlobe({
             <div className="relative overflow-hidden h-64 rounded-2xl border border-white/[0.08] bg-[#070b16]/70 p-4 shadow-xl backdrop-blur-md">
               <div className="absolute top-3 left-4 z-10 text-[11px] font-semibold text-blue-400 uppercase tracking-wider flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-ping" />
-                Global Infrastructure &bull; Sydney Hub
+                Global Infrastructure &bull; Perth Hub
               </div>
               <GlobeWireframe
                 className="w-full aspect-square max-w-full absolute top-1 left-0"
@@ -801,7 +801,7 @@ export default function ContactWithGlobe({
                 strokeColor="#3b82f6"
                 strokeWidth={0.8}
                 graticuleOpacity={0.15}
-                rotateCities={["sydney", "melbourne", "singapore", "london", "san francisco"]}
+                rotateCities={["perth", "sydney", "melbourne", "singapore", "london", "san francisco"]}
               />
               <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#05070f] to-transparent" />
             </div>
@@ -831,7 +831,7 @@ export default function ContactWithGlobe({
                 <CheckCircle className="mx-auto mb-3 h-10 w-10 text-emerald-400" />
                 <h4 className="text-lg font-bold text-white">Inquiry Received</h4>
                 <p className="mt-1 text-xs text-zinc-300">
-                  Thank you! Our Sydney tech team will review your specifications and contact you shortly.
+                  Thank you! Our Perth tech team will review your specifications and contact you shortly.
                 </p>
               </div>
             ) : (

@@ -432,7 +432,7 @@ const Home = () => {
                 <Zap className="h-5 w-5" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white">Sydney Tech Lead</h4>
+                <h4 className="text-sm font-semibold text-white">Perth Tech Lead</h4>
                 <p className="text-xs text-zinc-400">Direct senior engineer access</p>
               </div>
             </div>
@@ -883,10 +883,10 @@ const Home = () => {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <a
-              href="tel:+61280009410"
+              href="tel:+61402588926"
               className="btn-secondary w-full sm:w-auto"
             >
-              Call +61 2 8000 9410
+              Call +61 402 588 926
             </a>
           </div>
 

@@ -113,7 +113,7 @@ export default function HeroSection({ avatarList }) {
               <Zap className="h-5 w-5" />
             </div>
             <div>
-              <h4 className="text-sm font-semibold text-white">Sydney Tech Lead</h4>
+              <h4 className="text-sm font-semibold text-white">Perth Tech Lead</h4>
               <p className="text-xs text-slate-400">Direct senior engineer access</p>
             </div>
           </div>

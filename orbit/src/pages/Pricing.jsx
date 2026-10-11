@@ -236,8 +236,8 @@ const Pricing = () => {
             <Link to="/contact" className="btn-primary w-full sm:w-auto">
               Get an Australian Project Quote
             </Link>
-            <a href="tel:+61280009410" className="btn-secondary w-full sm:w-auto">
-              Call +61 2 8000 9410
+            <a href="tel:+61402588926" className="btn-secondary w-full sm:w-auto">
+              Call +61 402 588 926
             </a>
           </div>
         </div>

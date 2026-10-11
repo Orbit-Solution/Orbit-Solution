@@ -14,7 +14,7 @@ const Contact = () => {
     },
     {
       q: 'Can we meet in person?',
-      a: 'Absolutely! We welcome in-person meetings by appointment in Sydney, or virtual meetings via Google Meet / Zoom across Australia.',
+      a: 'Absolutely! We welcome in-person meetings by appointment in Perth, or virtual meetings via Google Meet / Zoom across Australia.',
     },
     {
       q: 'What if I need rush delivery?',
@@ -40,14 +40,12 @@ const Contact = () => {
       "mainEntity": {
         "@type": "LocalBusiness",
         "name": "Orbit Solution",
-        "telephone": "+61 2 8000 9410",
+        "telephone": "+61 402 588 926",
         "email": "info@orbitsolution.site",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Level 14, 175 Pitt Street",
-          "addressLocality": "Sydney",
-          "addressRegion": "NSW",
-          "postalCode": "2000",
+          "addressLocality": "Perth",
+          "addressRegion": "WA",
           "addressCountry": "AU"
         }
       }
@@ -125,25 +123,25 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Office Map */}
+      {/* Office Location */}
       <section className="section-padding border-b border-white/[0.08]">
         <div className="section-container">
           <div className="mb-12 text-center">
-            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Physical Presence</span>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Our Sydney Operations Hub</h2>
-            <p className="mt-3 text-sm text-zinc-400">Level 14, 175 Pitt Street, Sydney NSW 2000, Australia</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Headquartered in WA</span>
+            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Based in Perth, Western Australia</h2>
+            <p className="mt-3 text-sm text-zinc-400">Perth, Western Australia &bull; Partnering with Businesses Nationwide</p>
           </div>
 
           <div className="h-96 overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.637207604627!2d151.20641047648585!3d-33.86938997322678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae403487c8a3%3A0x6b40212ff95f36e4!2s175%20Pitt%20St%2C%20Sydney%20NSW%202000%2C%20Australia!5e0!3m2!1sen!2sau!4v1710000000000!5m2!1sen!2sau"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d217242.0624535312!2d115.68134704021287!3d-31.954652870198888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32966cdb47733d%3A0x304f0b535df55d0!2sPerth%20WA%2C%20Australia!5e0!3m2!1sen!2sau!4v1710000000000!5m2!1sen!2sau"
               width="100%"
               height="100%"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Orbit Solution Sydney Office Location"
+              title="Orbit Solution Perth Location"
             />
           </div>
         </div>
