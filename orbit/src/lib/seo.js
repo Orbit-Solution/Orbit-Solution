@@ -9,6 +9,13 @@ export const BUSINESS_ADDRESS = {
   addressCountry: 'AU',
 };
 
+export const SRI_LANKA_ADDRESS = {
+  '@type': 'PostalAddress',
+  streetAddress: "69/10 St. Mary's Road",
+  addressLocality: 'Mount Lavinia',
+  addressCountry: 'LK',
+};
+
 export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': ['Organization', 'LocalBusiness'],
@@ -21,20 +28,32 @@ export const organizationSchema = {
   telephone: BUSINESS_PHONE,
   email: BUSINESS_EMAIL,
   priceRange: '$299 - $4,999 AUD',
-  areaServed: { '@type': 'Country', name: 'Australia' },
-  address: BUSINESS_ADDRESS,
+  areaServed: [
+    { '@type': 'Country', name: 'Australia' },
+    { '@type': 'Country', name: 'Sri Lanka' },
+  ],
+  address: [BUSINESS_ADDRESS, SRI_LANKA_ADDRESS],
   geo: {
     '@type': 'GeoCoordinates',
     latitude: '-31.9505',
     longitude: '115.8605',
   },
-  contactPoint: {
-    '@type': 'ContactPoint',
-    telephone: BUSINESS_PHONE,
-    contactType: 'customer service',
-    email: BUSINESS_EMAIL,
-    availableLanguage: ['English'],
-  },
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      telephone: BUSINESS_PHONE,
+      contactType: 'customer service',
+      email: BUSINESS_EMAIL,
+      availableLanguage: ['English'],
+    },
+    {
+      '@type': 'ContactPoint',
+      telephone: '+94729855168',
+      contactType: 'customer service',
+      email: BUSINESS_EMAIL,
+      availableLanguage: ['English', 'Sinhala', 'Tamil'],
+    },
+  ],
 };
 
 export const breadcrumbSchema = (items) => ({

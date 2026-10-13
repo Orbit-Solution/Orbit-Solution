@@ -4,7 +4,7 @@ import * as React from "react";
 import { useEffect, useRef, useState, useCallback } from "react";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { ArrowRight, Mail, Phone, Headphones, CheckCircle } from "lucide-react";
+import { ArrowRight, Mail, Phone, Headphones, CheckCircle, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import * as SeparatorPrimitive from "@radix-ui/react-separator";
 import * as d3 from "d3";
@@ -24,6 +24,16 @@ export const CONTACT_LINKS = [
     href: "tel:+61402588926",
   },
   {
+    icon: Phone,
+    label: "+94 72 985 5168",
+    href: "tel:+94729855168",
+  },
+  {
+    icon: MapPin,
+    label: "69/10 St. Mary's Road, Mount Lavinia, Sri Lanka",
+    href: "https://www.google.com/maps/search/?api=1&query=Orbit%20Solution%2C%2069%2F10%20St.%20Mary%27s%20Road%2C%20Mount%20Lavinia%2C%20Sri%20Lanka",
+  },
+  {
     icon: Headphones,
     label: "support@orbitsolution.site",
     href: "mailto:support@orbitsolution.site",
@@ -32,6 +42,7 @@ export const CONTACT_LINKS = [
 
 const cityCoordinates = {
   perth: [-31.9505, 115.8605],
+  "mount lavinia": [6.8389, 79.865],
   sydney: [-33.8688, 151.2093],
   melbourne: [-37.8136, 144.9631],
   brisbane: [-27.4698, 153.0251],
@@ -591,7 +602,7 @@ FormDots.displayName = "FormDots";
 export default function ContactWithGlobe({
   title = "Start Your Project Consultation",
   subtitle = "Direct Technical Inquiry",
-  description = "Speak directly with our Perth solutions engineering team. We evaluate your tech stack, outline deliverables, and respond within 2 to 4 hours.",
+  description = "Speak directly with our Australia or Sri Lanka solutions team. We evaluate your tech stack, outline deliverables, and respond within 2 to 4 hours.",
   className,
   onFormSubmit,
 }) {
@@ -674,10 +685,10 @@ export default function ContactWithGlobe({
           >
             <div className="flex flex-col gap-1.5">
               <h3 className="text-xl font-bold text-white">
-                Australian Solutions Desk
+                Australia & Sri Lanka Solutions Desk
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
-                Connect via phone, email, or schedule a video briefing. Direct access to senior architects in Perth (AWST).
+                Connect via phone, email, or schedule a video briefing. Direct access to senior architects in Perth and Mount Lavinia (IST).
               </p>
             </div>
 
@@ -708,7 +719,7 @@ export default function ContactWithGlobe({
             <div className="relative overflow-hidden h-64 rounded-2xl border border-white/[0.08] bg-[#070b16]/70 p-4 shadow-xl backdrop-blur-md">
               <div className="absolute top-3 left-4 z-10 text-[11px] font-semibold text-blue-400 uppercase tracking-wider flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-ping" />
-                Global Infrastructure &bull; Perth Hub
+                Global Infrastructure &bull; Australia & Sri Lanka Hubs
               </div>
               <GlobeWireframe
                 className="w-full aspect-square max-w-full absolute top-1 left-0"
@@ -718,7 +729,7 @@ export default function ContactWithGlobe({
                 strokeColor="#3b82f6"
                 strokeWidth={0.8}
                 graticuleOpacity={0.15}
-                rotateCities={["perth", "sydney", "melbourne", "singapore", "london", "san francisco"]}
+                rotateCities={["perth", "mount lavinia", "sydney", "melbourne", "singapore", "london", "san francisco"]}
               />
               <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#05070f] to-transparent" />
             </div>
@@ -748,7 +759,7 @@ export default function ContactWithGlobe({
                 <CheckCircle className="mx-auto mb-3 h-10 w-10 text-emerald-400" />
                 <h4 className="text-lg font-bold text-white">Inquiry Received</h4>
                 <p className="mt-1 text-xs text-zinc-300">
-                  Thank you! Our Perth tech team will review your specifications and contact you shortly.
+                  Thank you! Our team will review your specifications and contact you shortly.
                 </p>
               </div>
             ) : (

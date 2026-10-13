@@ -47,6 +47,8 @@ const Footer = () => {
   const credits = [
     { lead: "Operations: ", label: "Perth, Western Australia", href: "/contact" },
     { lead: "Phone: ", label: "+61 402 588 926", href: "tel:+61402588926" },
+    { lead: "Sri Lanka: ", label: "69/10 St. Mary's Road, Mount Lavinia", href: "/contact" },
+    { lead: "Sri Lanka Phone: ", label: "+94 72 985 5168", href: "tel:+94729855168" },
     { lead: "Email: ", label: "info@orbitsolution.site", href: "mailto:info@orbitsolution.site" },
   ];
 

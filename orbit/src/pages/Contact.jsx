@@ -10,11 +10,11 @@ const Contact = () => {
     },
     {
       q: 'Do you offer milestone payment plans?',
-      a: 'Yes! We work on transparent 50% upfront and 50% on final launch terms, with tax invoices compliant with Australian GST.',
+      a: 'Yes! We work on transparent 50% upfront and 50% on final launch terms, with clear tax invoicing for your selected location.',
     },
     {
       q: 'Can we meet in person?',
-      a: 'Absolutely! We welcome in-person meetings by appointment in Perth, or virtual meetings via Google Meet / Zoom across Australia.',
+      a: 'Absolutely! We welcome in-person meetings by appointment in Perth or Mount Lavinia, as well as virtual meetings via Google Meet / Zoom.',
     },
     {
       q: 'What if I need rush delivery?',
@@ -40,14 +40,26 @@ const Contact = () => {
       "mainEntity": {
         "@type": "LocalBusiness",
         "name": "Orbit Solution",
-        "telephone": "+61 402 588 926",
+        "telephone": "+94 72 985 5168",
         "email": "info@orbitsolution.site",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Perth",
-          "addressRegion": "WA",
-          "addressCountry": "AU"
-        }
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Perth",
+            "addressRegion": "WA",
+            "addressCountry": "AU"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "69/10 St. Mary's Road",
+            "addressLocality": "Mount Lavinia",
+            "addressCountry": "LK"
+          }
+        ],
+        "contactPoint": [
+          { "@type": "ContactPoint", "telephone": "+61 402 588 926", "contactType": "customer service", "email": "info@orbitsolution.site" },
+          { "@type": "ContactPoint", "telephone": "+94 72 985 5168", "contactType": "customer service", "email": "info@orbitsolution.site" }
+        ]
       }
     }
   ];
@@ -55,8 +67,8 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
-        title="Contact Orbit Solution | Web Development & AI Automation Australia"
-        description="Contact Orbit Solution for high-converting website engineering, AI automation, or custom software development in Australia. Fast response within 2 hours."
+        title="Contact Orbit Solution | Web Development & AI Automation"
+        description="Contact Orbit Solution in Australia or Sri Lanka for website engineering, AI automation, or custom software development. Fast response within 2 hours."
         canonical="https://www.orbitsolution.site/contact"
         schema={contactSchema}
       />
@@ -127,22 +139,49 @@ const Contact = () => {
       <section className="section-padding border-b border-white/[0.08]">
         <div className="section-container">
           <div className="mb-12 text-center">
-            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Headquartered in WA</span>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Based in Perth, Western Australia</h2>
-            <p className="mt-3 text-sm text-zinc-400">Perth, Western Australia &bull; Partnering with Businesses Nationwide</p>
+            <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Our Locations</span>
+            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">Australia & Sri Lanka</h2>
+            <p className="mt-3 text-sm text-zinc-400">Meet us by appointment in Perth or Mount Lavinia, or connect with us online.</p>
           </div>
 
-          <div className="h-96 overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16]">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d217242.0624535312!2d115.68134704021287!3d-31.954652870198888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32966cdb47733d%3A0x304f0b535df55d0!2sPerth%20WA%2C%20Australia!5e0!3m2!1sen!2sau!4v1710000000000!5m2!1sen!2sau"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen=""
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Orbit Solution Perth Location"
-            />
+          <div className="grid gap-6 lg:grid-cols-2">
+            <article className="overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16]">
+              <div className="border-b border-white/[0.08] px-5 py-4">
+                <h3 className="font-bold text-white">Perth, Western Australia</h3>
+                <p className="mt-1 text-xs text-zinc-400">Australian operations</p>
+              </div>
+              <div className="h-80">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d217242.0624535312!2d115.68134704021287!3d-31.954652870198888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32966cdb47733d%3A0x304f0b535df55d0!2sPerth%20WA%2C%20Australia!5e0!3m2!1sen!2sau!4v1710000000000!5m2!1sen!2sau"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Orbit Solution Perth Location"
+                />
+              </div>
+            </article>
+
+            <article className="overflow-hidden rounded-xl border border-white/[0.08] bg-[#090d16]">
+              <div className="border-b border-white/[0.08] px-5 py-4">
+                <h3 className="font-bold text-white">Mount Lavinia, Sri Lanka</h3>
+                <p className="mt-1 text-xs text-zinc-400">69/10 St. Mary&apos;s Road &bull; +94 72 985 5168</p>
+              </div>
+              <div className="h-80">
+                <iframe
+                  src="https://www.google.com/maps?q=Orbit%20Solution%2C%2069%2F10%20St.%20Mary%27s%20Road%2C%20Mount%20Lavinia%2C%20Sri%20Lanka&output=embed"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Orbit Solution Mount Lavinia Location"
+                />
+              </div>
+            </article>
           </div>
         </div>
       </section>
