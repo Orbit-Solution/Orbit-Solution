@@ -4,7 +4,6 @@ import SEO from '../components/SEO';
 import Timeline from '../components/Timeline';
 import SquishyPricing from '../components/SquishyPricing';
 import { Marquee } from '../components/ui/marquee';
-import ClientFeedback from '../components/ui/testimonial';
 import {
   ArrowRight,
   Bot,
@@ -261,33 +260,6 @@ const Home = () => {
       highlights: ['Property Listing Engine with Virtual Tours', 'Material Requisition Approval Chains', 'Direct Agent WhatsApp Connect'],
     },
   };
-
-  const testimonials = [
-    {
-      quote:
-        'Orbit Solution engineered a custom AI RAG retrieval assistant for our automotive network. It parses complex mechanical guides and delivers instant, verified answers to our mechanics and client advisors. Our turnaround times improved dramatically.',
-      name: 'Julian Vance',
-      role: 'Operations Director',
-      company: 'Car Expert Automotive (Australia)',
-      tag: 'AI RAG & Workflow',
-    },
-    {
-      quote:
-        'Their team built our cloud POS and multi-warehouse inventory engine from the ground up. Invoicing speed doubled, stock discrepancies dropped to near zero, and our branch managers can monitor sales live on mobile.',
-      name: 'Dinesh Sterling',
-      role: 'Managing Director',
-      company: 'Sterling Retail Logistics (Melbourne, Australia)',
-      tag: 'Custom Cloud Software',
-    },
-    {
-      quote:
-        'Our new reservation platform generated a 140% increase in direct inquiries within 60 days. The design feels world-class, loads instantly on mobile, and the automated booking alerts save us hours every morning.',
-      name: 'Sarah Jenkins',
-      role: 'Director of Growth',
-      company: 'Pacific Horizon Experiences (Sydney, Australia)',
-      tag: 'Web Engineering & Automation',
-    },
-  ];
 
   const faqs = [
     {
@@ -778,15 +750,6 @@ const Home = () => {
       </section>
 
       {/* ── 8. Client Testimonials (Staggered Bento Timeline) ───── */}
-      <section className="border-b border-white/[0.08] bg-[#05070f]">
-        <ClientFeedback
-          isDark={true}
-          companyName="Orbit Solution"
-          title="Trusted by Startups and Australia's Leading Companies"
-          subtitle="Discover how Orbit Solution helps Australian businesses modernize platforms, launch AI agents, and accelerate growth."
-        />
-      </section>
-
       {/* ── 9. Frequently Asked Questions ─────────────────────── */}
       <section className="section-padding border-b border-white/[0.08]">
         <div className="section-container max-w-4xl">

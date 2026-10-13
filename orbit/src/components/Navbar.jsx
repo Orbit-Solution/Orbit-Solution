@@ -99,7 +99,7 @@ const Navbar = () => {
                 />
               </div>
               <span className="font-heading text-lg font-bold text-white tracking-tight">
-                Orbit<span className="text-zinc-500">Solution</span>
+                Orbit <span className="text-zinc-500">Solution</span>
               </span>
             </Link>
 

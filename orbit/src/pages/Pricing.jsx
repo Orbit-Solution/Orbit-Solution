@@ -1,16 +1,18 @@
 import { Check, X, Zap } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import SquishyPricing from '../components/SquishyPricing';
 
 const Pricing = () => {
+  const [currency, setCurrency] = useState('LKR');
   const addOns = [
-    { name: 'E-commerce & Checkout Engine', price: 'A$1,250', description: 'Product catalog, Stripe AUD cart, inventory sync, and discount engine' },
-    { name: 'Australian Payment Gateways', price: 'A$550', description: 'Stripe AUD, eWay, CommBank, Afterpay & Apple Pay integration' },
-    { name: 'Custom AI Assistant & Copilot', price: 'From A$1,200', description: 'Trained on your business docs, intake criteria, and CRM routing' },
-    { name: 'Custom ERP / Operational Workflow', price: 'From A$2,200', description: 'Inventory sync, staff rostering, or booking engines' },
-    { name: 'Australian SEO & Performance Audit', price: 'A$650', description: 'Google Maps optimization, technical speed tuning, and local search setup' },
-    { name: 'Ongoing Production SLA & Maintenance', price: 'A$250/mo (Optional)', description: 'Sydney edge hosting, automated daily backups, and 99.8% uptime monitoring' },
+    { name: 'E-commerce & Checkout Engine', prices: { LKR: 'LKR 250,000', AUD: 'A$1,250' }, description: 'Product catalog, payment cart, inventory sync, and discount engine' },
+    { name: 'Payment Gateway Integration', prices: { LKR: 'LKR 110,000', AUD: 'A$550' }, description: 'Stripe, eWay, CommBank, Afterpay & Apple Pay integration' },
+    { name: 'Custom AI Assistant & Copilot', prices: { LKR: 'From LKR 240,000', AUD: 'From A$1,200' }, description: 'Trained on your business docs, intake criteria, and CRM routing' },
+    { name: 'Custom ERP / Operational Workflow', prices: { LKR: 'From LKR 440,000', AUD: 'From A$2,200' }, description: 'Inventory sync, staff rostering, or booking engines' },
+    { name: 'SEO & Performance Audit', prices: { LKR: 'LKR 130,000', AUD: 'A$650' }, description: 'Google Maps optimization, technical speed tuning, and local search setup' },
+    { name: 'Production SLA & Maintenance', prices: { LKR: 'LKR 50,000/mo', AUD: 'A$250/mo' }, description: 'Edge hosting, automated daily backups, and 99.8% uptime monitoring' },
   ];
 
   const comparisonRows = [
@@ -38,9 +40,9 @@ const Pricing = () => {
         'Standard projects operate on a 50/50 milestone structure: 50% deposit to initiate technical architecture and engineering sprints, and the remaining 50% only upon verified deployment, testing, and handover.',
     },
     {
-      question: 'Are all quotes in Australian Dollars (AUD)?',
+      question: 'Can I view prices in LKR or AUD?',
       answer:
-        'Yes. All fees are listed in AUD (ex. GST). Tax invoices with complete Australian Business Number (ABN) details and GST breakdown are provided for all clients across Australia.',
+        'Yes. Prices are shown in LKR by default, and you can use the currency toggle to view the equivalent AUD price.',
     },
     {
       question: 'What Australian payment methods do you accept?',
@@ -81,22 +83,22 @@ const Pricing = () => {
         {
           "@type": "Offer",
           "name": "Starter Automation Sprint",
-          "price": "1490",
-          "priceCurrency": "AUD",
+          "price": "298000",
+          "priceCurrency": "LKR",
           "description": "Fixed-scope automation sprint for Australian SMBs to eliminate repetitive bottlenecks in 3-5 days."
         },
         {
           "@type": "Offer",
           "name": "Business AI System Project",
-          "price": "3850",
-          "priceCurrency": "AUD",
+          "price": "770000",
+          "priceCurrency": "LKR",
           "description": "Comprehensive multi-agent pipeline and bi-directional CRM/database automation for growing companies in 10-14 days."
         },
         {
           "@type": "Offer",
           "name": "Enterprise Architecture Overhaul",
-          "price": "8500",
-          "priceCurrency": "AUD",
+          "price": "1700000",
+          "priceCurrency": "LKR",
           "description": "Complete custom software and autonomous automation infrastructure for scaling enterprises in 3-4 weeks."
         }
       ]
@@ -107,7 +109,7 @@ const Pricing = () => {
     <div className="min-h-screen bg-[#05070f] text-[#c4c4c4]">
       <SEO
         title="Project-Based AI Automation & Software Pricing | Orbit Solution Australia"
-        description="Transparent, fixed-scope automation and digital engineering plans for Australian businesses. Billed per project in AUD with milestone terms and 100% code ownership."
+        description="Transparent, fixed-scope automation and digital engineering plans. Prices are shown in LKR by default, with AUD available via a currency toggle."
         canonical="https://www.orbitsolution.site/pricing"
         schema={pricingSchema}
       />
@@ -134,7 +136,7 @@ const Pricing = () => {
       {/* Interactive Squishy Pricing Cards */}
       <section className="section-padding border-b border-white/[0.08]">
         <div className="section-container">
-          <SquishyPricing />
+          <SquishyPricing currency={currency} onCurrencyChange={setCurrency} />
 
           <div className="mt-14 text-center">
             <p className="text-sm text-zinc-400 mb-3">Require custom bespoke architecture, multi-warehouse ERP, or dedicated engineering sprints?</p>
@@ -159,7 +161,7 @@ const Pricing = () => {
               <div key={addon.name} className="dark-card p-5">
                 <div className="flex justify-between items-start">
                   <h3 className="font-bold text-white text-sm">{addon.name}</h3>
-                  <span className="text-xs font-mono font-bold text-emerald-400">{addon.price}</span>
+                  <span className="text-xs font-mono font-bold text-emerald-400">{addon.prices[currency]}</span>
                 </div>
                 <p className="mt-2 text-xs text-zinc-400">{addon.description}</p>
               </div>
@@ -180,7 +182,12 @@ const Pricing = () => {
             <table className="w-full min-w-[600px] border-collapse text-xs">
               <thead>
                 <tr className="border-b border-white/[0.08] bg-white/[0.02]">
-                  {['Deliverable / Feature', 'Starter Automation ($1,490)', 'Business AI System ($3,850)', 'Enterprise Overhaul ($8,500+)'].map((heading) => (
+                  {[
+                    'Deliverable / Feature',
+                    `Starter Automation (${currency === 'LKR' ? 'LKR 298,000' : 'A$1,490'})`,
+                    `Business AI System (${currency === 'LKR' ? 'LKR 770,000' : 'A$3,850'})`,
+                    `Enterprise Overhaul (${currency === 'LKR' ? 'LKR 1,700,000+' : 'A$8,500+'})`,
+                  ].map((heading) => (
                     <th key={heading} className="px-5 py-4 text-left font-semibold text-white last:text-center [&:nth-child(n+2)]:text-center">
                       {heading}
                     </th>
