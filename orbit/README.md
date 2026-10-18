@@ -1,182 +1,199 @@
-# Orbit Solution - Professional Website
+<div align="center">
 
-A modern, conversion-focused website for Orbit Solution, a software startup providing digital solutions to small and medium businesses in Sri Lanka.
+# Orbit Solution
 
-## Features
+### Web Development & AI Automation Solutions
 
-### Pages
-- **Home** - Hero section, services overview, testimonials, stats, and CTAs
-- **Services** - Detailed service descriptions with 6 main offerings
-- **About Us** - Company mission, vision, values, team, and journey
-- **Portfolio** - Project showcase with problem-solution-result format
-- **Pricing** - 3 pricing packages with detailed comparisons and add-ons
-- **Contact** - Contact form, business info, and Google Maps integration
+**Building modern digital experiences and practical automation solutions for businesses in Sri Lanka and beyond.**
 
-### Services Offered
-1. Website Development (Business sites, E-commerce, Landing pages)
-2. Custom Software & Web Applications (Inventory, CRM, Booking systems)
-3. Mobile App Development (Android, iOS, Cross-platform)
-4. Digital Marketing (Social media, Google Ads, Branding)
-5. SEO & Optimization (Local SEO, Speed optimization, Rankings)
-6. Maintenance & Support (24/7 support, Security, Hosting)
+[Visit Website](https://www.orbitsolution.site/) · [Explore Services](https://www.orbitsolution.site/) · [Get in Touch](https://www.orbitsolution.site/)
 
-## Tech Stack
+</div>
 
-- **Frontend**: React 18 + Vite
-- **Styling**: Tailwind CSS
-- **Icons**: Lucide React
-- **Routing**: React Router DOM
-- **Fonts**: Poppins (headings) + Inter (body)
+---
 
-## Design
+## Overview
 
-### Color Palette
-- **Primary**: Dark Blue/Navy (#0066ff)
-- **Accent**: Orange (#ff9100)
-- **Alternative**: Cyan (#00c3ff)
-- **Background**: White/Light Grey
+**Orbit Solution** is a digital solutions brand focused on modern web development and AI-driven automation. The website introduces Orbit Solution's approach to building responsive digital experiences and exploring intelligent technologies that can simplify workflows and support business growth.
 
-### Features
-- Fully responsive (mobile-first design)
-- Modern UI with smooth animations
-- SEO-friendly structure
-- Fast loading performance
-- Clean and minimal aesthetic
+This repository contains the source code for the **Orbit Solution official website**, developed with a modern, component-based frontend architecture.
+
+**Live website:** https://www.orbitsolution.site/
+
+## What We Focus On
+
+### Web Development
+
+Modern, responsive websites and web experiences designed with usability, performance, and maintainability in mind.
+
+### AI & Automation
+
+Technology-driven approaches to streamlining repetitive processes, improving operational efficiency, and connecting digital workflows.
+
+### Digital Experiences
+
+Clear interfaces, engaging interactions, and accessible layouts across desktop, tablet, and mobile devices.
+
+> Service scope, availability, and project requirements should be confirmed directly through the official website.
+
+## Website Highlights
+
+- **Responsive interface:** Layouts designed to adapt to multiple screen sizes.
+- **Component-based frontend:** Reusable UI elements for a more maintainable codebase.
+- **Modern visual design:** A polished presentation supported by interactive elements and motion where appropriate.
+- **Business-focused content:** A central destination for learning about Orbit Solution and making contact.
+- **Production-ready build workflow:** A Vite-powered build process for compiling and deploying the frontend.
+
+## Technology Stack
+
+The website frontend is built around the following technologies:
+
+| Technology | Purpose |
+| --- | --- |
+| React | Component-based user interface |
+| JavaScript / JSX | Application logic and UI components |
+| HTML5 | Semantic page structure |
+| CSS3 | Styling and responsive layouts |
+| Vite | Local development and production builds |
+| Framer Motion | UI animations and transitions |
+| npm | Dependency and package management |
+
+> The stack above reflects the project's development context. Consult `package.json` in the repository for the authoritative dependency list and versions.
 
 ## Getting Started
 
 ### Prerequisites
-- Node.js 16+ and npm
+
+Install the following before running the project locally:
+
+- Node.js (use a version compatible with the repository's Vite release)
+- npm
+- Git
 
 ### Installation
 
-1. Install dependencies:
+**1. Clone the repository**
+
+```bash
+git clone <repository-url>
+cd <repository-directory>
+```
+
+Replace the placeholders with the actual GitHub repository URL and local directory name.
+
+**2. Install dependencies**
+
 ```bash
 npm install
 ```
 
-2. Start development server:
+**3. Start the development server**
+
 ```bash
 npm run dev
 ```
 
-3. Open your browser and visit:
-```
-http://localhost:5173
-```
+Open the local URL shown in the terminal (commonly `http://localhost:5173`).
 
-### Build for Production
+### Production Build
+
+Generate an optimized production build:
 
 ```bash
 npm run build
 ```
 
-The optimized production build will be in the `dist` folder.
+The generated static assets are typically written to the `dist/` directory.
 
-### Preview Production Build
+Preview the production build locally:
 
 ```bash
 npm run preview
 ```
 
+These commands assume the standard Vite scripts are present in `package.json`.
+
 ## Project Structure
 
+A typical React/Vite project layout is shown below. The exact structure may differ in this repository.
+
+```text
+.
+├── public/                 # Public static assets
+├── src/
+│   ├── assets/             # Application assets
+│   ├── components/         # Reusable React components
+│   ├── App.jsx             # Root application component
+│   └── main.jsx            # Application entry point
+├── index.html              # HTML entry document
+├── package.json            # Dependencies and npm scripts
+├── vite.config.js          # Vite configuration, if present
+└── README.md               # Project documentation
 ```
-src/
-├── components/
-│   ├── Navbar.jsx      # Main navigation with dropdown
-│   └── Footer.jsx      # Footer with links and social
-├── pages/
-│   ├── Home.jsx        # Homepage with hero and sections
-│   ├── Services.jsx    # Services page with details
-│   ├── About.jsx       # About page with company info
-│   ├── Portfolio.jsx   # Portfolio with project cards
-│   ├── Pricing.jsx     # Pricing packages and comparison
-│   └── Contact.jsx     # Contact form and info
-├── App.jsx             # Main app with routing
-├── main.jsx            # Entry point
-└── index.css           # Global styles and Tailwind
-```
-
-## Customization
-
-### Update Company Information
-
-1. **Contact Details** - Edit `src/components/Footer.jsx` and `src/pages/Contact.jsx`
-2. **Phone/Email** - Search for `+94771234567` and `info@orbitsolution.lk`
-3. **WhatsApp** - Update WhatsApp links with actual number
-4. **Social Links** - Update social media URLs in Footer component
-
-### Add Your Logo
-
-Replace the placeholder logo in:
-- `src/components/Navbar.jsx` (line with "OS" text)
-- `src/components/Footer.jsx` (line with "OS" text)
-
-### Update Colors
-
-Edit `tailwind.config.js` to change the color scheme.
-
-### Add Images
-
-Replace placeholder images:
-- Hero section images
-- Portfolio project screenshots
-- Update `/api/placeholder/` URLs with actual image paths
 
 ## Deployment
 
-### Deploy to Vercel (Recommended)
+The frontend can be deployed to any static hosting provider that supports Vite build output, including Cloudflare Pages, Netlify, or Vercel.
 
-1. Install Vercel CLI:
-```bash
-npm i -g vercel
-```
+For a typical static deployment:
 
-2. Deploy:
-```bash
-vercel
-```
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Framework preset | Vite / React |
 
-### Deploy to Netlify
+If client-side routing is implemented, configure the hosting provider to fall back to `index.html` for application routes.
 
-1. Build the project:
-```bash
-npm run build
-```
+**Production website:** [www.orbitsolution.site](https://www.orbitsolution.site/)
 
-2. Deploy the `dist` folder to Netlify
+> The table describes a compatible deployment workflow; it does not assert which provider currently hosts the live website.
 
-## Key Components
+## Development Guidelines
 
-### Reusable Components
-- **Navbar** - Sticky navigation with mobile menu
-- **Footer** - Multi-column footer with links and info
-- **Service Cards** - Reusable service display cards
-- **Pricing Cards** - Package comparison cards
+When contributing to the website:
 
-### Features
-- Smooth scroll to sections
-- Mobile-responsive navigation
-- Animated elements on scroll
-- Contact form with validation
-- Service filtering in portfolio
-- Interactive pricing comparison
+1. Keep components reusable and focused on a single responsibility.
+2. Maintain responsive behavior across common device sizes.
+3. Prefer semantic HTML and accessible interactive controls.
+4. Optimize images, animations, and dependencies for performance.
+5. Verify the production build before submitting changes.
+6. Avoid committing credentials, tokens, or local environment files.
 
-## Browser Support
+## Contributing
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
+Contributions and improvement suggestions are welcome where repository access permits.
+
+1. Fork the repository or create a feature branch.
+2. Make a focused change with clear commits.
+3. Run the development server and production build to validate the change.
+4. Open a pull request describing what changed and why.
+
+For business enquiries, use the contact options published on the official website.
+
+## Security
+
+Do not publish API keys, access tokens, credentials, or private configuration in this repository. Report potential security issues privately through an official contact channel rather than in a public issue.
 
 ## License
 
-© 2024 Orbit Solution. All rights reserved.
+**All rights reserved unless a license is explicitly provided in this repository.**
 
-## Support
+The website's source code, brand identity, and creative assets should not be assumed to be available for reuse without permission. If the project adopts an open-source license, add a `LICENSE` file and update this section.
 
-For questions or support:
-- Email: info@orbitsolution.lk
-- Phone: +94 77 123 4567
-- WhatsApp: +94 77 123 4567
+## Contact
+
+For project discussions, enquiries, and further information, visit:
+
+**Website:** https://www.orbitsolution.site/
+
+---
+
+<div align="center">
+
+**Orbit Solution**  
+*Web Development & AI Automation*
+
+[www.orbitsolution.site](https://www.orbitsolution.site/)
+
+</div>
