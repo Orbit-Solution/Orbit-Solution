@@ -371,7 +371,7 @@ const Home = () => {
               </div>
               <div>
                 <h4 className="text-sm font-semibold text-white">Perth Tech Lead</h4>
-                <p className="text-xs text-zinc-400">Direct senior engineer access</p>
+                <p className="text-xs text-zinc-400">Direct senior engineer</p>
               </div>
             </div>
 
