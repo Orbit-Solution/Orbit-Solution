@@ -352,38 +352,6 @@ const Home = () => {
             </Link>
           </div>
 
-          {/* Social Proof Avatar Stack */}
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <div className="flex -space-x-3 overflow-hidden p-1">
-              {[
-                'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
-                'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80',
-                'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80',
-                'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80',
-              ].map((src, idx) => (
-                <img
-                  key={idx}
-                  src={src}
-                  alt={`Client avatar ${idx + 1}`}
-                  className="inline-block h-10 w-10 rounded-full border-2 border-[#05070f] object-cover shadow"
-                  onError={(e) => {
-                    e.currentTarget.src = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80';
-                  }}
-                />
-              ))}
-            </div>
-            <div className="flex flex-col items-center sm:items-start text-xs">
-              <div className="flex items-center gap-1 text-amber-400">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-amber-400" />
-                ))}
-                <span className="font-bold text-white ml-1 text-sm">4.9/5</span>
-              </div>
-              <p className="text-zinc-400 font-medium">
-                Trusted by 30+ Australian CEOs, founders &amp; operations leaders
-              </p>
-            </div>
-          </div>
 
           {/* Key Trust Pillars */}
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-5 border-t border-white/[0.08] pt-8 text-left max-w-4xl mx-auto">
